@@ -1,0 +1,74 @@
+[
+ {
+  "date": "2026-12-30",
+  "img": "guide.png",
+  "text": "Which BA course is actually right for you?\n\nI get asked this a lot, so I've built a short guide to the seven courses Business Analyst Services runs in 2027.\n\nThree paths:\n→ Lead the practice: BA Leadership and BA Playbooks\n→ Deliver with agility: Agile BA and Agile Horizons\n→ Work with AI: Practical AI, BAs with Copilot and BAs with Rovo\n\nEach course has its own page covering what you'll do, who it's for and how it differs from the others. There's also a four-question course finder if you'd rather just be told.\n\nAll courses are live online, on Sydney time. January cohorts are at founding prices, from A$595 for a one-day course.\n\nRead the guide: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=launch\n\n#BusinessAnalysis #BusinessAnalyst #IIBA #AgileBA #AIforBA",
+  "file": "/home/claude/linkedin/01-guide.png"
+ },
+ {
+  "date": "2027-01-04",
+  "img": "leadership-square.png",
+  "text": "A team of good analysts isn't the same as a BA practice.\n\nThe difference is how the work is set up, not how good the people are.\n\nWithout a practice: every analyst works differently, effort isn't matched to the work, and the business can't see the value.\n\nWith one: shared standards, analysis sized to the work, capacity you can plan, and value the business recognises.\n\nBA Leadership is two days on the four questions practice leads get asked:\n1. Where should our analysts sit?\n2. How much analysis does this work need?\n3. Do we have enough analysts for next quarter?\n4. How do we show what the practice is worth?\n\nYou leave with a practice plan for your own team, built on the Business Analyst Practice Leadership Model from Volume 1.\n\nLive online, 12 to 13 January. Founding price A$1,195.\n\nDates and booking: https://guide.business-analyst.services/courses/leadership.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=leadership\n\n#BusinessAnalysis #BAPractice #Leadership",
+  "file": "/home/claude/linkedin/02-leadership-square.png"
+ },
+ {
+  "date": "2027-01-06",
+  "img": "ai-square.png",
+  "text": "Trying AI once doesn't change how you work.\n\nA few prompts, mixed results, and no real confidence in when to trust the output. That's where most analysts are.\n\nPractical AI is six weeks of applying AI to your own BA work, one stage a week:\nWeek 1: foundations and guardrails\nWeek 2: discovery and elicitation\nWeek 3: analysis and modelling\nWeek 4: requirements and stories\nWeek 5: testing and validation\nWeek 6: communicating, and your toolkit\n\nEach week you try it on real tasks, then fix what didn't work. You finish with your own AI-assisted BA toolkit and clear rules for what stays human.\n\nThursdays, 14 January to 18 February, live online. Founding price A$1,495.\n\nDates and booking: https://guide.business-analyst.services/courses/ai.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=ai\n\n#AIforBA #BusinessAnalysis #GenerativeAI",
+  "file": "/home/claude/linkedin/03-ai-square.png"
+ },
+ {
+  "date": "2027-01-08",
+  "img": "agile-square.png",
+  "text": "Fast isn't the same as right.\n\nThin stories, missing business rules, and rework you only discover in the sprint review. That's building the wrong thing quickly.\n\nAgile teams still need analysis. The skill is doing it in smaller pieces, just in time.\n\nAgile BA is two days on:\n→ What a BA actually does in an agile team\n→ Getting from a need to a healthy backlog\n→ Stories that hold up, with clear acceptance criteria\n→ Keeping quality high at pace\n\nFor BAs moving into agile, BAs already in agile teams, and product owners who want stronger stories.\n\nYou leave with a way of working you can use in your next sprint.\n\nLive online, 14 to 15 January. Founding price A$1,195.\n\nDates and booking: https://guide.business-analyst.services/courses/agile.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=agile\n\n#AgileBA #BusinessAnalysis #ProductOwner",
+  "file": "/home/claude/linkedin/04-agile-square.png"
+ },
+ {
+  "date": "2027-01-11",
+  "img": "playbooks-square.png",
+  "text": "Standards only reduce rework if people reach for them on a busy Tuesday.\n\nBA Playbooks is one day, six playbooks and 12 templates that become 24 worked examples.\n\nYou run each playbook with an AI assistant on a realistic scenario:\n→ As-Is and To-Be process maps and KPI trees\n→ A stakeholder register and traceable requirements\n→ Solution options, a cost-benefit view and the change it needs\n→ Your own playbook agent, built live in ChatGPT, Gemini, Copilot or Claude\n\nEvery AI output gets a peer review, and sensitive data never goes in. Those are the first two rules of the day.\n\nTwo weeks after the course, I check in to see how you've put the playbooks to work.\n\nLive online, 19 January. Founding price A$595.\n\nDates and booking: https://guide.business-analyst.services/courses/playbooks.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=playbooks\n\n#BusinessAnalysis #Playbooks #AIforBA",
+  "file": "/home/claude/linkedin/05-playbooks-square.png"
+ },
+ {
+  "date": "2027-01-13",
+  "img": "horizons-square.png",
+  "text": "Most programs don't fail at one level. They fail in the gaps between them.\n\nStrategy that never reaches the backlog. Initiatives with no clear outcome. Delivery drifting from what was intended.\n\nAgile Horizons is three one-day sessions, one for each level where value is created:\n→ Strategy (20 January): goals that become a portfolio\n→ Initiative (21 January): initiatives framed around outcomes\n→ Delivery (22 January): delivery that stays aligned and measured\n\nTake the one that matches your role, or all three for a full line of sight from strategy to the sprint.\n\nLive online. Founding price A$595 a day.\n\nDates and booking: https://guide.business-analyst.services/courses/horizons.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=horizons\n\n#AgileBA #BusinessAnalysis #Strategy #Portfolio",
+  "file": "/home/claude/linkedin/06-horizons-square.png"
+ },
+ {
+  "date": "2027-01-15",
+  "img": "copilot-square.png",
+  "text": "Most organisations already pay for Copilot. Few analysts use it for more than meeting summaries.\n\nA licence isn't the same as a skill.\n\nIn this one-day course, you follow one case study through a BA's work and use Copilot at each step: documents, data, meetings and email.\n\nAs you go, you build your own prompt collection, drawing on the BAS Prompt Forge library. At the end of the day, you turn it into a working agent.\n\nFor BAs in Microsoft 365 organisations, practice leads, and teams just starting with Copilot.\n\nLive online, 27 January. Founding price A$595.\n\nDates and booking: https://guide.business-analyst.services/courses/copilot.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=copilot\n\n#Copilot #Microsoft365 #BusinessAnalysis #AIforBA",
+  "file": "/home/claude/linkedin/07-copilot-square.png"
+ },
+ {
+  "date": "2027-01-18",
+  "img": "rovo-square.png",
+  "text": "Agents don't just change how one person works. They change how a whole team works.\n\nThat's why the design matters.\n\nAgents bolted on: a chatbot nobody trusts, outputs nobody checks, and work that falls between tools.\n\nAgents designed in: each agent with a clear job, handoffs between them, and people where judgement matters.\n\nBusiness Analysts with Rovo is one day:\nMorning: create a Rovo agent and learn to work alongside it.\nAfternoon: build a multi-agent workflow across Jira and Confluence, with clear handoffs and human checkpoints.\n\nYou leave with a working agent and a blueprint for a multi-agent BA workflow.\n\nLive online, 28 January. Founding price A$595.\n\nDates and booking: https://guide.business-analyst.services/courses/rovo.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=rovo\n\n#Rovo #Atlassian #Jira #Confluence #BusinessAnalysis",
+  "file": "/home/claude/linkedin/08-rovo-square.png"
+ },
+ {
+  "date": "2027-01-20",
+  "img": "guide.png",
+  "text": "Not sure which BA course fits? Four questions:\n\n1. What's your role? Analyst, lead, or product and delivery?\n2. What do you need most right now? Leading, agile delivery, or AI?\n3. Which tools does your organisation use? Microsoft 365, Atlassian, or a mix?\n4. How much time can you give it? One day, two days, or six weeks?\n\nThe course finder in the guide takes your answers and suggests the best fit, plus an alternative. It takes about 30 seconds.\n\nTry it: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=finder#finder\n\n#BusinessAnalysis #ProfessionalDevelopment",
+  "file": "/home/claude/linkedin/09-guide.png"
+ },
+ {
+  "date": "2027-01-22",
+  "img": "guide.png",
+  "text": "Training one analyst changes one person's work. Training the team changes how the practice works.\n\nEvery BAS course can run for a team, either as a group booking on a public date or in-house on your own scenarios and tools.\n\nIf you're planning 2027 development for three or more analysts, send a team enquiry through the guide and I'll come back within one business day with options.\n\nTeam enquiries: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=teams#enquire\n\n#BAPractice #BusinessAnalysis #LearningAndDevelopment",
+  "file": "/home/claude/linkedin/10-guide.png"
+ },
+ {
+  "date": "2027-01-25",
+  "img": "copilot-square.png",
+  "text": "This is the last week of January founding prices.\n\n→ Business Analysts with Copilot, Wednesday 27 January: A$595\nhttps://guide.business-analyst.services/courses/copilot.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=lastcall-copilot\n\n→ Business Analysts with Rovo, Thursday 28 January: A$595\nhttps://guide.business-analyst.services/courses/rovo.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=lastcall-rovo\n\nFrom February, one-day courses are A$995.\n\nIf your organisation runs on Microsoft 365, take Copilot. If it runs on Jira and Confluence, take Rovo. If it runs on both, the two days work as a pair.\n\n#Copilot #Rovo #AIforBA",
+  "file": "/home/claude/linkedin/11-copilot-square.png"
+ },
+ {
+  "date": "2027-01-29",
+  "img": "guide.png",
+  "text": "February dates are open for all seven BAS courses, starting with BA Leadership on 9 to 10 February.\n\nThe next Practical AI cohort starts Thursday 25 February and runs for six weeks.\n\nAll dates and prices: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-01&utm_content=feb\n\n#BusinessAnalysis #AIforBA #AgileBA",
+  "file": "/home/claude/linkedin/12-guide.png"
+ }
+]
