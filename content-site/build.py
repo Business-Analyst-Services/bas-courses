@@ -29,7 +29,7 @@ for p in json.load(open(f"{R}/linkedin-books/plan.json")):
     im=f"linkedin-books/img/{p['img']}.png" if p.get("img") and os.path.exists(f"{R}/linkedin-books/img/{p['img']}.png") else ""
     posts.append(dict(date=p["date"],stream="book",title=p["title"],text=p["text"],img=im,igimg=im,theme=p.get("pillar",""),
         writer=run_for(p["date"],BOOK_RUNS),brief=p.get("brief","")))
-TIMES={"linkedin":"8:30 am","facebook":"8:30 am","instagram":"12:30 pm"}
+TIMES={"linkedin":"8:30 am","facebook":"8:30 am","instagram":"8:30 am"}
 items=[];imgs={}
 def thumb(path):
     if not path: return ""

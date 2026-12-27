@@ -26,5 +26,19 @@
  "linkedin|2027-03-03|book": "Scheduled",
  "linkedin|2027-03-10|book": "Scheduled",
  "linkedin|2027-03-17|book": "Scheduled",
- "linkedin|2027-03-24|book": "Scheduled"
+ "linkedin|2027-03-24|book": "Scheduled",
+ "facebook|2026-12-30|course": "Scheduled",
+ "facebook|2027-01-04|course": "Scheduled",
+ "facebook|2027-01-05|book": "Scheduled",
+ "facebook|2027-01-06|course": "Scheduled",
+ "facebook|2027-01-08|course": "Scheduled",
+ "facebook|2027-01-11|course": "Scheduled",
+ "facebook|2027-01-12|book": "Scheduled",
+ "facebook|2027-01-13|course": "Scheduled",
+ "facebook|2027-01-15|course": "Scheduled",
+ "facebook|2027-01-18|course": "Scheduled",
+ "facebook|2027-01-19|book": "Scheduled",
+ "facebook|2027-01-20|course": "Scheduled",
+ "facebook|2027-01-22|course": "Scheduled",
+ "facebook|2027-01-25|course": "Scheduled"
 }
