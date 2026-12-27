@@ -8,3 +8,11 @@ Kept on its own branch, separate from the courses app (`main`) and the guide sit
 - Tracking links: campaign `courses-2027-h1`, `utm_source=linkedin&utm_medium=social`, `utm_content=<short post slug>`.
 - Posts go out on Chale Dodge's personal LinkedIn profile, Tuesdays and Thursdays at 8:30 am Sydney time, image attached, link in the post body (never in the comments).
 - The plan and copy also live in the Docs artifact "BAS courses LinkedIn launch kit, January 2027" (tab "February to June"): https://claude.ai/artifact/GvokWzo7NhycumdgnBdfs6
+
+## linkedin-books/ (book posts, every Wednesday 8:30 am, Jan to Jun 2027)
+
+- `plan.py` writes `plan.json`: 26 posts. Text is filled for 6 Jan to 24 Mar; later posts have a `brief` and `text: null`, written by the batch tasks.
+- `img.py` renders the 1200x1200 images into `img/` (run from this folder; needs cairosvg and the Archivo and Inter fonts). It uses `frame(name, kicker, head, body)` with `lines()`, `numbered()` or a custom SVG body; the footer says books.business-analyst.services.
+- Links go to https://books.business-analyst.services (/, /volume-1/, /volume-2/; anchors #book #tiers #playbooks #templates #prompts #contact) with utm_campaign=books-2027-h1.
+- Facts only from the books site. Volume II posts must not say "draft" or "coming soon" (scheduled posts can't be edited). Check the Volume II page before writing: if it's published, make the next free Wednesday a launch post.
+- `doc-tab.md` is the text of the "Books" tab in the launch kit doc.

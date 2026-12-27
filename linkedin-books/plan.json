@@ -1,0 +1,236 @@
+[
+ {
+  "date": "2027-01-06",
+  "pillar": "Both volumes",
+  "title": "Start with the question you have",
+  "img": "b-questions",
+  "text": "Most BA practice conversations start with a question, not a framework.\n\nThe two volumes of the Business Analyst Practice Leadership Model are built around five of them:\n\n1. Are our analysts involved early enough to matter?\n2. How much analysis does this piece of work need?\n3. Should we build a centre of excellence?\n4. Do we have enough analysts for next quarter?\n5. How do we use AI in a way we can stand behind?\n\nVolume I answers the first three. Volume II answers the last two.\n\nThe books site works the same way. Pick your question and it takes you to the chapter that answers it.\n\nStart with your question:\nhttps://books.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=questions\n\n#BusinessAnalysis #BAPractice #Leadership",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-01-13",
+  "pillar": "Volume I",
+  "title": "Shaping decisions or writing them up?",
+  "img": "b-return",
+  "text": "Are your analysts shaping decisions, or writing them up?\n\nThat's the question Chapter 1 of Volume I opens with.\n\nThe argument is simple. Analysis is worth most before the money is committed, while it can still change what gets funded. After that, it mostly improves how the chosen thing gets delivered.\n\nThe book models an analyst's return at roughly 10 to 20 times before funding and 1 to 3 times after, with a conservative base case of about 7.5 times.\n\nIt's a model to test against your own portfolio, not a guarantee. The direction matters more than the exact number: put analysts in the room before the money is spent.\n\nThe chapter also sets out six ways a high-leverage BA role differs from a delivery role.\n\nRead about Volume I:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-return#book\n\n#BusinessAnalysis #BAPractice #PortfolioManagement",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-01-20",
+  "pillar": "Volume I",
+  "title": "Forty pages or four?",
+  "img": "b-tiers",
+  "text": "Why does a small change get forty pages of analysis, and a huge one get four?\n\nUsually because nobody decided how much analysis the work needed. The team did what it always does, or what the template asked for.\n\nChapter 2 of Volume I sets out a simpler delivery model:\n- Two foundations that every initiative gets\n- Then Bronze, Silver or Gold to set the depth of analysis\n\nBronze when the work scores mostly small. Gold when it scores mostly large. Silver in between.\n\nThe point isn't less analysis. It's the right amount, decided before the work starts.\n\nSee the three tiers:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-tiers#tiers\n\n#BusinessAnalysis #BAPractice #DeliveryManagement",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-01-27",
+  "pillar": "Volume I",
+  "title": "The tier test in one minute",
+  "img": "b-tier-test",
+  "text": "Here's the tier test from Volume I in one minute.\n\nScore the initiative on five factors as small, medium or large. Then:\n- Mostly small: Bronze\n- Mostly medium: Silver\n- Mostly large, or any two large scores: Gold\n- Borderline? Go up a tier.\n\nThe \"any two large\" rule is the one I'd underline. Two large factors in one initiative are enough to need full depth, even when everything else looks simple.\n\nGoing up a tier when you're unsure costs less than finding out halfway through delivery that the work was under-analysed.\n\nEach tier has its own delivery pack in the book, so the decision turns straight into a set of templates.\n\nTry the tier test:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-tier-test#tiers\n\n#BusinessAnalysis #BAPractice #ProjectManagement",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-02-03",
+  "pillar": "Volume II",
+  "title": "29 days short",
+  "img": "b-gap",
+  "text": "Do you have enough analysts for next quarter?\n\nIt's a hard question to answer with a number. Chapter 1 of Volume II is about getting one.\n\nThe worked example is a practice of eight analysts:\n- Demand next quarter: 375 BA days\n- Plannable supply: 346 BA days\n- Shortfall: 29 days\n\nOnce the gap is a number, the conversation changes. It stops being \"the BA team is stretched\" and becomes \"we're 29 days short, so which work moves?\"\n\nWithout that number, as the chapter puts it, the practice gets staffed by whoever asks loudest.\n\nThe figures are illustrative. The method is the point.\n\nSee the capacity example:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-gap\n\n#BusinessAnalysis #BAPractice #CapacityPlanning",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-02-10",
+  "pillar": "Volume II",
+  "title": "Defer, descale, rebalance",
+  "img": "b-moves",
+  "text": "You're 29 BA days short next quarter. What do you do?\n\nThe worked example in Volume II gives the portfolio forum three moves:\n1. Defer: move one piece of shaping work to next quarter (frees 18 days)\n2. Descale: check each change request before committing effort (aims to save 10 days)\n3. Rebalance: move 11 days from an overloaded analyst to one with capacity\n\nLook at the third one. Rebalancing fixes who is overloaded, but the total gap stays the same. Only deferring and descaling shrink it.\n\nThat's why capacity decisions belong in the portfolio forum, not only inside the BA team. The team can rebalance on its own. Deferring work needs the people who own that work.\n\nSee the worked example:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-moves\n\n#BusinessAnalysis #BAPractice #CapacityPlanning",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-02-17",
+  "pillar": "Volume I",
+  "title": "When your best analyst leaves",
+  "img": "b-coe",
+  "text": "What happens when your best analyst leaves?\n\nIf the honest answer is \"their way of working leaves with them\", the practice depends on people, not standards.\n\nChapter 3 of Volume I is about scaling through a Business Analysis Centre of Excellence:\n- What it costs and what it returns\n- A 24-month build\n- When not to build one\n- Two composite case studies\n\n\"When not to build one\" is the section I'd read first. A centre of excellence isn't the right answer for every organisation.\n\nFive playbooks in the chapter take you from a readiness check through to reporting the value.\n\nRead about Chapter 3:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-coe#playbooks\n\n#BusinessAnalysis #BAPractice #CentreOfExcellence",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-02-24",
+  "pillar": "Volume I",
+  "title": "26 templates, each filled in",
+  "img": "b-templates",
+  "text": "Templates are easy to find. Filled-in examples aren't.\n\nVolume I has 26 templates, and each one is shown twice: empty, and filled in with a worked example from a named industry.\n\nThey build up with the tiers:\n- 2 foundation templates for every initiative\n- 4 for Bronze\n- 8 more for Silver\n- 12 more for Gold\n\nSo a Bronze piece of work needs six documents, not twenty-six. Gold earns the full set.\n\nA filled-in example is what makes a template usable. You can see straight away what good looks like and how much detail is enough.\n\nSee the templates:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-templates#templates\n\n#BusinessAnalysis #BAPractice #Templates",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-03-03",
+  "pillar": "Volume II",
+  "title": "Five things every prompt should do",
+  "img": "b-prompt-rules",
+  "text": "What makes an AI prompt safe enough to use on real BA work?\n\nIn the BA Prompt Forge Playbook in Volume II, every prompt is built to do five things:\n1. Ask questions before it writes\n2. Flag what it can't verify\n3. Explain its reasoning and sources\n4. Stop if real personal data appears\n5. Fix the shape of the output so it can be checked\n\nNone of these make the AI smarter. They make its output easier to check, and that's what lets a BA put their name to it.\n\nPick one prompt you use every week and count how many of the five it does.\n\nSee how the prompts are built:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-prompt-rules#prompts\n\n#BusinessAnalysis #BAPractice #AI #PromptEngineering",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-03-10",
+  "pillar": "Volume I",
+  "title": "A project vision on one page",
+  "img": "b-vision",
+  "text": "Can you fit a project's vision on one page?\n\nThe Project Vision template in Volume I does it in five panels:\n1. Demand and context\n2. Problem framing\n3. Solution direction\n4. Measures of success\n5. Sign-off\n\nThe worked example in the book is a retail bank's digital onboarding.\n\nOne page forces the hard choices early. If the problem framing and the measures of success don't line up, you find out before anyone writes a requirement.\n\nThe Project Vision Builder playbook walks you through filling it in.\n\nSee the template:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-vision#templates\n\n#BusinessAnalysis #BAPractice #ProjectManagement",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-03-17",
+  "pillar": "Both volumes",
+  "title": "Read it your way",
+  "img": "b-paths",
+  "text": "You don't need to read a practice book cover to cover.\n\nBoth volumes of the Business Analyst Practice Leadership Model come with reading paths.\n\nVolume I\n- Executives: Part I\n- Practising analysts: Chapters 1 and 2, then the Chapter 2 playbooks\n- Practice leads: Part I with extra time on Chapter 3, then its five playbooks\n\nVolume II\n- Practice leads: all six chapters, starting with capacity and allocation\n- Practising analysts: Chapters 3, 4 and 5, plus two playbooks in week one\n- Executives and sponsors: the Introduction, Chapters 1 and 6, and the Closing\n\nPick your path and start there.\n\nFind your path:\nhttps://books.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=paths\n\n#BusinessAnalysis #BAPractice #Leadership",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-03-24",
+  "pillar": "Volume II",
+  "title": "150 prompts and a scorecard",
+  "img": "b-library",
+  "text": "A prompt library only helps if the team trusts it.\n\nThe BA Prompt Forge Playbook in Volume II covers 50 BA services with three prompts each, 150 in all.\n\nIt also includes the parts that usually get skipped:\n- A ten-point scorecard for judging what a prompt produces\n- Guidance on running the library as a shared team asset, not one person's folder\n\nThe prompts are licensed CC BY 4.0, so you can adapt them for your own team as long as you credit the source.\n\nSee the prompt library:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-library#prompts\n\n#BusinessAnalysis #BAPractice #AI #PromptEngineering",
+  "brief": "",
+  "note": ""
+ },
+ {
+  "date": "2027-03-31",
+  "pillar": "Volume I",
+  "title": "High-leverage vs delivery role",
+  "img": null,
+  "text": null,
+  "brief": "Chapter 1's six ways a high-leverage BA role differs from a delivery role. Volume I #book.",
+  "note": ""
+ },
+ {
+  "date": "2027-04-07",
+  "pillar": "Volume I",
+  "title": "When not to build a centre of excellence",
+  "img": null,
+  "text": null,
+  "brief": "Chapter 3: not every organisation needs a BACOE; the BACOE Readiness Diagnostic. Volume I #playbooks.",
+  "note": ""
+ },
+ {
+  "date": "2027-04-14",
+  "pillar": "Volume I",
+  "title": "A 24-month CoE build",
+  "img": null,
+  "text": null,
+  "brief": "Chapter 3's 24-month build and the BACOE Business Case Builder / Operating Model Designer. Volume I #playbooks.",
+  "note": ""
+ },
+ {
+  "date": "2027-04-21",
+  "pillar": "Volume II",
+  "title": "The Context Pack",
+  "img": null,
+  "text": null,
+  "brief": "Volume II playbook Context Pack (only its name is public: describe it only as far as the page does). Volume II #playbooks.",
+  "note": ""
+ },
+ {
+  "date": "2027-04-28",
+  "pillar": "Volume I",
+  "title": "12 playbooks, three workflows",
+  "img": null,
+  "text": null,
+  "brief": "Check your BA roles / Deliver at the right depth / Build a centre of excellence. Volume I #playbooks.",
+  "note": ""
+ },
+ {
+  "date": "2027-05-05",
+  "pillar": "Volume I",
+  "title": "What is your practice worth?",
+  "img": null,
+  "text": null,
+  "brief": "Business Analyst Value Generator and BACOE Value Reporting Generator playbooks. Volume I #playbooks.",
+  "note": ""
+ },
+ {
+  "date": "2027-05-12",
+  "pillar": "Volume II",
+  "title": "A ten-point prompt scorecard",
+  "img": null,
+  "text": null,
+  "brief": "Judging AI output before it goes in a document. Volume II #prompts.",
+  "note": ""
+ },
+ {
+  "date": "2027-05-19",
+  "pillar": "Volume II",
+  "title": "Team types and role boundaries",
+  "img": null,
+  "text": null,
+  "brief": "Team Type Profiler and Role Boundary Negotiator, run in week one. Volume II #playbooks.",
+  "note": ""
+ },
+ {
+  "date": "2027-05-26",
+  "pillar": "Volume I",
+  "title": "Reading the return figures honestly",
+  "img": null,
+  "text": null,
+  "brief": "10-20x before funding, 1-3x after, 7.5x base case: a model to test, how to test it on your own portfolio. Volume I #book.",
+  "note": ""
+ },
+ {
+  "date": "2027-06-02",
+  "pillar": "Volume II",
+  "title": "Volume II update",
+  "img": null,
+  "text": null,
+  "brief": "If Volume II is published (check the Volume II page and Amazon): launch post with where to buy. If not: one idea from Volume II plus 'Get release news' (#contact).",
+  "note": ""
+ },
+ {
+  "date": "2027-06-09",
+  "pillar": "Volume I",
+  "title": "Gold isn't better than Bronze",
+  "img": null,
+  "text": null,
+  "brief": "The tier is about fit, not quality; over-analysis is a cost too. Volume I #tiers.",
+  "note": ""
+ },
+ {
+  "date": "2027-06-16",
+  "pillar": "Volume II",
+  "title": "The portfolio forum",
+  "img": null,
+  "text": null,
+  "brief": "Where capacity decisions get made: defer and descale need the work's owners. Volume II page.",
+  "note": ""
+ },
+ {
+  "date": "2027-06-23",
+  "pillar": "Volume II",
+  "title": "One operating rhythm",
+  "img": null,
+  "text": null,
+  "brief": "Twenty one-page playbooks (inputs, steps, outputs) that fit one operating rhythm for a practice lead. Volume II #playbooks.",
+  "note": ""
+ },
+ {
+  "date": "2027-06-30",
+  "pillar": "Both volumes",
+  "title": "Set it up, then run it",
+  "img": null,
+  "text": null,
+  "brief": "Half-year wrap: Volume I to set up a practice, Volume II to run it; start with the question you have. Home page.",
+  "note": ""
+ }
+]
