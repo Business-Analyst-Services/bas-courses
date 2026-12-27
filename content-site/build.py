@@ -1,0 +1,57 @@
+# Builds the content calendar site into content-site/dist from the post plans.
+# Sources: linkedin2/january-posts.json, linkedin2/plan.json, linkedin-books/plan.json
+# Status overrides: content-site/status.json  {"<platform>|<date>|<stream>": "Scheduled"}
+import json,os,sys,shutil,datetime
+from PIL import Image
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,os.path.join(R,"meta")); import meta
+OUT=os.path.join(R,"content-site","dist"); shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT+"/img")
+status=json.load(open(os.path.join(R,"content-site","status.json")))
+# who writes the posts that aren't written yet
+COURSE_RUNS=[("2027-03-30","2027-04-22","27 Jan"),("2027-04-27","2027-05-25","26 Feb"),("2027-05-27","2027-06-29","1 Apr")]
+BOOK_RUNS=[("2027-03-31","2027-04-21","27 Jan"),("2027-04-28","2027-05-19","26 Feb"),("2027-05-26","2027-06-30","1 Apr")]
+def run_for(d,runs):
+    for a,b,r in runs:
+        if a<=d<=b: return r
+    return ""
+IG_FOR_JAN={"2026-12-30":"ig-guide","2027-01-20":"ig-finder","2027-01-22":"ig-teams","2027-01-29":"ig-feb"}
+posts=[]
+for i,p in enumerate(json.load(open(f"{R}/linkedin2/january-posts.json"))):
+    f=os.path.basename(p["file"])
+    posts.append(dict(date=p["date"],stream="course",title=p["text"].split("\n")[0],text=p["text"],
+        img=f"linkedin2/january-img/{f}",igimg=f"linkedin2/img/{IG_FOR_JAN[p['date']]}.png" if p["date"] in IG_FOR_JAN else f"linkedin2/january-img/{f}",
+        li_default="Scheduled",theme="January launch"))
+for p in json.load(open(f"{R}/linkedin2/plan.json")):
+    im=f"linkedin2/img/{p['img']}.png" if p.get("img") and os.path.exists(f"{R}/linkedin2/img/{p['img']}.png") else ""
+    posts.append(dict(date=p["date"],stream="course",title=p["title"],text=p["text"],img=im,igimg=im,theme=p.get("pillar",""),
+        writer=run_for(p["date"],COURSE_RUNS),brief=p.get("note","")))
+for p in json.load(open(f"{R}/linkedin-books/plan.json")):
+    im=f"linkedin-books/img/{p['img']}.png" if p.get("img") and os.path.exists(f"{R}/linkedin-books/img/{p['img']}.png") else ""
+    posts.append(dict(date=p["date"],stream="book",title=p["title"],text=p["text"],img=im,igimg=im,theme=p.get("pillar",""),
+        writer=run_for(p["date"],BOOK_RUNS),brief=p.get("brief","")))
+TIMES={"linkedin":"8:30 am","facebook":"8:30 am","instagram":"12:30 pm"}
+items=[];imgs={}
+def thumb(path):
+    if not path: return ""
+    if path not in imgs:
+        name=f"img/{len(imgs):03d}.jpg";im=Image.open(f"{R}/{path}").convert("RGB");im.thumbnail((900,900));im.save(f"{OUT}/{name}",quality=84);imgs[path]=name
+    return imgs[path]
+for p in posts:
+    for pl in ["linkedin","facebook","instagram"]:
+        t=p["text"]
+        if t: t={"linkedin":t,"facebook":meta.facebook(t),"instagram":meta.instagram(t,p["stream"])}[pl]
+        key=f"{pl}|{p['date']}|{p['stream']}"
+        st=status.get(key) or (p.get("li_default") if pl=="linkedin" and p.get("li_default") else ("Ready to schedule" if t else "To be written"))
+        items.append(dict(id=key,platform=pl,date=p["date"],time=TIMES[pl],stream=p["stream"],theme=p["theme"],title=p["title"],
+            text=t or "",status=st,img=thumb(p["igimg"] if pl=="instagram" else p["img"]),
+            writer=p.get("writer",""),brief=p.get("brief","")))
+items.sort(key=lambda x:(x["date"],["linkedin","facebook","instagram"].index(x["platform"]),x["stream"]))
+built=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=11))).strftime("%-d %b %Y, %-I:%M %p")
+data=json.dumps(dict(built=built,items=items),ensure_ascii=False)
+html=open(f"{R}/content-site/template.html").read().replace("/*DATA*/null",data)
+open(f"{OUT}/index.html","w").write(html)
+open(f"{OUT}/robots.txt","w").write("User-agent: *\nDisallow: /\n")
+json.dump({"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]}]},open(f"{OUT}/vercel.json","w"))
+from collections import Counter
+print(len(items),"items,",len(imgs),"images")
+print(Counter((i["platform"],i["status"]) for i in items))

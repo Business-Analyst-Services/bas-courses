@@ -9,7 +9,7 @@ Kept on its own branch, separate from the courses app (`main`) and the guide sit
 - Posts go out on Chale Dodge's personal LinkedIn profile, Tuesdays and Thursdays at 8:30 am Sydney time, image attached, link in the post body (never in the comments).
 - The plan and copy also live in the Docs artifact "BAS courses LinkedIn launch kit, January 2027" (tab "February to June"): https://claude.ai/artifact/GvokWzo7NhycumdgnBdfs6
 
-## linkedin-books/ (book posts, every Wednesday 8:30 am, Jan to Jun 2027)
+## linkedin-books/ (book posts 8:30 am: Tue 5, 12, 19 Jan, then every Wednesday to 30 Jun 2027)
 
 - `plan.py` writes `plan.json`: 26 posts. Text is filled for 6 Jan to 24 Mar; later posts have a `brief` and `text: null`, written by the batch tasks.
 - `img.py` renders the 1200x1200 images into `img/` (run from this folder; needs cairosvg and the Archivo and Inter fonts). It uses `frame(name, kicker, head, body)` with `lines()`, `numbered()` or a custom SVG body; the footer says books.business-analyst.services.

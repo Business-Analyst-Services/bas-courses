@@ -8,9 +8,9 @@ Volume II posts link to the Volume II page and don't call it a draft or "coming 
 
 | Date | Book | Post | Status |
 |---|---|---|---|
-| Wed 6 Jan | Both volumes | Start with the question you have | Ready to schedule |
-| Wed 13 Jan | Volume I | Shaping decisions or writing them up? | Ready to schedule |
-| Wed 20 Jan | Volume I | Forty pages or four? | Ready to schedule |
+| Tue 5 Jan | Both volumes | Start with the question you have | Ready to schedule |
+| Tue 12 Jan | Volume I | Shaping decisions or writing them up? | Ready to schedule |
+| Tue 19 Jan | Volume I | Forty pages or four? | Ready to schedule |
 | Wed 27 Jan | Volume I | The tier test in one minute | Ready to schedule |
 | Wed 3 Feb | Volume II | 29 days short | Ready to schedule |
 | Wed 10 Feb | Volume II | Defer, descale, rebalance | Ready to schedule |
@@ -37,7 +37,7 @@ Volume II posts link to the Volume II page and don't call it a draft or "coming 
 
 ## Copy: January to March
 
-### Wed 6 Jan: Start with the question you have
+### Tue 5 Jan: Start with the question you have
 
 Image: b-questions.png
 
@@ -60,7 +60,7 @@ Image: b-questions.png
 >
 > #BusinessAnalysis #BAPractice #Leadership
 
-### Wed 13 Jan: Shaping decisions or writing them up?
+### Tue 12 Jan: Shaping decisions or writing them up?
 
 Image: b-return.png
 
@@ -81,7 +81,7 @@ Image: b-return.png
 >
 > #BusinessAnalysis #BAPractice #PortfolioManagement
 
-### Wed 20 Jan: Forty pages or four?
+### Tue 19 Jan: Forty pages or four?
 
 Image: b-tiers.png
 

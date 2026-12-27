@@ -1,4 +1,4 @@
-# Book posts: every Wednesday 8:30 am Sydney, 6 Jan to 30 Jun 2027.
+# Book posts: 8:30 am Sydney. Tuesdays 5, 12, 19 Jan (January course posts are Mon/Wed/Fri), then every Wednesday 27 Jan to 30 Jun 2027.
 # Links go to books.business-analyst.services with UTM tags (campaign books-2027-h1).
 # Facts only from the books site. Posts about Volume II link to its page and avoid
 # "draft"/"coming soon" wording, because scheduled LinkedIn posts can't be edited.
@@ -11,7 +11,7 @@ P=[]
 def add(date,pillar,title,img,text=None,brief="",note=""):
     P.append(dict(date=date,pillar=pillar,title=title,img=img,text=text,brief=brief,note=note))
 
-add("2027-01-06","Both volumes","Start with the question you have","b-questions",f"""Most BA practice conversations start with a question, not a framework.
+add("2027-01-05","Both volumes","Start with the question you have","b-questions",f"""Most BA practice conversations start with a question, not a framework.
 
 The two volumes of the Business Analyst Practice Leadership Model are built around five of them:
 
@@ -30,7 +30,7 @@ Start with your question:
 
 {H1} #Leadership""")
 
-add("2027-01-13","Volume I","Shaping decisions or writing them up?","b-return",f"""Are your analysts shaping decisions, or writing them up?
+add("2027-01-12","Volume I","Shaping decisions or writing them up?","b-return",f"""Are your analysts shaping decisions, or writing them up?
 
 That's the question Chapter 1 of Volume I opens with.
 
@@ -47,7 +47,7 @@ Read about Volume I:
 
 {H1} #PortfolioManagement""")
 
-add("2027-01-20","Volume I","Forty pages or four?","b-tiers",f"""Why does a small change get forty pages of analysis, and a huge one get four?
+add("2027-01-19","Volume I","Forty pages or four?","b-tiers",f"""Why does a small change get forty pages of analysis, and a huge one get four?
 
 Usually because nobody decided how much analysis the work needed. The team did what it always does, or what the template asked for.
 
