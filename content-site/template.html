@@ -49,6 +49,7 @@ main{padding:18px 24px 60px}
 .legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted);margin:0 0 12px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+td:nth-child(1),td:nth-child(2),td:nth-child(5){white-space:nowrap}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:#eef2f7;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 tbody tr{cursor:pointer}tbody tr:hover{background:#f7f9fc}
@@ -73,6 +74,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
  .grid{display:block;background:none;border:0}.dow{display:none}
  .day{min-height:0;border:1px solid var(--line);border-radius:10px;margin-bottom:8px}.day.out,.day.empty-day{display:none}
  .month{margin-left:0}.stat{min-width:130px}
+ .controls{position:static}.controls .wrap{gap:8px 12px}
  td:nth-child(3),th:nth-child(3),td:nth-child(5),th:nth-child(5){display:none}
 }
 </style>
