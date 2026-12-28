@@ -1,3 +1,4 @@
 social/img/
 portraits/
 *.jpg.tmp
+social/__pycache__/

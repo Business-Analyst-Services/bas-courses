@@ -30,3 +30,10 @@ Chale wants himself in each visual from now on. `portraits.json` lists AI-genera
 made from his headshot), with what each suits. Build post images in Canva with the BAS brand kit around one of these portraits rather than
 plain text cards, and check a new combination with Chale before it goes into a scheduled post. Video scripts for January to June 2027 are in
 the Docs artifact "BAS video scripts, January to June 2027" (https://claude.ai/artifact/RQU2NJ4MT5pGi235UMMgU8).
+
+## Portrait posts (social/)
+
+`social/social.py` has three BAS layouts built around a portrait of Chale (panel, hero, side; 1080x1350) and `social/build_social.py`
+renders one per written post into `social/img/<date>-<course|book>.jpg`. The portraits are AI images of Chale (see `portraits.json`
+for their Canva media IDs). This repo is public, so the portraits and rendered images are git-ignored and must never be committed;
+keep them in a private store and point the PORTRAITS environment variable at a local copy.
