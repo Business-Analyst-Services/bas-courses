@@ -23,3 +23,10 @@ All post images and the content site follow the BAS design system (Claude design
 navy #1F3A5F is the brand, teal #4DB8B8 the accent (rules, eyebrows, bullets, footer band), orange #F5A04A only for a single call to action,
 white light surfaces, square corners, Arial throughout, a teal footer band. Images scheduled before 28 Dec 2026 (posts to 25 Mar 2027) use the
 earlier palette and are left as they are; everything rendered from now on uses the brand values in the img.py files.
+
+## Chale in every visual
+
+Chale wants himself in each visual from now on. `portraits.json` lists AI-generated portraits of him in Canva (different scenes and sizes,
+made from his headshot), with what each suits. Build post images in Canva with the BAS brand kit around one of these portraits rather than
+plain text cards, and check a new combination with Chale before it goes into a scheduled post. Video scripts for January to June 2027 are in
+the Docs artifact "BAS video scripts, January to June 2027" (https://claude.ai/artifact/RQU2NJ4MT5pGi235UMMgU8).

@@ -1,0 +1,12 @@
+{
+ "note": "AI-generated portraits of Chale Dodge in Canva, made 28 Dec 2026 from his headshot (Canva media MAHe-aU3bBo) with Canva generate-image. Chale asked for him to appear in every visual. Use these media IDs with Canva tools (add_image, set_background, generate-image imageReferences). Approve with Chale before using a new one in a scheduled post.",
+ "reference_headshot": "MAHe-aU3bBo",
+ "portraits": [
+  {"id": "MAHe-fCYNM0", "scene": "Navy-to-teal BAS gradient, space above head for a headline", "ratio": "4:5", "use": "Branded LinkedIn and Facebook post templates"},
+  {"id": "MAHe-T3x25E", "scene": "Running a workshop at a whiteboard with a process map", "ratio": "4:5", "use": "Course posts: BA Leadership, BA Playbooks, Agile BA"},
+  {"id": "MAHe-X3m03o", "scene": "City office meeting room, laptop, towers behind", "ratio": "1:1", "use": "Instagram and Facebook squares, consulting and team-enquiry posts"},
+  {"id": "MAHe-TDSr0A", "scene": "Podcast studio with microphone, navy panels, teal light", "ratio": "16:9", "use": "YouTube thumbnails and video covers"},
+  {"id": "MAHe-UliNng", "scene": "Home office desk, task board on monitor", "ratio": "16:9", "use": "AI course promos (Copilot, Rovo, Practical AI), YouTube"},
+  {"id": "MAHe-XM5a4I", "scene": "Walking through a sandstone city courtyard", "ratio": "9:16", "use": "Reels, TikTok and Shorts covers, Stories"}
+ ]
+}
