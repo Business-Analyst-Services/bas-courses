@@ -195,7 +195,7 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
 <script>
 const DATA=/*DATA*/null;
 const PL={linkedin:["LI","LinkedIn"],facebook:["FB","Facebook"],instagram:["IG","Instagram"],video:["VI","Recording"],youtube:["YT","YouTube"],tiktok:["TT","TikTok"]};
-const ST=s=>s==="To record"||s==="Awaiting video"?"Rec":s.startsWith("Ad ")?"Ad":s.split(" ")[0];
+const ST=s=>s==="To record"||s==="Awaiting video"?"Rec":s==="Recorded"?"Ready":s.startsWith("Ad ")?"Ad":s.split(" ")[0];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const today=new Date(new Date().toLocaleString("en-US",{timeZone:"Australia/Sydney"}));
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
