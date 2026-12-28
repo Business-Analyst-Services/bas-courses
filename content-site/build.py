@@ -1,6 +1,7 @@
 # Builds the content calendar site into content-site/dist from the post plans.
 # Sources: linkedin2/january-posts.json, linkedin2/plan.json, linkedin-books/plan.json
 # Status overrides: content-site/status.json  {"<platform>|<date>|<stream>": "Scheduled"}
+# LinkedIn posts with text count as Scheduled (batch tasks commit copy after scheduling it)
 import json,os,sys,shutil,datetime
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,13 +42,15 @@ for p in posts:
         t=p["text"]
         if t: t={"linkedin":t,"facebook":meta.facebook(t),"instagram":meta.instagram(t,p["stream"])}[pl]
         key=f"{pl}|{p['date']}|{p['stream']}"
-        st=status.get(key) or (p.get("li_default") if pl=="linkedin" and p.get("li_default") else ("Ready to schedule" if t else "To be written"))
+        # LinkedIn copy is only committed to the plans once it has been scheduled, so written LinkedIn posts count as Scheduled
+        st=status.get(key) or ("Scheduled" if pl=="linkedin" and t else ("Ready to schedule" if t else "To be written"))
         items.append(dict(id=key,platform=pl,date=p["date"],time=TIMES[pl],stream=p["stream"],theme=p["theme"],title=p["title"],
             text=t or "",status=st,img=thumb(p["igimg"] if pl=="instagram" else p["img"]),
             writer=p.get("writer",""),brief=p.get("brief","")))
 items.sort(key=lambda x:(x["date"],["linkedin","facebook","instagram"].index(x["platform"]),x["stream"]))
 built=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=11))).strftime("%-d %b %Y, %-I:%M %p")
-data=json.dumps(dict(built=built,items=items),ensure_ascii=False)
+hub=json.load(open(f"{R}/content-site/hub.json"))
+data=json.dumps(dict(built=built,items=items,hub=hub),ensure_ascii=False)
 html=open(f"{R}/content-site/template.html").read().replace("/*DATA*/null",data)
 open(f"{OUT}/index.html","w").write(html)
 open(f"{OUT}/robots.txt","w").write("User-agent: *\nDisallow: /\n")

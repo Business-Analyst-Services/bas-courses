@@ -1,0 +1,32 @@
+{
+ "channels": [
+  {"name": "LinkedIn", "account": "Chale Dodge, personal profile", "state": "Active",
+   "note": "Courses Tue and Thu (Mon, Wed, Fri in January), books on Wednesdays, 8:30 am. Scheduled to 25 March; LinkedIn allows 3 months ahead, so batch tasks write and schedule April to June."},
+  {"name": "Facebook", "account": "Business Analyst Services Page", "state": "Active",
+   "note": "Same copy with Facebook link tracking, 8:30 am. Facebook allows 29 days ahead, so a weekly task tops up the queue every Monday."},
+  {"name": "Instagram", "account": "Not connected yet", "state": "Waiting",
+   "note": "Captions say 'link in bio' and point to guide.business-analyst.services/links.html. Connect an Instagram professional account to the Facebook Page in Business Suite, and the weekly task starts scheduling these."}
+ ],
+ "automation": [
+  {"when": "Every Monday, 9:14 am", "what": "Facebook and Instagram top-up", "detail": "Schedules any written posts due in the next 28 days that aren't scheduled yet, then refreshes this site. Runs to 30 June."},
+  {"when": "27 Jan, 10:17 am", "what": "LinkedIn courses: 30 Mar to 22 Apr", "detail": "Writes, illustrates and schedules the course posts in this range."},
+  {"when": "27 Jan, 10:47 am", "what": "LinkedIn books: 31 Mar to 21 Apr", "detail": "Writes, illustrates and schedules the book posts in this range."},
+  {"when": "26 Feb, 10:17 am", "what": "LinkedIn courses: 27 Apr to 25 May", "detail": "As above."},
+  {"when": "26 Feb, 10:47 am", "what": "LinkedIn books: 28 Apr to 19 May", "detail": "As above. Checks whether Volume II has launched."},
+  {"when": "1 Apr, 10:17 am", "what": "LinkedIn courses: 27 May to 29 Jun", "detail": "As above. Only names July to December dates if they're on sale."},
+  {"when": "1 Apr, 10:47 am", "what": "LinkedIn books: 26 May to 30 Jun", "detail": "As above, including the Volume II update slot on 2 June."}
+ ],
+ "links": [
+  {"label": "Course guide", "url": "https://guide.business-analyst.services/", "note": "Seven courses, course finder, team enquiries"},
+  {"label": "Link in bio page", "url": "https://guide.business-analyst.services/links.html", "note": "For Instagram; every link tagged utm_source=instagram"},
+  {"label": "Books", "url": "https://books.business-analyst.services/", "note": "Volume I and Volume II"},
+  {"label": "Bookings (Humanitix)", "url": "https://events.humanitix.com/bas-training-january-and-february-2027-cohorts", "note": "All course dates January to June"},
+  {"label": "Business Analyst Services", "url": "https://business-analyst.services/", "note": "Main site"}
+ ],
+ "utm": [
+  ["utm_source", "linkedin, facebook or instagram"],
+  ["utm_medium", "social"],
+  ["utm_campaign", "courses-2027-01 (January launch), courses-2027-h1 (February to June courses), books-2027-h1 (book posts), link-in-bio (Instagram links page)"],
+  ["utm_content", "a short name for the post, such as leadership-feb or v1-tiers"]
+ ]
+}
