@@ -68,6 +68,13 @@ for v in json.load(open(f"{R}/content-site/videos.json")):
             title=v["title"],text="",status=status.get(k2) or ("Awaiting video" if (status.get(key) or "To record")=="To record" else "Ready to schedule"),img="",writer="",
             brief=f"{acct}. Uses the recording of video script {v['number']}; upload it once recorded, with the course link in the description.",kind="free"))
 # paid ads (boosts and ad campaigns), one item per ad on its start date; Chale approves and launches these in Ads Manager or Campaign Manager
+# one-off posts outside the plans (e.g. the BAS Theme Song on 29 Dec); these replace any generated item with the same platform and date
+for e in json.load(open(f"{R}/content-site/extras.json")):
+    items[:]=[i for i in items if not (i["platform"]==e["platform"] and i["date"]==e["date"])]
+    items.append(dict(id=f"{e['platform']}|{e['date']}|extra",platform=e["platform"],date=e["date"],time=e["time"],stream=e["stream"],theme=e["theme"],
+        title=e["title"],text=e["text"],status=status.get(f"{e['platform']}|{e['date']}|extra",e["status"]),
+        img=thumb(e["img"]) if e.get("img") and os.path.exists(f"{R}/{e['img']}") and os.environ.get("SOCIAL_ON_SITE")=="1" else "",
+        writer="",brief=e.get("brief",""),kind="free"))
 for a in json.load(open(f"{R}/content-site/ads.json")):
     key=f"ad|{a['platform']}|{a['start']}|{a['name']}"
     items.append(dict(id=key,platform=a["platform"],date=a["start"],time=a.get("time","9:00 am"),stream=a.get("stream","course"),theme="Paid ad",
