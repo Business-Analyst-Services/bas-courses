@@ -54,13 +54,20 @@ for p in posts:
         st=status.get(key) or ("Scheduled" if pl=="linkedin" and t else ("Ready to schedule" if t else "To be written"))
         items.append(dict(id=key,platform=pl,date=p["date"],time=TIMES[pl],stream=p["stream"],theme=p["theme"],title=p["title"],
             text=t or "",status=st,img=thumb(pick(p,pl,st)),
-            writer=p.get("writer",""),brief=p.get("brief","")))
+            writer=p.get("writer",""),brief=p.get("brief",""),kind="free"))
 # weekly videos (scripts from the "BAS video scripts, January to June 2027" doc), one item each
 for v in json.load(open(f"{R}/content-site/videos.json")):
     key=f"video|{v['date']}|{v['stream']}"
     items.append(dict(id=key,platform="video",date=v["date"],time="8:30 am",stream=v["stream"],theme=f"Video script {v['number']}",
         title=v["title"],text=v["text"],status=status.get(key) or "To record",img="",writer="",
-        brief="Record in that month's session; post as a YouTube Short, TikTok, Instagram Reel and LinkedIn video."))
+        brief="Record in that month's session; post as a YouTube Short, TikTok, Instagram Reel and LinkedIn video.",kind="free"))
+# paid ads (boosts and ad campaigns), one item per ad on its start date; Chale approves and launches these in Ads Manager or Campaign Manager
+for a in json.load(open(f"{R}/content-site/ads.json")):
+    key=f"ad|{a['platform']}|{a['start']}|{a['name']}"
+    items.append(dict(id=key,platform=a["platform"],date=a["start"],time=a.get("time","9:00 am"),stream=a.get("stream","course"),theme="Paid ad",
+        title=a["name"],text=a.get("text",""),status=a.get("status","Ad planned"),img=thumb(a.get("img","")),writer="",
+        brief=f"Budget A${a.get('budget','?')} from {a['start']} to {a.get('end','?')}. Objective: {a.get('objective','?')}. Audience: {a.get('audience','?')}. Links use utm_medium=paid_social.",
+        kind="paid",budget=a.get("budget"),end=a.get("end","")))
 items.sort(key=lambda x:(x["date"],["linkedin","facebook","instagram","video"].index(x["platform"]),x["stream"]))
 built=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=11))).strftime("%-d %b %Y, %-I:%M %p")
 hub=json.load(open(f"{R}/content-site/hub.json"))

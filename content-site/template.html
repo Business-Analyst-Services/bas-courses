@@ -87,6 +87,8 @@ main .wrap{padding-top:24px;padding-bottom:64px}
 .wcard:hover,.wcard:focus-visible{outline:2px solid var(--teal);outline-offset:-1px}
 .wcard img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-bottom:1px solid var(--line);background:var(--surface-alt)}
 .wcard .ph{aspect-ratio:1;display:grid;place-items:center;background:var(--surface-alt);color:var(--slate);font-size:10px;letter-spacing:.25em;text-transform:uppercase;border-bottom:1px solid var(--line)}
+.paid{display:inline-block;border:1.5px solid var(--navy);color:var(--navy);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:2px 6px;white-space:nowrap}
+.b-Ad{background:var(--surface-alt);color:var(--navy);border:1px dashed var(--navy)}
 .wcard .wb{padding:9px 10px 10px;display:grid;gap:6px}
 .wcard .wm{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--slate);font-weight:700;letter-spacing:.05em}
 .wcard .wt{font-size:13px;font-weight:700;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
@@ -171,12 +173,13 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
  <label class="chk"><input type="checkbox" data-pl="instagram" checked><span class="pl">IG</span> Instagram</label>
  <label class="chk"><input type="checkbox" data-pl="video" checked><span class="pl">VI</span> Video</label>
  <select id="stream" aria-label="Content"><option value="">Courses and books</option><option value="course">Courses</option><option value="book">Books</option></select>
- <select id="status" aria-label="Status"><option value="">Any status</option><option>Scheduled</option><option>Ready to schedule</option><option>To be written</option><option>To record</option></select>
+ <select id="status" aria-label="Status"><option value="">Any status</option><option>Scheduled</option><option>Ready to schedule</option><option>To be written</option><option>To record</option><option>Ad planned</option><option>Ad live</option><option>Ad ended</option></select>
+ <select id="kind" aria-label="Free or paid"><option value="">Free and paid</option><option value="free">Free posts</option><option value="paid">Paid ads</option></select>
  <div class="nav" id="nav"><button type="button" id="prev" aria-label="Previous">‹</button><strong id="plabel" aria-live="polite"></strong><button type="button" id="next" aria-label="Next">›</button><button type="button" id="tday">Today</button></div>
 </div></div>
 
 <main><div class="wrap">
- <div class="legend" id="legend"><span><i class="k-Scheduled"></i>Scheduled</span><span><i class="k-Ready"></i>Ready to schedule</span><span><i class="k-To"></i>To be written</span><span><i class="k-Rec"></i>Video to record</span><span>All times Sydney.</span></div>
+ <div class="legend" id="legend"><span><i class="k-Scheduled"></i>Scheduled</span><span><i class="k-Ready"></i>Ready to schedule</span><span><i class="k-To"></i>To be written</span><span><i class="k-Rec"></i>Video to record</span><span><span class="paid">Paid</span> Paid ad (everything else is a free post)</span><span>All times Sydney.</span></div>
  <div id="view"></div>
 </div></main>
 
@@ -190,7 +193,7 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
 <script>
 const DATA=/*DATA*/null;
 const PL={linkedin:["LI","LinkedIn"],facebook:["FB","Facebook"],instagram:["IG","Instagram"],video:["VI","Video"]};
-const ST=s=>s==="To record"?"Rec":s.split(" ")[0];
+const ST=s=>s==="To record"?"Rec":s.startsWith("Ad ")?"Ad":s.split(" ")[0];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const today=new Date(new Date().toLocaleString("en-US",{timeZone:"Australia/Sydney"}));
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -203,10 +206,11 @@ const dates=DATA.items.map(i=>i.date).sort(),FIRST=dates[0],LAST=dates[dates.len
 const clamp=s=>s<FIRST?FIRST:s>LAST?LAST:s;
 const months=[...new Set(dates.map(d=>d.slice(0,7)))];
 const VIEWS=["month","week","list","hub"];
-let state={view:"month",pl:new Set(["linkedin","facebook","instagram","video"]),stream:"",status:"",focus:clamp(TODAY)};
+let state={view:"month",pl:new Set(["linkedin","facebook","instagram","video"]),stream:"",status:"",kind:"",focus:clamp(TODAY)};
 // remember view and position in the address bar, so a week can be shared or bookmarked
 (function(){const h=new URLSearchParams(location.hash.slice(1));if(VIEWS.includes(h.get("view")))state.view=h.get("view");if(/^\d{4}-\d\d-\d\d$/.test(h.get("d")||""))state.focus=clamp(h.get("d"))})();
-function filtered(){return DATA.items.filter(i=>state.pl.has(i.platform)&&(!state.stream||i.stream===state.stream)&&(!state.status||i.status===state.status))}
+function filtered(){return DATA.items.filter(i=>state.pl.has(i.platform)&&(!state.stream||i.stream===state.stream)&&(!state.status||i.status===state.status)&&(!state.kind||i.kind===state.kind))}
+const PAID=i=>i.kind==="paid"?`<span class="paid">Paid${i.budget?" · A$"+esc(i.budget):""}</span>`:"";
 function byDate(){const by={};filtered().forEach(i=>(by[i.date]=by[i.date]||[]).push(i));return by}
 function stats(){
  const it=filtered(),c=s=>it.filter(i=>i.status===s).length,up=it.filter(i=>i.date>=TODAY).sort((a,b)=>a.date.localeCompare(b.date))[0];
@@ -214,7 +218,7 @@ function stats(){
   .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 }
 const ring=(p,big)=>`<span class="pl${big?" big":""}" title="${PL[p][1]}">${PL[p][0]}</span>`;
-function chip(i){return `<button class="chip s-${ST(i.status)}" data-id="${esc(i.id)}" title="${esc(PL[i.platform][1]+" · "+i.status+" · "+i.title)}">${ring(i.platform)}<span class="t">${esc(i.title)}</span></button>`}
+function chip(i){return `<button class="chip s-${ST(i.status)}" data-id="${esc(i.id)}" title="${esc(PL[i.platform][1]+(i.kind==="paid"?" · Paid ad":"")+" · "+i.status+" · "+i.title)}">${ring(i.platform)}${i.kind==="paid"?'<span class="paid">Paid</span>':""}<span class="t">${esc(i.title)}</span></button>`}
 function month(){
  const ym=state.focus.slice(0,7),[y,m]=ym.split("-").map(Number),start=monday(ym+"-01"),by=byDate();
  let h=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d=>`<div class="dow">${d}</div>`).join("");
@@ -227,7 +231,7 @@ function week(){
  const start=monday(state.focus),by=byDate();let h="";
  for(let k=0;k<7;k++){const s=add(start,k),list=by[s]||[];
   h+=`<div class="wday${s===TODAY?" today":""}${k>4?" wkend":""}${list.length?"":" emptyday"}"><h3><span>${fmt(s,{weekday:"short"})}</span><b>${D(s).getDate()}</b></h3>`+
-   (list.length?list.map(i=>`<button class="wcard s-${ST(i.status)}" data-id="${esc(i.id)}">${i.img?`<img src="${i.img}" alt="" loading="lazy">`:`<div class="ph">${i.platform==="video"?"Video to record":"Image to come"}</div>`}<div class="wb"><div class="wm">${ring(i.platform)}${i.time} · ${i.stream==="book"?"Books":"Courses"}</div><div class="wt">${esc(i.title)}</div><span class="badge b-${ST(i.status)}">${i.status}</span></div></button>`).join(""):`<div class="wnone">No posts</div>`)+`</div>`}
+   (list.length?list.map(i=>`<button class="wcard s-${ST(i.status)}" data-id="${esc(i.id)}">${i.img?`<img src="${i.img}" alt="" loading="lazy">`:`<div class="ph">${i.platform==="video"?"Video to record":"Image to come"}</div>`}<div class="wb"><div class="wm">${ring(i.platform)}${i.time} · ${i.stream==="book"?"Books":"Courses"}</div><div class="wt">${esc(i.title)}</div><span class="badge b-${ST(i.status)}">${i.status}</span>${PAID(i)}</div></button>`).join(""):`<div class="wnone">No posts</div>`)+`</div>`}
  return `<div class="week">${h}</div>`;
 }
 function list(){
@@ -235,7 +239,7 @@ function list(){
  let h=`<table class="tbl"><thead><tr><th>Date</th><th>Channel</th><th class="hm">Content</th><th>Post</th><th class="hm">Time</th><th>Status</th></tr></thead><tbody>`,wk="";
  it.forEach(i=>{const w=monday(i.date);
   if(w!==wk){wk=w;h+=`<tr class="wkrow"><td colspan="6">Week of ${fmt(w,{day:"numeric",month:"long",year:"numeric"})}</td></tr>`}
-  h+=`<tr data-id="${esc(i.id)}"><td class="nw">${fmt(i.date)}</td><td class="nw"><span class="plc">${ring(i.platform)}${PL[i.platform][1]}</span></td><td class="hm">${i.stream==="book"?"Books":"Courses"}</td><td>${esc(i.title)}</td><td class="hm nw">${i.time}</td><td><span class="badge b-${ST(i.status)}">${i.status}</span></td></tr>`});
+  h+=`<tr data-id="${esc(i.id)}"><td class="nw">${fmt(i.date)}</td><td class="nw"><span class="plc">${ring(i.platform)}${PL[i.platform][1]}</span></td><td class="hm">${i.stream==="book"?"Books":"Courses"}</td><td>${esc(i.title)} ${PAID(i)}</td><td class="hm nw">${i.time}</td><td><span class="badge b-${ST(i.status)}">${i.status}</span></td></tr>`});
  return h+"</tbody></table>";
 }
 function hub(){
@@ -271,11 +275,12 @@ function render(){
 function linkify(t){return esc(t).replace(/https?:\/\/[^\s<]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`)}
 function open(id){
  const i=DATA.items.find(x=>x.id===id);if(!i)return;
- document.getElementById("dmeta").innerHTML=`${ring(i.platform)} ${PL[i.platform][1]} · ${fmt(i.date,{weekday:"long",day:"numeric",month:"long",year:"numeric"})}, ${i.time} · ${i.stream==="book"?"Books":"Courses"}${i.theme?" · "+esc(i.theme):""} <span class="badge b-${ST(i.status)}">${i.status}</span>`;
+ document.getElementById("dmeta").innerHTML=`${ring(i.platform)} ${PL[i.platform][1]} · ${fmt(i.date,{weekday:"long",day:"numeric",month:"long",year:"numeric"})}, ${i.time} · ${i.stream==="book"?"Books":"Courses"}${i.theme?" · "+esc(i.theme):""} <span class="badge b-${ST(i.status)}">${i.status}</span> ${PAID(i)}`;
  document.getElementById("dtitle").textContent=i.title;
  let b="";
  if(i.img)b+=`<img src="${i.img}" alt="Image for this post">`;
  if(i.text){b+=`<div class="copy">${linkify(i.text)}</div><button class="btn" type="button" id="cbtn">Copy text</button>`;
+  if(i.kind==="paid")b+=`<p class="note">${esc(i.brief)}</p>`;
   if(i.platform==="video")b+=`<p class="note">${esc(i.brief)}<br>Script from the video scripts doc: <a href="https://claude.ai/artifact/RQU2NJ4MT5pGi235UMMgU8" target="_blank" rel="noopener">https://claude.ai/artifact/RQU2NJ4MT5pGi235UMMgU8</a></p>`;
   if(i.platform==="instagram")b+=`<p class="note">Instagram doesn't make links in captions clickable, so the caption points to the link in bio: guide.business-analyst.services/links.html</p>`}
  else b+=`<p class="note">Not written yet.${i.writer?` The scheduled task on ${i.writer} writes it, makes the image and schedules it.`:""}${i.brief?`<br><br><strong>Plan:</strong> ${esc(i.brief)}`:""}</p>`;
@@ -287,6 +292,7 @@ document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{state.view=b.
 document.querySelectorAll("[data-pl]").forEach(c=>c.onchange=()=>{c.checked?state.pl.add(c.dataset.pl):state.pl.delete(c.dataset.pl);render()});
 document.getElementById("stream").onchange=e=>{state.stream=e.target.value;render()};
 document.getElementById("status").onchange=e=>{state.status=e.target.value;render()};
+document.getElementById("kind").onchange=e=>{state.kind=e.target.value;render()};
 document.getElementById("prev").onclick=()=>step(-1);
 document.getElementById("next").onclick=()=>step(1);
 document.getElementById("tday").onclick=()=>{state.focus=clamp(TODAY);render()};

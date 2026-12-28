@@ -37,3 +37,9 @@ the Docs artifact "BAS video scripts, January to June 2027" (https://claude.ai/a
 renders one per written post into `social/img/<date>-<course|book>.jpg`. The portraits are AI images of Chale (see `portraits.json`
 for their Canva media IDs). This repo is public, so the portraits and rendered images are git-ignored and must never be committed;
 keep them in a private store and point the PORTRAITS environment variable at a local copy. The content site shows the finished portrait posts (not the raw portraits) when built with SOCIAL_ON_SITE=1, which Chale asked for on 28 Dec 2026.
+
+## Paid ads vs free posts
+
+Everything in the plans is a free (organic) post. Paid ads go in `content-site/ads.json`, one entry per ad:
+`{"name","platform": "facebook|instagram|linkedin","start","end","budget","objective","audience","status": "Ad planned|Ad live|Ad ended","img","text"}`.
+They show on the content site with a PAID tag and can be filtered with "Free posts / Paid ads". Ad links should use `utm_medium=paid_social` (free posts use `utm_medium=social`) so the two separate in analytics. Ads are approved and launched by Chale in Meta Ads Manager or LinkedIn Campaign Manager; the scheduled tasks never boost or run ads.
