@@ -44,21 +44,26 @@ for p in json.load(open(f"{R}/linkedin2/plan.json")):
 for p in json.load(open(f"{R}/linkedin-books/plan.json")):
     if p.get("text"): posts.append(dict(date=p["date"],stream="book",title=p["title"],pillar=p.get("pillar",""),text=p["text"]))
 posts.sort(key=lambda x:x["date"])
-rot={"course":0,"ai":0,"book":0,"insight":0};made=[]
-for p in posts:
+POOL={
+ "classroom":["workshop","seminar","glassboard","stickies","meeting","office"],
+ "ai":["homeoffice","standingdesk","podcast","cafe","library","stickies"],
+ "book":["library","stool","armscrossed","cafe","harbour","gradient","office"],
+ "insight":["courtyard","harbour","meeting","cafe","stickies","office","glassboard"],
+ "general":["armscrossed","office","stool","seminar","courtyard","gradient"]}
+STUDIO={"gradient"}   # plain backdrops: can carry the hero layout
+LAYOUTS=["panel","full","side","light","hero"]
+last={};made=[];prev_layout=None
+for n,p in enumerate(posts):
     t=p["text"];hook=t.split("\n")[0].strip();c=course_of(t)
     h=hook
     if h.endswith(":") and p["title"]: h=p["title"].split(",")[0] if c and "," in p["title"] else p["title"]
     elif len(h)>110: h=first_sentence(h)
-    setup,payoff=split(h)
-    pts=points(t)
+    setup,payoff=split(h);pts=points(t)
     if p["stream"]=="book":
         kicker=p["pillar"] or "Practice Leadership books"
         ch=re.match(r".*?Chapter (\d) of Volume (I{1,2})",t.replace("\n"," ")[:300])
         if ch and kicker.startswith("Volume"): kicker=f"Volume {ch.group(2)} · Chapter {ch.group(1)}"
-        label,url="BAS · Books","books.business-analyst.services"
-        kind=["hero","side","panel"][rot["book"]%3];rot["book"]+=1
-        portrait={"side":"office","panel":"courtyard"}.get(kind,"gradient")
+        label,url,pool="BAS · Books","books.business-analyst.services","book"
     else:
         label,url="BAS · Courses","guide.business-analyst.services"
         if p["title"] and "," in p["title"] and c: kicker=COURSE.get(c,"")+" · "+p["title"].split(",",1)[1].strip()
@@ -67,16 +72,27 @@ for p in posts:
         elif c: kicker=COURSE[c]
         else: kicker="BAS courses 2027"
         if p["pillar"]=="Book": label,url="BAS · Books","books.business-analyst.services"
-        if c in AI or p["pillar"]=="AI in practice":
-            kind=["side","panel"][rot["ai"]%2];portrait=["homeoffice","podcast"][rot["ai"]%2];rot["ai"]+=1
-        elif p["pillar"]=="Practice insight":
-            kind="panel";portrait=["office","courtyard","workshop"][rot["insight"]%3];rot["insight"]+=1
-        else:
-            kind=["panel","side","panel"][rot["course"]%3];portrait=["workshop","office","office"][rot["course"]%3];rot["course"]+=1
-    if kind=="side" and len(pts)<3: kind,portrait=("panel",portrait if portrait!="gradient" else "office")
+        pool=("ai" if (c in AI or p["pillar"]=="AI in practice") else "insight" if p["pillar"]=="Practice insight"
+              else "classroom" if c else "general")
+    # portrait: the one in this pool used longest ago (never within the last 6 posts if avoidable)
+    cands=sorted(POOL[pool],key=lambda k:last.get(k,-99))
+    fresh=[k for k in cands if n-last.get(k,-99)>6] or cands
+    portrait=fresh[0]
+    # layout: rotate, never the same twice running; side/light need points, hero needs a studio portrait
+    order=LAYOUTS[n%5:]+LAYOUTS[:n%5]
+    def ok(L):
+        if L==prev_layout: return False
+        if L in("side","light") and len(pts)<3: return False
+        if L=="hero" and portrait not in STUDIO: return False
+        return True
+    kind=next((L for L in order if ok(L)),"panel")
+    if portrait in STUDIO and kind not in("hero","side") and ok("hero"): kind="hero"
+    last[portrait]=n;prev_layout=kind
     out=f"{OUT}/{p['date']}-{p['stream']}.jpg"
-    if kind=="hero": hero(out,kicker,setup,payoff,None,label,url)
+    if kind=="hero": hero(out,kicker,setup,payoff,None,label,url,portrait)
     elif kind=="side": side(out,portrait,kicker,setup,payoff,pts,label,url)
+    elif kind=="light": light(out,portrait,kicker,setup,payoff,pts,label,url)
+    elif kind=="full": full(out,portrait,kicker,setup,payoff,None,label,url)
     else: panel(out,portrait,kicker,setup,payoff,None,label,url)
     made.append((p["date"],p["stream"],kind,portrait,kicker))
 for m in made: print(*m,sep=" | ")

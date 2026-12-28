@@ -33,7 +33,7 @@ the Docs artifact "BAS video scripts, January to June 2027" (https://claude.ai/a
 
 ## Portrait posts (social/)
 
-`social/social.py` has three BAS layouts built around a portrait of Chale (panel, hero, side; 1080x1350) and `social/build_social.py`
+`social/social.py` has five BAS layouts built around a portrait of Chale (panel, full, side, light, hero; 1080x1350). build_social.py picks from 16 portraits by topic (never the same portrait within 6 posts) and rotates layouts so no two posts in a row match and `social/build_social.py`
 renders one per written post into `social/img/<date>-<course|book>.jpg`. The portraits are AI images of Chale (see `portraits.json`
 for their Canva media IDs). This repo is public, so the portraits and rendered images are git-ignored and must never be committed;
 keep them in a private store and point the PORTRAITS environment variable at a local copy.

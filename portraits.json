@@ -1,12 +1,108 @@
 {
- "note": "AI-generated portraits of Chale Dodge in Canva, made 28 Dec 2026 from his headshot (Canva media MAHe-aU3bBo) with Canva generate-image. Chale asked for him to appear in every visual. Use these media IDs with Canva tools (add_image, set_background, generate-image imageReferences). Approve with Chale before using a new one in a scheduled post.",
+ "note": "AI-generated portraits of Chale Dodge in Canva, made 28 Dec 2026 from his headshot (Canva media MAHe-aU3bBo) with Canva generate-image. Chale asked for him to appear in every visual. Use these media IDs with Canva tools (add_image, set_background, generate-image imageReferences). Chale approved the look on 28 Dec 2026. Local copies live in his private folder C:\\Users\\perce\\Downloads\\BAS social posts\\Portraits as chale-<scene>.jpg; never commit them (this repo is public).",
  "reference_headshot": "MAHe-aU3bBo",
  "portraits": [
-  {"id": "MAHe-fCYNM0", "scene": "Navy-to-teal BAS gradient, space above head for a headline", "ratio": "4:5", "use": "Branded LinkedIn and Facebook post templates"},
-  {"id": "MAHe-T3x25E", "scene": "Running a workshop at a whiteboard with a process map", "ratio": "4:5", "use": "Course posts: BA Leadership, BA Playbooks, Agile BA"},
-  {"id": "MAHe-X3m03o", "scene": "City office meeting room, laptop, towers behind", "ratio": "1:1", "use": "Instagram and Facebook squares, consulting and team-enquiry posts"},
-  {"id": "MAHe-TDSr0A", "scene": "Podcast studio with microphone, navy panels, teal light", "ratio": "16:9", "use": "YouTube thumbnails and video covers"},
-  {"id": "MAHe-UliNng", "scene": "Home office desk, task board on monitor", "ratio": "16:9", "use": "AI course promos (Copilot, Rovo, Practical AI), YouTube"},
-  {"id": "MAHe-XM5a4I", "scene": "Walking through a sandstone city courtyard", "ratio": "9:16", "use": "Reels, TikTok and Shorts covers, Stories"}
+  {
+   "id": "MAHe-fCYNM0",
+   "scene": "Navy-to-teal BAS gradient, space above head for a headline",
+   "ratio": "4:5",
+   "use": "Branded LinkedIn and Facebook post templates",
+   "scene_key": "gradient"
+  },
+  {
+   "id": "MAHe-T3x25E",
+   "scene": "Running a workshop at a whiteboard with a process map",
+   "ratio": "4:5",
+   "use": "Course posts: BA Leadership, BA Playbooks, Agile BA",
+   "scene_key": "workshop"
+  },
+  {
+   "id": "MAHe-X3m03o",
+   "scene": "City office meeting room, laptop, towers behind",
+   "ratio": "1:1",
+   "use": "Instagram and Facebook squares, consulting and team-enquiry posts",
+   "scene_key": "office"
+  },
+  {
+   "id": "MAHe-TDSr0A",
+   "scene": "Podcast studio with microphone, navy panels, teal light",
+   "ratio": "16:9",
+   "use": "YouTube thumbnails and video covers",
+   "scene_key": "podcast"
+  },
+  {
+   "id": "MAHe-UliNng",
+   "scene": "Home office desk, task board on monitor",
+   "ratio": "16:9",
+   "use": "AI course promos (Copilot, Rovo, Practical AI), YouTube",
+   "scene_key": "homeoffice"
+  },
+  {
+   "id": "MAHe-XM5a4I",
+   "scene": "Walking through a sandstone city courtyard",
+   "ratio": "9:16",
+   "use": "Reels, TikTok and Shorts covers, Stories",
+   "scene_key": "courtyard"
+  },
+  {
+   "id": "MAHe-k3NrWo",
+   "scene_key": "cafe",
+   "scene": "Laughing in a café, navy knit jumper",
+   "ratio": "4:5"
+  },
+  {
+   "id": "MAHe-t4ev_E",
+   "scene_key": "library",
+   "scene": "Thoughtful, hand on chin, library desk, white shirt",
+   "ratio": "4:5"
+  },
+  {
+   "id": "MAHe-jEfp8I",
+   "scene_key": "seminar",
+   "scene": "Explaining mid-sentence in a seminar room, navy suit",
+   "ratio": "16:9"
+  },
+  {
+   "id": "MAHe-uUcd24",
+   "scene_key": "stickies",
+   "scene": "Side-on at a sticky-note wall, grey shirt",
+   "ratio": "4:5"
+  },
+  {
+   "id": "MAHe-t9rlfc",
+   "scene_key": "armscrossed",
+   "scene": "Arms crossed, half smile, white studio with teal light",
+   "ratio": "1:1"
+  },
+  {
+   "id": "MAHe-q4TF6k",
+   "scene_key": "harbour",
+   "scene": "Walking a harbour promenade at golden hour, quarter-zip",
+   "ratio": "9:16"
+  },
+  {
+   "id": "MAHe-k-ffEk",
+   "scene_key": "standingdesk",
+   "scene": "Laughing at a laptop on a standing desk, blazer and black t-shirt",
+   "ratio": "16:9"
+  },
+  {
+   "id": "MAHe-ikGVr4",
+   "scene_key": "glassboard",
+   "scene": "Serious look over the shoulder at a glass board",
+   "ratio": "4:5"
+  },
+  {
+   "id": "MAHe-i65n_4",
+   "scene_key": "stool",
+   "scene": "Seated on a stool on a navy backdrop, green polo",
+   "ratio": "4:5"
+  },
+  {
+   "id": "MAHe-kCAIr4",
+   "scene_key": "meeting",
+   "scene": "Listening in a meeting, light blue shirt",
+   "ratio": "1:1"
+  }
  ]
 }
