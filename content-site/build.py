@@ -1,5 +1,5 @@
 # Builds the content calendar site into content-site/dist from the post plans.
-# Sources: linkedin2/january-posts.json, linkedin2/plan.json, linkedin-books/plan.json
+# Sources: linkedin2/january-posts.json, linkedin2/plan.json, linkedin-books/plan.json, content-site/videos.json
 # Status overrides: content-site/status.json  {"<platform>|<date>|<stream>": "Scheduled"}
 # LinkedIn posts with text count as Scheduled (batch tasks commit copy after scheduling it)
 import json,os,sys,shutil,datetime
@@ -47,7 +47,13 @@ for p in posts:
         items.append(dict(id=key,platform=pl,date=p["date"],time=TIMES[pl],stream=p["stream"],theme=p["theme"],title=p["title"],
             text=t or "",status=st,img=thumb(p["igimg"] if pl=="instagram" else p["img"]),
             writer=p.get("writer",""),brief=p.get("brief","")))
-items.sort(key=lambda x:(x["date"],["linkedin","facebook","instagram"].index(x["platform"]),x["stream"]))
+# weekly videos (scripts from the "BAS video scripts, January to June 2027" doc), one item each
+for v in json.load(open(f"{R}/content-site/videos.json")):
+    key=f"video|{v['date']}|{v['stream']}"
+    items.append(dict(id=key,platform="video",date=v["date"],time="8:30 am",stream=v["stream"],theme=f"Video script {v['number']}",
+        title=v["title"],text=v["text"],status=status.get(key) or "To record",img="",writer="",
+        brief="Record in that month's session; post as a YouTube Short, TikTok, Instagram Reel and LinkedIn video."))
+items.sort(key=lambda x:(x["date"],["linkedin","facebook","instagram","video"].index(x["platform"]),x["stream"]))
 built=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=11))).strftime("%-d %b %Y, %-I:%M %p")
 hub=json.load(open(f"{R}/content-site/hub.json"))
 data=json.dumps(dict(built=built,items=items,hub=hub),ensure_ascii=False)

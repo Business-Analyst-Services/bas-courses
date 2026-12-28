@@ -55,13 +55,13 @@ select{border:1px solid var(--line-strong);border-radius:2px;padding:7px 10px;ba
 main .wrap{padding-top:24px;padding-bottom:64px}
 .legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--slate);margin:0 0 14px;align-items:center}
 .legend i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px}
-.k-Scheduled{background:var(--teal)}.k-Ready{background:var(--navy-mid)}.k-To{background:#fff;border:1.5px dashed var(--line-strong)}
+.k-Scheduled{background:var(--teal)}.k-Ready{background:var(--navy-mid)}.k-To{background:#fff;border:1.5px dashed var(--line-strong)}.k-Rec{background:var(--teal-tint);border:1.5px dashed var(--teal)}
 
 /* status on chips and badges */
 .chip,.wcard{border-left:4px solid var(--line-strong)}
-.s-Scheduled{border-left-color:var(--teal)}.s-Ready{border-left-color:var(--navy-mid)}.s-To{border-left-style:dashed}
+.s-Scheduled{border-left-color:var(--teal)}.s-Ready{border-left-color:var(--navy-mid)}.s-To{border-left-style:dashed}.s-Rec{border-left-color:var(--teal);border-left-style:dashed}
 .badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 8px;white-space:nowrap;border:1px solid transparent}
-.b-Scheduled{background:var(--teal-tint);color:var(--navy)}.b-Ready{background:var(--surface);color:var(--navy-mid);border-color:var(--navy-mid)}.b-To{background:var(--surface);color:var(--slate);border:1px dashed var(--line-strong)}
+.b-Scheduled{background:var(--teal-tint);color:var(--navy)}.b-Ready{background:var(--surface);color:var(--navy-mid);border-color:var(--navy-mid)}.b-To{background:var(--surface);color:var(--slate);border:1px dashed var(--line-strong)}.b-Rec{background:var(--teal-tint);color:var(--navy);border:1px dashed var(--teal)}
 
 /* month view */
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--line);background:var(--line);gap:1px}
@@ -154,7 +154,7 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
  <div class="brandrow"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="2.5"/><text x="32" y="38.5" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="#fff">BAS</text></svg><div><b>Business Analyst Services</b><br><span>Practice leadership · Training · Advisory</span></div></div>
  <div class="eyebrow">Content calendar</div>
  <h1>What we post, <strong>where and when</strong></h1>
- <p class="lede">Courses and books on LinkedIn, Facebook and Instagram. <span class="hl">Goal: one clear post a day, every link tracked.</span></p>
+ <p class="lede">Courses and books on LinkedIn, Facebook, Instagram and weekly video. <span class="hl">Goal: one clear post a day, every link tracked.</span></p>
  <div class="stats" id="stats"></div>
  <div class="motif" aria-hidden="true">2027</div>
 </div></header>
@@ -169,13 +169,14 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
  <label class="chk"><input type="checkbox" data-pl="linkedin" checked><span class="pl">LI</span> LinkedIn</label>
  <label class="chk"><input type="checkbox" data-pl="facebook" checked><span class="pl">FB</span> Facebook</label>
  <label class="chk"><input type="checkbox" data-pl="instagram" checked><span class="pl">IG</span> Instagram</label>
+ <label class="chk"><input type="checkbox" data-pl="video" checked><span class="pl">VI</span> Video</label>
  <select id="stream" aria-label="Content"><option value="">Courses and books</option><option value="course">Courses</option><option value="book">Books</option></select>
- <select id="status" aria-label="Status"><option value="">Any status</option><option>Scheduled</option><option>Ready to schedule</option><option>To be written</option></select>
+ <select id="status" aria-label="Status"><option value="">Any status</option><option>Scheduled</option><option>Ready to schedule</option><option>To be written</option><option>To record</option></select>
  <div class="nav" id="nav"><button type="button" id="prev" aria-label="Previous">‹</button><strong id="plabel" aria-live="polite"></strong><button type="button" id="next" aria-label="Next">›</button><button type="button" id="tday">Today</button></div>
 </div></div>
 
 <main><div class="wrap">
- <div class="legend" id="legend"><span><i class="k-Scheduled"></i>Scheduled</span><span><i class="k-Ready"></i>Ready to schedule</span><span><i class="k-To"></i>To be written</span><span>All times Sydney.</span></div>
+ <div class="legend" id="legend"><span><i class="k-Scheduled"></i>Scheduled</span><span><i class="k-Ready"></i>Ready to schedule</span><span><i class="k-To"></i>To be written</span><span><i class="k-Rec"></i>Video to record</span><span>All times Sydney.</span></div>
  <div id="view"></div>
 </div></main>
 
@@ -188,8 +189,8 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
 
 <script>
 const DATA=/*DATA*/null;
-const PL={linkedin:["LI","LinkedIn"],facebook:["FB","Facebook"],instagram:["IG","Instagram"]};
-const ST=s=>s.split(" ")[0];
+const PL={linkedin:["LI","LinkedIn"],facebook:["FB","Facebook"],instagram:["IG","Instagram"],video:["VI","Video"]};
+const ST=s=>s==="To record"?"Rec":s.split(" ")[0];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const today=new Date(new Date().toLocaleString("en-US",{timeZone:"Australia/Sydney"}));
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -202,14 +203,14 @@ const dates=DATA.items.map(i=>i.date).sort(),FIRST=dates[0],LAST=dates[dates.len
 const clamp=s=>s<FIRST?FIRST:s>LAST?LAST:s;
 const months=[...new Set(dates.map(d=>d.slice(0,7)))];
 const VIEWS=["month","week","list","hub"];
-let state={view:"month",pl:new Set(["linkedin","facebook","instagram"]),stream:"",status:"",focus:clamp(TODAY)};
+let state={view:"month",pl:new Set(["linkedin","facebook","instagram","video"]),stream:"",status:"",focus:clamp(TODAY)};
 // remember view and position in the address bar, so a week can be shared or bookmarked
 (function(){const h=new URLSearchParams(location.hash.slice(1));if(VIEWS.includes(h.get("view")))state.view=h.get("view");if(/^\d{4}-\d\d-\d\d$/.test(h.get("d")||""))state.focus=clamp(h.get("d"))})();
 function filtered(){return DATA.items.filter(i=>state.pl.has(i.platform)&&(!state.stream||i.stream===state.stream)&&(!state.status||i.status===state.status))}
 function byDate(){const by={};filtered().forEach(i=>(by[i.date]=by[i.date]||[]).push(i));return by}
 function stats(){
  const it=filtered(),c=s=>it.filter(i=>i.status===s).length,up=it.filter(i=>i.date>=TODAY).sort((a,b)=>a.date.localeCompare(b.date))[0];
- document.getElementById("stats").innerHTML=[[c("Scheduled"),"Scheduled"],[c("Ready to schedule"),"Ready"],[c("To be written"),"To write"],[up?fmt(up.date,{day:"numeric",month:"short"}):"–","Next post"]]
+ document.getElementById("stats").innerHTML=[[c("Scheduled"),"Scheduled"],[c("Ready to schedule"),"Ready"],[c("To be written"),"To write"],[c("To record"),"To record"],[up?fmt(up.date,{day:"numeric",month:"short"}):"–","Next post"]]
   .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 }
 const ring=(p,big)=>`<span class="pl${big?" big":""}" title="${PL[p][1]}">${PL[p][0]}</span>`;
@@ -226,7 +227,7 @@ function week(){
  const start=monday(state.focus),by=byDate();let h="";
  for(let k=0;k<7;k++){const s=add(start,k),list=by[s]||[];
   h+=`<div class="wday${s===TODAY?" today":""}${k>4?" wkend":""}${list.length?"":" emptyday"}"><h3><span>${fmt(s,{weekday:"short"})}</span><b>${D(s).getDate()}</b></h3>`+
-   (list.length?list.map(i=>`<button class="wcard s-${ST(i.status)}" data-id="${esc(i.id)}">${i.img?`<img src="${i.img}" alt="" loading="lazy">`:`<div class="ph">Image to come</div>`}<div class="wb"><div class="wm">${ring(i.platform)}${i.time} · ${i.stream==="book"?"Books":"Courses"}</div><div class="wt">${esc(i.title)}</div><span class="badge b-${ST(i.status)}">${i.status}</span></div></button>`).join(""):`<div class="wnone">No posts</div>`)+`</div>`}
+   (list.length?list.map(i=>`<button class="wcard s-${ST(i.status)}" data-id="${esc(i.id)}">${i.img?`<img src="${i.img}" alt="" loading="lazy">`:`<div class="ph">${i.platform==="video"?"Video to record":"Image to come"}</div>`}<div class="wb"><div class="wm">${ring(i.platform)}${i.time} · ${i.stream==="book"?"Books":"Courses"}</div><div class="wt">${esc(i.title)}</div><span class="badge b-${ST(i.status)}">${i.status}</span></div></button>`).join(""):`<div class="wnone">No posts</div>`)+`</div>`}
  return `<div class="week">${h}</div>`;
 }
 function list(){
@@ -242,7 +243,7 @@ function hub(){
  const wk=DATA.items.filter(i=>i.date>=TODAY&&i.date<=E&&state.pl.has(i.platform)).sort((a,b)=>(a.date+a.platform).localeCompare(b.date+b.platform));
  let h='<div class="hub"><section><div class="eyebrow">This week</div><h2>Next <strong>7 days</strong></h2>';
  h+=wk.length?'<table class="tbl"><tr><th>Date</th><th>Channel</th><th>Post</th><th>Status</th></tr>'+wk.map(i=>`<tr data-id="${esc(i.id)}"><td class="nw"><b>${fmt(i.date)}</b>, ${i.time}</td><td class="nw"><span class="plc">${ring(i.platform)}${PL[i.platform][1]}</span></td><td>${esc(i.title)}</td><td><span class="badge b-${ST(i.status)}">${i.status}</span></td></tr>`).join("")+'</table>':'<p class="note">Nothing in the next 7 days for the selected channels.</p>';
- h+='</section><section><div class="eyebrow">Where we post</div><h2>Three <strong>channels</strong></h2><div class="cards">'+H.channels.map(c=>`<div class="card${c.state==="Active"?" dark":""}"><h3>${esc(c.name)} <span class="st st-${c.state}">${c.state}</span></h3><div class="acct">${esc(c.account)}</div><p>${esc(c.note)}</p></div>`).join("")+'</div></section>';
+ h+='</section><section><div class="eyebrow">Where we post</div><h2>Our <strong>channels</strong></h2><div class="cards">'+H.channels.map(c=>`<div class="card${c.state==="Active"?" dark":""}"><h3>${esc(c.name)} <span class="st st-${c.state}">${c.state}</span></h3><div class="acct">${esc(c.account)}</div><p>${esc(c.note)}</p></div>`).join("")+'</div></section>';
  h+='<section><div class="eyebrow">What runs by itself</div><h2>Scheduled <strong>tasks</strong></h2><table class="tbl"><tr><th>When</th><th>Task</th><th>What it does</th></tr>'+H.automation.map(a=>`<tr><td class="nw"><b>${esc(a.when)}</b></td><td>${esc(a.what)}</td><td>${esc(a.detail)}</td></tr>`).join("")+'</table></section>';
  h+='<section><div class="eyebrow">Where posts point</div><h2>Tracked <strong>links</strong></h2><div class="cards">'+H.links.map(l=>`<div class="card"><h3>${esc(l.label)}</h3><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url.replace(/^https:\/\//,"").replace(/\/$/,""))}</a><p>${esc(l.note)}</p></div>`).join("")+'</div>';
  h+='<table class="tbl" style="margin-top:16px"><tr><th>Parameter</th><th>Values used</th></tr>'+H.utm.map(u=>`<tr><td class="nw"><code>${u[0]}</code></td><td>${esc(u[1])}</td></tr>`).join("")+'</table></section></div>';
@@ -275,6 +276,7 @@ function open(id){
  let b="";
  if(i.img)b+=`<img src="${i.img}" alt="Image for this post">`;
  if(i.text){b+=`<div class="copy">${linkify(i.text)}</div><button class="btn" type="button" id="cbtn">Copy text</button>`;
+  if(i.platform==="video")b+=`<p class="note">${esc(i.brief)}<br>Script from the video scripts doc: <a href="https://claude.ai/artifact/RQU2NJ4MT5pGi235UMMgU8" target="_blank" rel="noopener">https://claude.ai/artifact/RQU2NJ4MT5pGi235UMMgU8</a></p>`;
   if(i.platform==="instagram")b+=`<p class="note">Instagram doesn't make links in captions clickable, so the caption points to the link in bio: guide.business-analyst.services/links.html</p>`}
  else b+=`<p class="note">Not written yet.${i.writer?` The scheduled task on ${i.writer} writes it, makes the image and schedules it.`:""}${i.brief?`<br><br><strong>Plan:</strong> ${esc(i.brief)}`:""}</p>`;
  document.getElementById("dbody").innerHTML=b;

@@ -17,6 +17,12 @@
    "account": "@businessanalystservices (profile live, not linked to the Page)",
    "state": "Waiting",
    "note": "Captions say 'link in bio' and point to guide.business-analyst.services/links.html. Link the Instagram account to the Facebook Page in Business Suite and the Monday task starts scheduling these."
+  },
+  {
+   "name": "Video",
+   "account": "YouTube, TikTok, Reels and LinkedIn video (accounts to set up)",
+   "state": "Waiting",
+   "note": "26 weekly scripts written; Chale records one session a month. YouTube channel and TikTok Business account still to set up."
   }
  ],
  "automation": [

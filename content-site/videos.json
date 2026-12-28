@@ -1,0 +1,210 @@
+[
+ {
+  "number": 1,
+  "date": "2027-01-07",
+  "title": "A team isn’t a practice",
+  "text": "Goes out: Thu 7 Jan · Pairs with: BA Leadership (Mon 4 Jan), “Start with the question you have” (Tue 5 Jan) · about 50 seconds\n\nHook: You can have a team of great analysts and still not have a BA practice.\n\nThe difference isn’t how good the people are. It’s how the work is set up.\n\nWithout a practice, every analyst works their own way. A small change gets the same effort as a major program. And the business can’t see what analysis is worth.\n\nWith one, you get shared standards, analysis sized to the work, capacity you can actually plan, and value the business recognises.\n\nClose: That’s what BA Leadership is about: two days building a practice plan for your own team. If you lead analysts, the course guide is linked below.\n\nOn screen: “A team ≠ a practice”, then the four “with a practice” points one by one. Link: guide.business-analyst.services/courses/leadership.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 2,
+  "date": "2027-01-14",
+  "title": "Shaping decisions or writing them up?",
+  "text": "Goes out: Thu 14 Jan · Pairs with: “Shaping decisions or writing them up?” (Tue 12 Jan) · about 55 seconds\n\nHook: Are your analysts shaping decisions, or just writing them up?\n\nHere’s the idea behind Chapter 1 of my book. Analysis is worth most before the money’s committed, while it can still change what gets funded. After that, it mostly improves how the chosen thing gets delivered.\n\nIn the book I model it at roughly ten to twenty times return before funding, and one to three times after. It’s a model to test against your own portfolio, not a guarantee. The direction is what matters.\n\nClose: Put your analysts in the room before the money’s spent. Volume I of the Business Analyst Practice Leadership Model shows how. Link below.\n\nOn screen: “Before funding: 10–20×” and “After: 1–3×”, with “modelled, not guaranteed” underneath. Link: books.business-analyst.services/volume-1/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 3,
+  "date": "2027-01-21",
+  "title": "Forty pages or four?",
+  "text": "Goes out: Thu 21 Jan · Pairs with: “Forty pages or four?” (Tue 19 Jan), course finder (Wed 20 Jan) · about 60 seconds\n\nHook: Why does a small change get forty pages of analysis, and a huge one get four?\n\nUsually because nobody decided how much analysis the work needed. Here’s the test I use.\n\nScore the work on five factors as small, medium or large. Mostly small is Bronze. Mostly medium is Silver. Mostly large, or any two large scores, is Gold. Borderline? Go up a tier.\n\nThe “any two large” rule is the one I’d underline. Two big factors are enough to need full depth, even when everything else looks simple.\n\nClose: It’s not about less analysis. It’s the right amount, decided before the work starts. The full tier test is in Volume I. Link below.\n\nOn screen: the three tiers as stacked blocks, then “Any two large → Gold”. Link: books.business-analyst.services/volume-1/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 4,
+  "date": "2027-01-28",
+  "title": "Copilot or Rovo?",
+  "text": "Goes out: Thu 28 Jan · Pairs with: last week of January dates (Mon 25 Jan), February dates (Fri 29 Jan) · about 55 seconds\n\nHook: Copilot or Rovo? For a business analyst, they do two different jobs.\n\nMicrosoft Copilot works where your documents, data, meetings and email live. Atlassian Rovo works where your backlog and team knowledge live.\n\nWith Copilot, the skill is having the right prompt ready at each step of your work, then turning that collection into an agent. With Rovo, it’s designing agents with one clear job, handing work between them across Jira and Confluence, and putting a person at every checkpoint.\n\nClose: I run a one-day course on each, on 23 and 24 February. If your organisation uses both, they work as a pair. Details below.\n\nOn screen: split screen, “Copilot: documents, data, meetings, email” against “Rovo: backlog and team knowledge”. Link: guide.business-analyst.services",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 5,
+  "date": "2027-02-01",
+  "title": "Are you 29 days short?",
+  "text": "Goes out: Mon 1 Feb · Pairs with: BA Leadership 9 to 10 Feb (Tue 2 Feb), “29 days short” (Wed 3 Feb) · about 55 seconds\n\nHook: “The BA team is stretched” isn’t a capacity plan.\n\nHere’s a worked example from Volume II. A practice of eight analysts. Demand next quarter: 375 BA days. Plannable supply: 346. So they’re 29 days short.\n\nOnce the gap is a number, the conversation changes. It stops being “we’re stretched” and becomes “we’re 29 days short, so which work moves?” Without that number, the practice gets staffed by whoever asks loudest.\n\nClose: The figures are illustrative; the method is the point. Capacity is one of four questions we work through in BA Leadership, live online on 9 and 10 February. Link below.\n\nOn screen: “Demand 375 days”, “Supply 346 days”, then “Gap: 29 days” in teal. Link: guide.business-analyst.services/courses/leadership.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 6,
+  "date": "2027-02-08",
+  "title": "Defer, descale, rebalance",
+  "text": "Goes out: Mon 8 Feb · Pairs with: BA Playbooks 16 Feb (Tue 9 Feb), “Defer, descale, rebalance” (Wed 10 Feb) · about 50 seconds\n\nHook: You’re 29 analyst days short next quarter. You’ve got three moves.\n\nOne: defer. Move a piece of shaping work to next quarter. Two: descale. Check each change request before you commit effort. Three: rebalance. Move work from an overloaded analyst to one with capacity.\n\nHere’s the catch. Rebalancing fixes who’s overloaded, but the total gap stays exactly the same. Only deferring and descaling shrink it.\n\nClose: That’s why capacity decisions belong in the portfolio forum, with the people who own the work, not just inside the BA team. The worked example is in Volume II. Link below.\n\nOn screen: the three moves numbered, with “rebalance” greyed out against “gap unchanged”. Link: books.business-analyst.services/volume-2/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 7,
+  "date": "2027-02-15",
+  "title": "When your best analyst leaves",
+  "text": "Goes out: Mon 15 Feb · Pairs with: “When your best analyst leaves” (Wed 17 Feb) · about 50 seconds\n\nHook: What happens to your BA practice when your best analyst leaves?\n\nIf the honest answer is “their way of working leaves with them”, your practice depends on people, not standards.\n\nOne answer is a Business Analysis Centre of Excellence. Chapter 3 of Volume I covers what one costs and returns, a 24-month build, and two composite case studies. But the section I’d read first is “when not to build one”. A centre of excellence isn’t the right answer for every organisation.\n\nClose: Start by asking whether you’re ready. The chapter’s five playbooks begin with a readiness check. Link below.\n\nOn screen: “People, or standards?”, then “Read first: when not to build one”. Link: books.business-analyst.services/volume-1/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 8,
+  "date": "2027-02-22",
+  "title": "Peer review every AI output",
+  "text": "Goes out: Mon 22 Feb · Pairs with: “Peer review every AI output” (Tue 23 Feb), Practical AI cohort starting Thu 25 Feb · about 60 seconds\n\nHook: The most useful AI rule I give analysts isn’t about prompts.\n\nIt’s this: every AI output gets a second pair of human eyes before it goes anywhere. Not because the AI is always wrong. Because it’s confidently wrong often enough that you can’t tell which time this is.\n\nSo a colleague reviews the AI draft the way they’d review yours. They check it against the source, not just for sense. And anything going to a stakeholder has a named human owner.\n\nRule two: sensitive data never goes in. If you wouldn’t email it to a stranger, don’t paste it into a chat window.\n\nClose: Rules like these are week one of Practical AI. The next six-week cohort starts this Thursday, 25 February. Link below.\n\nOn screen: “Rule 1: a human checks every AI output”, “Rule 2: sensitive data never goes in”. Link: guide.business-analyst.services/courses/ai.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 9,
+  "date": "2027-03-01",
+  "title": "A playbook on the shelf",
+  "text": "Goes out: Mon 1 Mar · Pairs with: “A playbook on the shelf vs in use” (Tue 2 Mar), “Five things every prompt should do” (Wed 3 Mar) · about 50 seconds\n\nHook: Every BA team I’ve worked with has templates. Far fewer have a way of working.\n\nThe difference is whether people reach for the playbook on a busy Tuesday, or fill in the template at the end to tick a box.\n\nThree things make playbooks stick. They’re short enough to use in the moment. Each one comes with a worked example, not just a blank page. And the team uses them on real work together, at least once.\n\nThat last one matters most. A playbook you’ve used on a live problem is one you’ll use again.\n\nClose: What’s the one template your team actually uses? Tell me in the comments.\n\nOn screen: “On the shelf” against “In use”, then the three points. Link: guide.business-analyst.services/courses/playbooks.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 10,
+  "date": "2027-03-08",
+  "title": "Agents need a job and a checkpoint",
+  "text": "Goes out: Mon 8 Mar · Pairs with: “Agents need a job and a checkpoint” (Tue 9 Mar) · about 50 seconds\n\nHook: The fastest way to lose trust in AI agents is to give one a vague job and no checkpoint.\n\nWhen I design agents for BA work, each one gets three things. One clear job, for example checking new Jira issues for duplicates. A defined handoff: what it passes on, and to whom. And a human checkpoint wherever judgement matters.\n\nAgents bolted on end up as a chatbot nobody trusts. Agents designed in become part of how the team works.\n\nClose: Start with one agent, one job, and one person who checks its work. Then add the next.\n\nOn screen: three labels, “Job”, “Handoff”, “Checkpoint”, appearing in turn. Link: guide.business-analyst.services/courses/rovo.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 11,
+  "date": "2027-03-15",
+  "title": "The two-week question",
+  "text": "Goes out: Mon 15 Mar · Pairs with: “The two-week question” (Thu 11 Mar), April dates (Tue 16 Mar) · about 45 seconds\n\nHook: Two weeks after every course, I ask each participant one question.\n\nWhat have you used since?\n\nNot what they enjoyed. Not what they learned. What they’ve actually used on real work.\n\nIf the answer is nothing, the problem usually isn’t the content. It’s that nothing in the person’s week made space to try it.\n\nClose: So before any course, pick one piece of live work to apply it to in the following fortnight. That goes for ours too: April dates are now open. Link below.\n\nOn screen: “What have you used since?” held for the whole middle section. Link: guide.business-analyst.services",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 12,
+  "date": "2027-03-22",
+  "title": "Strategy to sprint in three steps",
+  "text": "Goes out: Mon 22 Mar · Pairs with: “Line of sight from strategy to sprint” (Thu 25 Mar) · about 50 seconds\n\nHook: Here’s a quick test for any organisation.\n\nPick a story from this sprint. Can you trace it back to a strategic goal in three steps or fewer? Story, initiative, goal.\n\nIf you can’t, one of the links is missing. Usually it’s the middle one: initiatives that were approved but never framed around an outcome.\n\nBusiness analysts are well placed to fix this, because they work at every level. But only if someone asks them to connect the levels, not just fill in the backlog.\n\nClose: That’s the idea behind Agile Horizons: three one-day sessions, one for each level. April dates are in the guide. Link below.\n\nOn screen: “Story → Initiative → Goal”, with the middle arrow flashing as the missing link. Link: guide.business-analyst.services/courses/horizons.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 13,
+  "date": "2027-03-29",
+  "title": "Five things every prompt should do",
+  "text": "Goes out: Mon 29 Mar · Pairs with: Practical AI cohort 3 last call (Tue 30 Mar) · about 55 seconds\n\nHook: What makes an AI prompt safe enough to use on real BA work?\n\nIn the BA Prompt Forge Playbook, every prompt does five things. It asks questions before it writes. It flags what it can’t verify. It explains its reasoning and sources. It stops if real personal data appears. And it fixes the shape of the output so it can be checked.\n\nNone of these make the AI smarter. They make its output easier to check, and that’s what lets a BA put their name to it.\n\nClose: Pick one prompt you use every week and count how many of the five it does. If you want six weeks of this on your own work, Practical AI cohort 3 starts Thursday 8 April. Link below.\n\nOn screen: a checklist of the five, ticking off one by one. Link: guide.business-analyst.services/courses/ai.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 14,
+  "date": "2027-04-05",
+  "title": "Setup problems, not people problems",
+  "text": "Goes out: Mon 5 Apr · Pairs with: BA Leadership 13 to 14 Apr and Agile BA 15 to 16 Apr (Tue 6 Apr) · about 55 seconds\n\nHook: Most BA practice problems aren’t people problems. They’re setup problems.\n\nAnalysts sitting in the wrong place. Every piece of work getting the same effort. No way to plan capacity. And no clear story about what the practice is worth.\n\nSo BA Leadership works through four questions. Where should our analysts sit? How much analysis does this work need? Do we have enough analysts for next quarter? And how do we show what the practice is worth? You leave with a practice plan for your own team.\n\nClose: Next dates: 13 and 14 April, live online, with Agile BA on 15 and 16 April. Link below.\n\nOn screen: the four questions stacking up one at a time. Link: guide.business-analyst.services/courses/leadership.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 15,
+  "date": "2027-04-12",
+  "title": "Should you build a centre of excellence?",
+  "text": "Goes out: Mon 12 Apr · Pairs with: “When not to build a centre of excellence” (Wed 7 Apr), “A 24-month CoE build” (Wed 14 Apr) · about 50 seconds\n\nHook: Before you build a BA centre of excellence, ask whether you should.\n\nA centre of excellence takes money and time. Volume I sets out a 24-month build. So the first playbook in Chapter 3 is a readiness diagnostic, not a design. It’s there to tell you if now isn’t the time.\n\nIf it is the time, the next playbooks take you through the business case and the operating model, and finally how to report the value back.\n\nClose: Not every organisation needs one. The ones that do should know why. Link below.\n\nOn screen: “Ready?” with a tick and a cross, then “24-month build”. Link: books.business-analyst.services/volume-1/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 16,
+  "date": "2027-04-19",
+  "title": "A licence isn’t a skill",
+  "text": "Goes out: Mon 19 Apr · Pairs with: “What makes a good prompt” (Tue 20 Apr), Copilot 27 Apr and Rovo 28 Apr (Thu 15 Apr) · about 50 seconds\n\nHook: Most organisations already pay for Copilot. Few analysts use it for more than meeting summaries.\n\nThe gap isn’t the tool. It’s having the right prompt ready at the right moment in your work.\n\nSo I get analysts to build a prompt collection as they go. One prompt for each repeatable task: summarising interviews, drafting stories, checking acceptance criteria. Each one tested on real work, then refined. Then shared with the team, so the good ones spread.\n\nClose: Once a prompt collection works, turning it into an agent is a small step. What’s the one prompt you use every week?\n\nOn screen: “Licence ≠ skill”, then the three example tasks. Link: guide.business-analyst.services/courses/copilot.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 17,
+  "date": "2027-04-26",
+  "title": "Process maps people actually read",
+  "text": "Goes out: Mon 26 Apr · Pairs with: “Process maps people actually read” (Tue 27 Apr), Practical AI cohort 4 opening (Thu 29 Apr) · about 45 seconds\n\nHook: If your process map needs a walkthrough to make sense, it isn’t finished.\n\nThe maps that get used have a few things in common. One page, not a wall. A clear start and end, named in the business’s words. Swimlanes for the people who hand work to each other, because the handoffs are where things go wrong. And the pain points marked on the map itself, not in a separate list.\n\nClose: What’s your rule for a map people actually read? Tell me below.\n\nOn screen: a simple four-lane map building up, with a teal marker on one handoff. Link: guide.business-analyst.services/courses/playbooks.html\n\nNote: this one is practice opinion rather than a fact from the books or the guide. Swap in your own rules if yours differ.",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 18,
+  "date": "2027-05-03",
+  "title": "What stays human",
+  "text": "Goes out: Mon 3 May · Pairs with: “What stays human” (Tue 4 May), Practical AI cohort 4 from 20 May · about 50 seconds\n\nHook: AI can draft most of a BA’s documents. That doesn’t mean it should decide anything.\n\nHere’s how I split it. AI drafts: interview summaries, first-cut stories, test cases, options to compare. People decide: what the problem actually is, which option goes forward, what gets signed off, and anything a stakeholder will hold someone accountable for.\n\nAnd every AI draft gets a human reviewer who checks it against the source.\n\nClose: Practical AI finishes with your own toolkit and clear rules for what stays human. Cohort 4 starts Thursday 20 May. Link below.\n\nOn screen: two columns, “AI drafts” and “People decide”, filling in as you speak. Link: guide.business-analyst.services/courses/ai.html\n\nNote: the split is your practice view; adjust the examples to how you teach it.",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 19,
+  "date": "2027-05-10",
+  "title": "150 prompts and a scorecard",
+  "text": "Goes out: Mon 10 May · Pairs with: “Volume 2 and BA Prompt Forge” (Thu 6 May), “A ten-point prompt scorecard” (Wed 12 May) · about 50 seconds\n\nHook: A prompt library only helps if the team trusts it.\n\nMost teams keep prompts in someone’s personal folder, and nobody knows which ones work. The BA Prompt Forge Playbook in Volume II takes a different approach: 50 BA services, three prompts each, 150 in all, plus a ten-point scorecard for judging what a prompt actually produces.\n\nBecause the question isn’t “is this a clever prompt?” It’s “would I put my name to what it gave me?”\n\nClose: The prompts are licensed CC BY 4.0, so you can adapt them for your own team. Link below.\n\nOn screen: “50 services × 3 prompts = 150”, then “Would I put my name to it?”. Link: books.business-analyst.services/volume-2/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 20,
+  "date": "2027-05-17",
+  "title": "Stakeholder registers that earn their keep",
+  "text": "Goes out: Mon 17 May · Pairs with: “Stakeholder registers that earn their keep” (Thu 13 May), June dates (Tue 18 May) · about 45 seconds\n\nHook: Most stakeholder registers are filled in once and never opened again.\n\nA register earns its keep when it changes what you do this week. So keep it to what drives action: who’s affected, what they care about, how much influence they have, and what you’re doing about it.\n\nThen open it every time something changes, whether it’s a new risk, a new decision or a slipped date, and ask who needs to hear first.\n\nClose: A stakeholder register is one of the BA Playbooks templates, with a worked example. June dates are now open. Link below.\n\nOn screen: a four-column register appearing, with “Who hears first?” highlighted. Link: guide.business-analyst.services/courses/playbooks.html\n\nNote: practice opinion; change the columns to the ones you recommend.",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 21,
+  "date": "2027-05-24",
+  "title": "Read the return figures honestly",
+  "text": "Goes out: Mon 24 May · Pairs with: “Showing what the practice is worth” (Tue 25 May), “Reading the return figures honestly” (Wed 26 May) · about 50 seconds\n\nHook: Ten to twenty times return. Treat that number carefully, including when it’s mine.\n\nIn Volume I, I model an analyst’s return at roughly ten to twenty times before funding and one to three times after, with a conservative base case of about seven and a half times.\n\nThose are modelled figures. They’re there to be tested, not quoted. The honest way to use them is to test the model against your own portfolio: when did analysts get involved, and what changed because of it?\n\nClose: Direction first, precision later. Put analysts in the room before the money’s spent, then measure what happens. Link below.\n\nOn screen: “10–20× before”, “1–3× after”, “7.5× base case”, then “A model to test”. Link: books.business-analyst.services/volume-1/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 22,
+  "date": "2027-05-31",
+  "title": "Spend the budget on the team",
+  "text": "Goes out: Mon 31 May · Pairs with: BA Leadership 8 to 9 Jun (Tue 1 Jun), BA Playbooks 15 Jun (Thu 3 Jun) · about 50 seconds\n\nHook: If you’ve got training budget left before 30 June, spend it on the team, not one person.\n\nTraining one analyst changes one person’s work. Training the team changes how the practice works.\n\nEvery BAS course can run as a group booking on a public date, or in-house on your own scenarios and tools. June has BA Leadership on 8 and 9 June, Agile BA on 10 and 11 June, and BA Playbooks on 15 June.\n\nClose: For three or more analysts, send a team enquiry through the guide and I’ll come back within one business day. Link below.\n\nOn screen: “One analyst → one person’s work”, “The team → the practice”, then the three June dates. Link: guide.business-analyst.services (team enquiry form)",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 23,
+  "date": "2027-06-07",
+  "title": "Gold isn’t better than Bronze",
+  "text": "Goes out: Mon 7 Jun · Pairs with: Agile Horizons 16 to 18 Jun (Tue 8 Jun), “Gold isn’t better than Bronze” (Wed 9 Jun) · about 45 seconds\n\nHook: Gold isn’t better than Bronze.\n\nIn the delivery model from Volume I, the tier is about fit, not quality. Small work done at Gold depth isn’t thorough. It’s slow, it’s expensive, and it buries the decisions that matter under paperwork.\n\nOver-analysis is a cost too. A Bronze piece of work needs six documents, not twenty-six. Gold earns the full set because the work is genuinely large.\n\nClose: Match the depth to the work, and decide it before the work starts. Link below.\n\nOn screen: “Gold ≠ better”, then “Bronze: 6 documents” against “Gold: 26”. Link: books.business-analyst.services/volume-1/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 24,
+  "date": "2027-06-14",
+  "title": "Bring a number to the portfolio forum",
+  "text": "Goes out: Mon 14 Jun · Pairs with: team training before 30 June (Tue 15 Jun), “The portfolio forum” (Wed 16 Jun) · about 50 seconds\n\nHook: Your BA team can’t fix a capacity gap on its own.\n\nWhen a practice is short of analyst days, there are three moves: defer work, descale it, or rebalance it between analysts. The team can rebalance by itself, but that only moves the load around. Deferring and descaling are what close the gap, and they need the people who own the work.\n\nSo take two things to the portfolio forum: the gap as a number of BA days, and the options for closing it.\n\nClose: Capacity decisions belong with the work’s owners. Volume II shows the worked example. Link below.\n\nOn screen: “Gap: __ BA days” and “Options: defer, descale”. Link: books.business-analyst.services/volume-2/",
+  "stream": "book",
+  "status": "To record"
+ },
+ {
+  "number": 25,
+  "date": "2027-06-21",
+  "title": "Six months of teaching AI to BAs",
+  "text": "Goes out: Mon 21 Jun · Pairs with: “Six months of teaching AI to BAs: what changed” (Thu 17 Jun) · about 60 seconds\n\nThis one is yours to fill in, from what you saw across the four Practical AI cohorts and the Copilot and Rovo days. Use this frame and talk it rather than read it:\n\n1. Hook: “I’ve spent six months teaching AI to business analysts. Here’s what changed.”\n\n2. What surprised you: one thing analysts found harder or easier than you expected.\n\n3. What stuck: the habit people were still using when you asked the two-week question.\n\n4. What you’d tell a BA starting now: one sentence.\n\n5. Close: “The next Practical AI dates are in the guide. Link below.”\n\nOnly use observations you’ve actually seen; no numbers you haven’t counted. Link: guide.business-analyst.services/courses/ai.html",
+  "stream": "course",
+  "status": "To record"
+ },
+ {
+  "number": 26,
+  "date": "2027-06-28",
+  "title": "Set it up, then run it",
+  "text": "Goes out: Mon 28 Jun · Pairs with: July to December dates (Tue 29 Jun), “Set it up, then run it” (Wed 30 Jun) · about 55 seconds\n\nHook: Two books, one simple split. Volume I sets up a BA practice. Volume II runs it.\n\nVolume I covers where analysts sit, how much analysis each piece of work needs, and when a centre of excellence makes sense. Volume II is about running the practice: capacity, team types and role boundaries, and one-page playbooks that fit one operating rhythm, including the BA Prompt Forge.\n\nYou don’t need to read either cover to cover. Start with the question you have.\n\nClose: If you’d like to train with me in the second half of the year, the July to December dates are in the guide. Link below.\n\nOn screen: “Volume I: set it up”, “Volume II: run it”. Link: books.business-analyst.services\n\nNote: only mention July to December dates if they’re on sale in Humanitix by the time you record; otherwise close on “start with the question you have”.",
+  "stream": "book",
+  "status": "To record"
+ }
+]
