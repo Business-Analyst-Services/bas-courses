@@ -19,10 +19,22 @@
    "note": "Captions say 'link in bio' and point to guide.business-analyst.services/links.html. Link the Instagram account to the Facebook Page in Business Suite and the Monday task starts scheduling these."
   },
   {
-   "name": "Video",
-   "account": "YouTube, TikTok, Reels and LinkedIn video (accounts to set up)",
-   "state": "Waiting",
-   "note": "26 weekly scripts written; Chale records one session a month. YouTube channel and TikTok Business account still to set up."
+   "name": "Recording",
+   "account": "Chale, one recording session a month",
+   "state": "Active",
+   "note": "26 weekly scripts written. Each recording is posted to YouTube and TikTok, and cross-posted as an Instagram Reel and a LinkedIn video."
+  },
+  {
+   "name": "YouTube",
+   "account": "Business Analyst Services, @BusinessAnalystServices",
+   "state": "Active",
+   "note": "Channel created 28 December. One Short a week from the recordings, 5:30 pm, course link in the description."
+  },
+  {
+   "name": "TikTok",
+   "account": "Business Analyst Services, TikTok for Business",
+   "state": "Active",
+   "note": "Account created 28 December. One TikTok a week from the recordings, 5:30 pm; links go in the bio."
   }
  ],
  "automation": [
@@ -62,6 +74,11 @@
    "label": "Instagram",
    "url": "https://www.instagram.com/businessanalystservices/",
    "note": "Set the bio link to the link-in-bio page"
+  },
+  {
+   "label": "YouTube",
+   "url": "https://www.youtube.com/@BusinessAnalystServices",
+   "note": "Shorts from the weekly recordings; course link in each description"
   },
   {
    "label": "Books",
