@@ -32,6 +32,14 @@ for p in json.load(open(f"{R}/linkedin-books/plan.json")):
         writer=run_for(p["date"],BOOK_RUNS),brief=p.get("brief","")))
 TIMES={"linkedin":"8:30 am","facebook":"8:30 am","instagram":"8:30 am"}
 items=[];imgs={}
+# Portrait images with Chale (social/img, kept out of git: staged from his private "BAS social posts" folder).
+# Instagram always uses them; Facebook unless already scheduled with the earlier image; LinkedIn for posts after 25 Mar 2027
+# (posts to 25 Mar were scheduled with the earlier images).
+# Off unless SOCIAL_ON_SITE=1: the site and its repo branch are public, so Chale decides before his portraits appear there.
+def pick(p,pl,st):
+    sp=f"social/img/{p['date']}-{p['stream']}.jpg"
+    if os.environ.get("SOCIAL_ON_SITE")=="1" and os.path.exists(f"{R}/{sp}") and (pl=="instagram" or (pl=="facebook" and st!="Scheduled") or (pl=="linkedin" and p["date"]>"2027-03-25")): return sp
+    return p["igimg"] if pl=="instagram" else p["img"]
 def thumb(path):
     if not path: return ""
     if path not in imgs:
@@ -45,7 +53,7 @@ for p in posts:
         # LinkedIn copy is only committed to the plans once it has been scheduled, so written LinkedIn posts count as Scheduled
         st=status.get(key) or ("Scheduled" if pl=="linkedin" and t else ("Ready to schedule" if t else "To be written"))
         items.append(dict(id=key,platform=pl,date=p["date"],time=TIMES[pl],stream=p["stream"],theme=p["theme"],title=p["title"],
-            text=t or "",status=st,img=thumb(p["igimg"] if pl=="instagram" else p["img"]),
+            text=t or "",status=st,img=thumb(pick(p,pl,st)),
             writer=p.get("writer",""),brief=p.get("brief","")))
 # weekly videos (scripts from the "BAS video scripts, January to June 2027" doc), one item each
 for v in json.load(open(f"{R}/content-site/videos.json")):
