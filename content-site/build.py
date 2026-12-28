@@ -38,7 +38,7 @@ items=[];imgs={}
 # On with SOCIAL_ON_SITE=1 (Chale asked for the portrait posts on the site on 28 Dec 2026). The weekly task stages social/img from his private folder first.
 def pick(p,pl,st):
     sp=f"social/img/{p['date']}-{p['stream']}.jpg"
-    if os.environ.get("SOCIAL_ON_SITE")=="1" and os.path.exists(f"{R}/{sp}") and (pl=="instagram" or (pl=="facebook" and st!="Scheduled") or pl=="linkedin"): return sp
+    if os.environ.get("SOCIAL_ON_SITE")=="1" and os.path.exists(f"{R}/{sp}") and (pl=="instagram" or pl=="facebook" or pl=="linkedin"): return sp
     return p["igimg"] if pl=="instagram" else p["img"]
 def thumb(path):
     if not path: return ""
