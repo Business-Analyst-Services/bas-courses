@@ -41,5 +41,8 @@
  "facebook|2027-01-20|course": "Scheduled",
  "facebook|2027-01-22|course": "Scheduled",
  "facebook|2027-01-25|course": "Scheduled",
- "video|2026-12-29|course": "Recorded"
+ "video|2026-12-29|course": "Recorded",
+ "linkedin|2026-12-29|extra": "Scheduled",
+ "facebook|2026-12-29|extra": "Scheduled",
+ "youtube|2026-12-29|extra": "Scheduled"
 }
