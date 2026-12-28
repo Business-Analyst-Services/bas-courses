@@ -29,37 +29,22 @@
   {
    "when": "Every Monday, 9:14 am",
    "what": "Facebook and Instagram top-up",
-   "detail": "Schedules any written posts due in the next 28 days that aren't scheduled yet, then refreshes this site. Runs to 30 June."
+   "detail": "Schedules written posts due in the next 28 days that aren't scheduled yet, each with a portrait post of Chale from his private folder, then refreshes this site. Runs to 30 June."
   },
   {
    "when": "27 Jan, 10:17 am",
-   "what": "LinkedIn courses: 30 Mar to 22 Apr",
-   "detail": "Writes, illustrates and schedules the course posts in this range."
-  },
-  {
-   "when": "27 Jan, 10:47 am",
-   "what": "LinkedIn books: 31 Mar to 21 Apr",
-   "detail": "Writes, illustrates and schedules the book posts in this range."
+   "what": "LinkedIn: courses 30 Mar to 22 Apr, books 31 Mar to 21 Apr",
+   "detail": "Writes the posts, makes portrait images with Chale, schedules them and updates the launch kit."
   },
   {
    "when": "26 Feb, 10:17 am",
-   "what": "LinkedIn courses: 27 Apr to 25 May",
-   "detail": "As above."
-  },
-  {
-   "when": "26 Feb, 10:47 am",
-   "what": "LinkedIn books: 28 Apr to 19 May",
+   "what": "LinkedIn: courses 27 Apr to 25 May, books 28 Apr to 19 May",
    "detail": "As above. Checks whether Volume II has launched."
   },
   {
    "when": "1 Apr, 10:17 am",
-   "what": "LinkedIn courses: 27 May to 29 Jun",
-   "detail": "As above. Only names July to December dates if they're on sale."
-  },
-  {
-   "when": "1 Apr, 10:47 am",
-   "what": "LinkedIn books: 26 May to 30 Jun",
-   "detail": "As above, including the Volume II update slot on 2 June."
+   "what": "LinkedIn: courses 27 May to 29 Jun, books 26 May to 30 Jun",
+   "detail": "As above, including the Volume II update on 2 June. Only names July to December dates if they're on sale."
   }
  ],
  "links": [
