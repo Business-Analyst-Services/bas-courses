@@ -63,6 +63,11 @@
    "when": "6 Jan 2027, 9:47 am (once)",
    "what": "TikTok profile tidy-up",
    "detail": "Changes the @businessanalystservices display name to \"Business Analyst Services\" (TikTok allows it after 5 Jan) and adds the bio if it's still empty. Runs in Chrome on Chale's computer; changes nothing else."
+  },
+  {
+   "when": "Daily, 7:43 am",
+   "what": "Social analytics refresh",
+   "detail": "Reads the numbers and unanswered comments for calendar posts that have gone out, in Chrome on Chale's computer, and updates the Analytics view. Read only: it never replies or posts. Sends a notification only when comments are waiting or a channel couldn't be read."
   }
  ],
  "links": [
