@@ -63,10 +63,10 @@
    {
     "platform": "TikTok",
     "format": "Video",
-    "views": null,
-    "reactions": null,
-    "comments": null,
-    "shares": null,
+    "views": 0,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
     "link": "https://www.tiktok.com/@businessanalystservices",
     "label": null
    }
