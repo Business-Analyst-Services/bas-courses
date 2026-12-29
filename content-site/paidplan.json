@@ -1,0 +1,673 @@
+{
+ "budget": 1000,
+ "rate": 0.69,
+ "days": 181,
+ "months": [
+  "2027-01",
+  "2027-02",
+  "2027-03",
+  "2027-04",
+  "2027-05",
+  "2027-06"
+ ],
+ "breakeven": [
+  {
+   "what": "One one-day course seat from February",
+   "price": 995
+  },
+  {
+   "what": "One two-day course seat from February",
+   "price": 1995
+  },
+  {
+   "what": "One Practical AI place from February",
+   "price": 2495
+  },
+  {
+   "what": "Two one-day seats at January founding prices",
+   "price": 1190
+  }
+ ],
+ "options": [
+  {
+   "id": "bursts",
+   "name": "Launch bursts",
+   "tag": "Recommended",
+   "total": 1000,
+   "summary": "Short pushes in the week each set of course dates or a Practical AI cohort opens. All five channels, with LinkedIn at its minimum for four one-week bursts.",
+   "good": [
+    "Money lands when there is something to book",
+    "Uses LinkedIn, the best place to reach BAs by job title, without needing a big budget",
+    "Four LinkedIn bursts give a fair test of which message works"
+   ],
+   "watch": [
+    "Quiet months (February and April) get only Meta and TikTok",
+    "LinkedIn at its US$10-a-day minimum is a test, not a full campaign",
+    "TikTok gets only small boosts from the app, because Ads Manager's minimum is too high"
+   ],
+   "plan": [
+    {
+     "start": "2027-01-25",
+     "end": "2027-01-30",
+     "platform": "linkedin",
+     "amount": 100,
+     "what": "Boost the last week of January founding prices, then February dates",
+     "ids": [
+      "linkedin|2027-01-25|course",
+      "linkedin|2027-01-29|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-01-25",
+     "end": "2027-01-31",
+     "platform": "meta",
+     "amount": 60,
+     "what": "Same message to Sydney BAs and project people",
+     "ids": [
+      "facebook|2027-01-25|course",
+      "instagram|2027-01-25|course",
+      "facebook|2027-01-29|course",
+      "instagram|2027-01-29|course"
+     ]
+    },
+    {
+     "start": "2027-01-29",
+     "end": "2027-02-04",
+     "platform": "youtube",
+     "amount": 30,
+     "what": "Promote the short Three paths, seven courses",
+     "ids": [
+      "youtube|2027-01-29|course"
+     ]
+    },
+    {
+     "start": "2027-02-18",
+     "end": "2027-02-24",
+     "platform": "meta",
+     "amount": 70,
+     "what": "Practical AI cohort 2, starting 25 Feb",
+     "ids": [
+      "facebook|2027-02-18|course",
+      "instagram|2027-02-18|course"
+     ]
+    },
+    {
+     "start": "2027-02-19",
+     "end": "2027-02-22",
+     "platform": "tiktok",
+     "amount": 20,
+     "what": "Promote the short One workshop won't change how you use AI",
+     "ids": [
+      "tiktok|2027-02-19|course"
+     ]
+    },
+    {
+     "start": "2027-03-16",
+     "end": "2027-03-21",
+     "platform": "linkedin",
+     "amount": 100,
+     "what": "April dates are open",
+     "ids": [
+      "linkedin|2027-03-16|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-03-17",
+     "end": "2027-03-23",
+     "platform": "youtube",
+     "amount": 30,
+     "what": "Promote the short What's on in April",
+     "ids": [
+      "youtube|2027-03-17|course"
+     ]
+    },
+    {
+     "start": "2027-03-23",
+     "end": "2027-03-29",
+     "platform": "meta",
+     "amount": 70,
+     "what": "Practical AI cohort 3, starting 8 Apr",
+     "ids": [
+      "facebook|2027-03-23|course",
+      "instagram|2027-03-23|course"
+     ]
+    },
+    {
+     "start": "2027-04-29",
+     "end": "2027-05-05",
+     "platform": "meta",
+     "amount": 70,
+     "what": "Practical AI cohort 4 opens (20 May)",
+     "ids": [
+      "facebook|2027-04-29|course",
+      "instagram|2027-04-29|course"
+     ]
+    },
+    {
+     "start": "2027-04-28",
+     "end": "2027-05-01",
+     "platform": "tiktok",
+     "amount": 20,
+     "what": "Promote the short Practical AI cohort 4 opens",
+     "ids": [
+      "tiktok|2027-04-28|course"
+     ]
+    },
+    {
+     "start": "2027-05-11",
+     "end": "2027-05-24",
+     "platform": "meta",
+     "amount": 80,
+     "what": "Cohort 4 last call, then June dates",
+     "ids": [
+      "facebook|2027-05-11|course",
+      "instagram|2027-05-11|course",
+      "facebook|2027-05-18|course",
+      "instagram|2027-05-18|course"
+     ]
+    },
+    {
+     "start": "2027-05-19",
+     "end": "2027-05-25",
+     "platform": "youtube",
+     "amount": 30,
+     "what": "Promote the short June dates are open",
+     "ids": [
+      "youtube|2027-05-19|course"
+     ]
+    },
+    {
+     "start": "2027-05-20",
+     "end": "2027-05-25",
+     "platform": "linkedin",
+     "amount": 100,
+     "what": "Use this year's training budget before 30 June",
+     "ids": [
+      "linkedin|2027-05-20|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-06-04",
+     "end": "2027-06-10",
+     "platform": "youtube",
+     "amount": 30,
+     "what": "Promote the short Agile Horizons in June",
+     "ids": [
+      "youtube|2027-06-04|course"
+     ]
+    },
+    {
+     "start": "2027-06-15",
+     "end": "2027-06-20",
+     "platform": "linkedin",
+     "amount": 100,
+     "what": "Team training before 30 June",
+     "ids": [
+      "linkedin|2027-06-15|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-24",
+     "platform": "tiktok",
+     "amount": 20,
+     "what": "Promote the short Six months of teaching AI to BAs",
+     "ids": [
+      "tiktok|2027-06-21|course"
+     ]
+    },
+    {
+     "start": "2027-06-22",
+     "end": "2027-06-28",
+     "platform": "meta",
+     "amount": 70,
+     "what": "Last week of the financial year",
+     "ids": [
+      "facebook|2027-06-22|course",
+      "instagram|2027-06-22|course"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moments",
+   "name": "Two big moments",
+   "tag": "Concentrated",
+   "total": 1000,
+   "summary": "Spend 40% around the January founding-price deadline and 60% in the run-up to 30 June, when teams spend training budget. Nothing from February to April.",
+   "good": [
+    "Heavier weight behind the two moments most likely to sell",
+    "Longer LinkedIn runs, so it has time to learn",
+    "Simple to run: four weeks of ads in total"
+   ],
+   "watch": [
+    "No paid support for the February, March and April cohorts",
+    "If January doesn't work, there is little to learn from before May",
+    "No TikTok spend"
+   ],
+   "plan": [
+    {
+     "start": "2027-01-18",
+     "end": "2027-01-23",
+     "platform": "linkedin",
+     "amount": 100,
+     "what": "Training the team, ahead of the founding-price deadline",
+     "ids": [
+      "linkedin|2027-01-22|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-01-25",
+     "end": "2027-01-30",
+     "platform": "linkedin",
+     "amount": 100,
+     "what": "Last week of founding prices, then February dates",
+     "ids": [
+      "linkedin|2027-01-25|course",
+      "linkedin|2027-01-29|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-01-18",
+     "end": "2027-01-31",
+     "platform": "meta",
+     "amount": 150,
+     "what": "Founding prices and February dates",
+     "ids": [
+      "facebook|2027-01-22|course",
+      "instagram|2027-01-22|course",
+      "facebook|2027-01-25|course",
+      "instagram|2027-01-25|course",
+      "facebook|2027-01-29|course",
+      "instagram|2027-01-29|course"
+     ]
+    },
+    {
+     "start": "2027-01-29",
+     "end": "2027-02-07",
+     "platform": "youtube",
+     "amount": 50,
+     "what": "Promote the short Three paths, seven courses",
+     "ids": [
+      "youtube|2027-01-29|course"
+     ]
+    },
+    {
+     "start": "2027-05-20",
+     "end": "2027-05-28",
+     "platform": "linkedin",
+     "amount": 150,
+     "what": "Use this year's training budget before 30 June",
+     "ids": [
+      "linkedin|2027-05-20|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-05-18",
+     "end": "2027-05-31",
+     "platform": "meta",
+     "amount": 100,
+     "what": "June dates are open",
+     "ids": [
+      "facebook|2027-05-18|course",
+      "instagram|2027-05-18|course",
+      "facebook|2027-05-20|course",
+      "instagram|2027-05-20|course"
+     ]
+    },
+    {
+     "start": "2027-05-19",
+     "end": "2027-05-28",
+     "platform": "youtube",
+     "amount": 25,
+     "what": "Promote the short June dates are open",
+     "ids": [
+      "youtube|2027-05-19|course"
+     ]
+    },
+    {
+     "start": "2027-06-15",
+     "end": "2027-06-23",
+     "platform": "linkedin",
+     "amount": 150,
+     "what": "Team training before 30 June",
+     "ids": [
+      "linkedin|2027-06-15|course"
+     ],
+     "daily": 16.67
+    },
+    {
+     "start": "2027-06-15",
+     "end": "2027-06-28",
+     "platform": "meta",
+     "amount": 150,
+     "what": "Team training, then the last week of the financial year",
+     "ids": [
+      "facebook|2027-06-15|course",
+      "instagram|2027-06-15|course",
+      "facebook|2027-06-22|course",
+      "instagram|2027-06-22|course"
+     ]
+    },
+    {
+     "start": "2027-06-04",
+     "end": "2027-06-13",
+     "platform": "youtube",
+     "amount": 25,
+     "what": "Promote the short Agile Horizons in June",
+     "ids": [
+      "youtube|2027-06-04|course"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steady",
+   "name": "Steady on Meta and YouTube",
+   "tag": "Lowest cost per view",
+   "total": 1000,
+   "summary": "About A$5.50 a day for six months on the two cheapest channels, always behind the month's course post. No LinkedIn or TikTok.",
+   "good": [
+    "Most clicks and views for the money",
+    "Always on, so Meta and YouTube keep learning",
+    "Builds remarketing audiences for later"
+   ],
+   "watch": [
+    "Leaves out LinkedIn, where BAs are easiest to find by job title",
+    "Facebook and Instagram reach people by interests, not job, so more clicks may be the wrong people",
+    "Spend is thin on any one day"
+   ],
+   "plan": [
+    {
+     "start": "2027-01-01",
+     "end": "2027-01-31",
+     "platform": "meta",
+     "amount": 125,
+     "what": "About A$4 a day behind the month's course-dates post",
+     "ids": [
+      "facebook|2027-01-06|course",
+      "instagram|2027-01-06|course",
+      "facebook|2027-01-29|course",
+      "instagram|2027-01-29|course"
+     ]
+    },
+    {
+     "start": "2027-01-01",
+     "end": "2027-01-31",
+     "platform": "youtube",
+     "amount": 40,
+     "what": "About A$1.40 a day behind the month's course short",
+     "ids": [
+      "youtube|2026-12-29|extra",
+      "youtube|2027-01-29|course"
+     ]
+    },
+    {
+     "start": "2027-02-01",
+     "end": "2027-02-28",
+     "platform": "meta",
+     "amount": 125,
+     "what": "About A$4 a day behind the month's course-dates post",
+     "ids": [
+      "facebook|2027-02-18|course",
+      "instagram|2027-02-18|course"
+     ]
+    },
+    {
+     "start": "2027-02-01",
+     "end": "2027-02-28",
+     "platform": "youtube",
+     "amount": 40,
+     "what": "About A$1.40 a day behind the month's course short",
+     "ids": [
+      "youtube|2027-02-10|course"
+     ]
+    },
+    {
+     "start": "2027-03-01",
+     "end": "2027-03-31",
+     "platform": "meta",
+     "amount": 125,
+     "what": "About A$4 a day behind the month's course-dates post",
+     "ids": [
+      "facebook|2027-03-16|course",
+      "instagram|2027-03-16|course"
+     ]
+    },
+    {
+     "start": "2027-03-01",
+     "end": "2027-03-31",
+     "platform": "youtube",
+     "amount": 40,
+     "what": "About A$1.40 a day behind the month's course short",
+     "ids": [
+      "youtube|2027-03-17|course"
+     ]
+    },
+    {
+     "start": "2027-04-01",
+     "end": "2027-04-30",
+     "platform": "meta",
+     "amount": 125,
+     "what": "About A$4 a day behind the month's course-dates post",
+     "ids": [
+      "facebook|2027-03-23|course",
+      "instagram|2027-03-23|course",
+      "facebook|2027-04-29|course",
+      "instagram|2027-04-29|course"
+     ]
+    },
+    {
+     "start": "2027-04-01",
+     "end": "2027-04-30",
+     "platform": "youtube",
+     "amount": 40,
+     "what": "About A$1.40 a day behind the month's course short",
+     "ids": [
+      "youtube|2027-04-16|course"
+     ]
+    },
+    {
+     "start": "2027-05-01",
+     "end": "2027-05-31",
+     "platform": "meta",
+     "amount": 125,
+     "what": "About A$4 a day behind the month's course-dates post",
+     "ids": [
+      "facebook|2027-05-18|course",
+      "instagram|2027-05-18|course"
+     ]
+    },
+    {
+     "start": "2027-05-01",
+     "end": "2027-05-31",
+     "platform": "youtube",
+     "amount": 45,
+     "what": "About A$1.40 a day behind the month's course short",
+     "ids": [
+      "youtube|2027-05-19|course"
+     ]
+    },
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-30",
+     "platform": "meta",
+     "amount": 125,
+     "what": "About A$4 a day behind the month's course-dates post",
+     "ids": [
+      "facebook|2027-06-15|course",
+      "instagram|2027-06-15|course"
+     ]
+    },
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-30",
+     "platform": "youtube",
+     "amount": 45,
+     "what": "About A$1.40 a day behind the month's course short",
+     "ids": [
+      "youtube|2027-06-04|course"
+     ]
+    }
+   ]
+  }
+ ],
+ "units": {
+  "linkedin": {
+   "lo": 3.32,
+   "hi": 17.39,
+   "unit": "click",
+   "basis": "US$2.29 per click for Thought Leader Ads up to US$12 for standard sponsored content"
+  },
+  "meta": {
+   "lo": 0.8,
+   "hi": 2.5,
+   "unit": "click",
+   "basis": "A$0.80 to A$2.50 per click, Australian average across industries"
+  },
+  "youtube": {
+   "lo": 0.04,
+   "hi": 0.43,
+   "unit": "view",
+   "basis": "US$0.03 to US$0.30 per view"
+  },
+  "tiktok": {
+   "lo": null,
+   "hi": null,
+   "unit": "view",
+   "basis": "Not estimated: no reliable Australian figure for app boosts"
+  }
+ },
+ "fuller": [
+  {
+   "item": "LinkedIn every day at its minimum",
+   "daily": "US$10 (about A$14.50)",
+   "total": 2623
+  },
+  {
+   "item": "LinkedIn every day at its suggested starting budget",
+   "daily": "US$25 (about A$36)",
+   "total": 6558
+  },
+  {
+   "item": "Facebook and Instagram every day",
+   "daily": "A$10",
+   "total": 1810
+  },
+  {
+   "item": "YouTube every day",
+   "daily": "A$5",
+   "total": 905
+  },
+  {
+   "item": "TikTok app boosts every day",
+   "daily": "A$5",
+   "total": 905
+  },
+  {
+   "item": "TikTok Ads Manager every day at its minimum",
+   "daily": "over US$50 (about A$72.50)",
+   "total": 13116,
+   "over": true
+  }
+ ],
+ "packs": [
+  {
+   "name": "Launch bursts at double strength",
+   "total": 2000,
+   "note": "Same weeks as the recommended plan, twice the daily spend. LinkedIn runs near its suggested starting budget.",
+   "monthly": 333
+  },
+  {
+   "name": "Steady presence everywhere",
+   "total": 6243,
+   "note": "LinkedIn at its minimum, Facebook and Instagram A$10, YouTube A$5 and TikTok boosts A$5, every day for six months.",
+   "monthly": 1040
+  },
+  {
+   "name": "Add TikTok Ads Manager",
+   "total": 13116,
+   "note": "On its own, at its minimum, every day. Not worth it at this stage for a new account.",
+   "over": true,
+   "monthly": 2186
+  }
+ ],
+ "facts": [
+  {
+   "pl": "linkedin",
+   "text": "Minimum US$10 a day. Use a daily budget with an end date: a lifetime budget must be at least US$100 (about A$145). LinkedIn suggests US$25 a day for new advertisers. Chale's own posts can be boosted from his profile; Thought Leader Ads need a BAS company page."
+  },
+  {
+   "pl": "meta",
+   "text": "Very low minimums, a few dollars a day. One campaign in Meta Ads Manager can run on both Facebook and Instagram."
+  },
+  {
+   "pl": "youtube",
+   "text": "No minimum budget. You pay per view, per thousand impressions or per click."
+  },
+  {
+   "pl": "tiktok",
+   "text": "Ads Manager needs over US$50 a day per campaign and over US$20 a day per ad group. Boosting a video from the app (Promote) reportedly starts at about US$3 to US$5 a day."
+  }
+ ],
+ "before": [
+  "Pick one option, or tell Claude what to change",
+  "Claude adds the chosen ads to the calendar as Ad planned, with tracked paid links (utm_medium=paid_social). Nothing is launched",
+  "Add the LinkedIn Insight Tag and Meta Pixel to the course guide so bookings can be traced to ads",
+  "Set a spending limit in each ad account equal to its share of the plan",
+  "Chale approves and launches each burst himself, and reviews results after each one"
+ ],
+ "sources": [
+  {
+   "title": "LinkedIn: campaign budgets and minimums",
+   "url": "https://business.linkedin.com/advertise/ads/best-practices/maximize-your-budget"
+  },
+  {
+   "title": "LinkedIn: boost a post from your profile",
+   "url": "https://www.linkedin.com/help/lms/answer/a6584635"
+  },
+  {
+   "title": "Factors.ai: LinkedIn cost per click ranges",
+   "url": "https://www.factors.ai/blog/linkedin-ads-cost"
+  },
+  {
+   "title": "Stackmatix: Thought Leader Ads cost per click",
+   "url": "https://www.stackmatix.com/blog/linkedin-ads-benchmarks"
+  },
+  {
+   "title": "Perth Digital Edge: Facebook ads cost in Australia, 2026",
+   "url": "https://perthdigitaledge.com.au/blog/facebook-ads-cost-australia/"
+  },
+  {
+   "title": "Brafton: click rates by industry (job training lowest)",
+   "url": "https://www.brafton.com.au/blog/social-media/social-advertising-benchmarks/"
+  },
+  {
+   "title": "Searchlab: YouTube advertising cost, 2026",
+   "url": "https://searchlab.nl/en/costs/youtube-ads-cost"
+  },
+  {
+   "title": "JoinBrands: YouTube cost per view",
+   "url": "https://joinbrands.com/blog/how-much-do-youtube-ads-cost/"
+  },
+  {
+   "title": "TikTok: budgets in TikTok Ads Manager",
+   "url": "https://ads.tiktok.com/help/article/budget?lang=en"
+  },
+  {
+   "title": "Topqlearn: TikTok Promote cost",
+   "url": "https://topqlearn.com/how-much-does-tiktok-promote-cost"
+  },
+  {
+   "title": "Wise: AUD to USD",
+   "url": "https://wise.com/au/currency-converter/aud-to-usd-rate"
+  }
+ ]
+}

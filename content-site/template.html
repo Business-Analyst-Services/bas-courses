@@ -104,7 +104,7 @@ main .wrap{padding-top:24px;padding-bottom:64px}
 .plc{display:inline-flex;align-items:center;gap:7px}
 
 /* overview */
-.hub{display:grid;gap:40px}
+.hub{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
 .hub h2{font-size:28px;line-height:34px;margin:0 0 16px;font-weight:400}.hub h2 strong{font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .card{background:var(--surface-alt);border:1px solid var(--line);padding:16px}
@@ -145,6 +145,32 @@ code{font-family:"Courier New",Courier,monospace;background:var(--navy-deep);col
 .linkbtn{border:0;background:none;padding:0;color:var(--navy);font-weight:700;text-decoration:underline;cursor:pointer;text-align:left}
 .st-Not{background:var(--orange);color:var(--navy)}.st-Collected{background:var(--teal);color:#fff}
 
+
+/* paid plan */
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.opt{border:2px solid var(--line);background:var(--surface);padding:18px;text-align:left;cursor:pointer;font:inherit;color:inherit;display:grid;gap:8px;align-content:start}
+.opt:hover{border-color:var(--line-strong)}
+.opt[aria-pressed=true]{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.opt .ot{font-size:10px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--slate)}
+.opt .ot.rec{color:var(--navy)}.opt .ot.rec::before{content:"";display:inline-block;width:8px;height:8px;background:var(--orange);margin-right:6px}
+.opt h3{margin:0;font-size:20px}
+.opt p{margin:0;font-size:13px;line-height:1.5;color:var(--slate)}
+.opt .pick{font-size:12px;font-weight:700;color:var(--navy)}
+.split{display:flex;height:10px;background:var(--surface-alt)}.split i{display:block;height:100%}
+.legend2{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--slate);margin-top:10px}
+.legend2 span{display:inline-flex;align-items:center;gap:6px}.legend2 i{width:12px;height:12px;display:inline-block}
+.mbars{display:grid;gap:10px;margin-top:14px}
+.mbar{display:grid;grid-template-columns:44px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:13px}
+.mbar .mt{display:flex;height:22px;background:var(--surface-alt)}.mbar .mt i{display:block;height:100%}
+.mbar b{text-align:right;font-variant-numeric:tabular-nums}
+.pros{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--slate)}
+.pros li{margin:2px 0}
+.chiplist{display:flex;flex-wrap:wrap;gap:6px}
+.chiplist .linkbtn{font-size:12px}
+.steps{margin:0;padding-left:20px;font-size:14px;line-height:1.6}
+.tw{overflow-x:auto}
+.srcs{margin:0;padding-left:18px;font-size:13px;line-height:1.7}.srcs a{color:var(--navy)}
+
 /* dialog */
 dialog{border:0;border-radius:0;padding:0;width:min(760px,94vw);max-height:90vh;box-shadow:0 20px 60px rgba(20,40,74,.35)}
 dialog::backdrop{background:rgba(20,40,74,.55)}
@@ -172,8 +198,10 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
  .day{min-height:0;border:1px solid var(--line);margin-bottom:8px}.day.out,.day.emptyday{display:none}
  .nav{margin-left:0}.nav strong{min-width:150px}.stat{min-width:120px}
  .controls{position:static}
+ .seg{display:flex;flex-wrap:wrap}.seg button{flex:1 1 auto;border-bottom:1px solid var(--line-strong)}
  .week{grid-template-columns:1fr}
  .tbl .hm{display:none}
+ .tbl{display:block;overflow-x:auto}
 }
 </style>
 </head>
@@ -194,6 +222,7 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
   <button type="button" data-view="list" aria-pressed="false">List</button>
   <button type="button" data-view="hub" aria-pressed="false">Overview</button>
   <button type="button" data-view="analytics" aria-pressed="false">Analytics</button>
+  <button type="button" data-view="paid" aria-pressed="false">Paid plan</button>
  </div>
  <label class="chk"><input type="checkbox" data-pl="linkedin" checked><span class="pl">LI</span> LinkedIn</label>
  <label class="chk"><input type="checkbox" data-pl="facebook" checked><span class="pl">FB</span> Facebook</label>
@@ -234,7 +263,7 @@ const fmt=(s,o)=>D(s).toLocaleDateString("en-AU",o||{weekday:"short",day:"numeri
 const dates=DATA.items.map(i=>i.date).sort(),FIRST=dates[0],LAST=dates[dates.length-1];
 const clamp=s=>s<FIRST?FIRST:s>LAST?LAST:s;
 const months=[...new Set(dates.map(d=>d.slice(0,7)))];
-const VIEWS=["month","week","list","hub","analytics"];
+const VIEWS=["month","week","list","hub","analytics","paid"];
 let state={view:"month",pl:new Set(["linkedin","facebook","instagram","video","youtube","tiktok"]),stream:"",status:"",kind:"",focus:clamp(TODAY)};
 // remember view and position in the address bar, so a week can be shared or bookmarked
 (function(){const h=new URLSearchParams(location.hash.slice(1));if(VIEWS.includes(h.get("view")))state.view=h.get("view");if(/^\d{4}-\d\d-\d\d$/.test(h.get("d")||""))state.focus=clamp(h.get("d"))})();
@@ -318,6 +347,50 @@ function analytics(){
  h+=`<section><div class="eyebrow">Coverage</div><h2>What was read, <strong>and when</strong></h2><table class="tbl"><thead><tr><th>Channel</th><th>Status</th><th class="hm">Read at</th><th>Note</th></tr></thead><tbody>`+ch.map(c=>`<tr><td class="nw"><span class="plc">${ring(c.platform.toLowerCase())}${esc(c.platform)}</span></td><td class="nw"><span class="st st-${c.status==="Collected"?"Collected":"Not"}">${esc(c.status)}</span></td><td class="hm nw">${esc(when(c.collected))}</td><td>${esc(c.note)}</td></tr>`).join("")+`</tbody></table></section></div>`;
  return h;
 }
+
+// paid plan: options for spending A$1,000 over January to June 2027. Nothing here launches an ad.
+const PCOL={linkedin:"#1F3A5F",meta:"#4DB8B8",youtube:"#F5A04A",tiktok:"#5A6B7D"};
+const PNAME={linkedin:"LinkedIn",meta:"Facebook + Instagram",youtube:"YouTube",tiktok:"TikTok"};
+const PORDER=["linkedin","meta","youtube","tiktok"];
+const pring=k=>k==="meta"?ring("facebook")+ring("instagram"):ring(k);
+const AUD=v=>"A$"+Math.round(v).toLocaleString("en-AU");
+const optGet=()=>{try{return localStorage.getItem("bas-paid-opt")}catch(e){return null}};
+const optSet=v=>{try{localStorage.setItem("bas-paid-opt",v)}catch(e){}};
+function spread(plan,months){ // money per month and platform, spread evenly over each burst's days
+ const out={};months.forEach(m=>{out[m]={};PORDER.forEach(k=>out[m][k]=0)});
+ plan.forEach(s=>{const n=Math.round((D(s.end)-D(s.start))/864e5)+1;for(let k=0;k<n;k++){const m=add(s.start,k).slice(0,7);if(out[m])out[m][s.platform]+=s.amount/n}});
+ return out}
+function paid(){
+ const P=DATA.paidplan,ids=P.options.map(o=>o.id);let sel=optGet();if(!ids.includes(sel))sel=ids[0];
+ const o=P.options.find(x=>x.id===sel),U=P.units;
+ const by=k=>o.plan.filter(s=>s.platform===k).reduce((a,s)=>a+s.amount,0);
+ const split=x=>{const t=x.plan.reduce((a,s)=>a+s.amount,0);return `<div class="split">${PORDER.map(k=>{const v=x.plan.filter(s=>s.platform===k).reduce((a,s)=>a+s.amount,0);return v?`<i style="width:${100*v/t}%;background:${PCOL[k]}" title="${PNAME[k]} ${AUD(v)}"></i>`:""}).join("")}</div>`};
+ const est=k=>{const a=by(k),u=U[k];if(!a)return "";if(!u.lo)return "not estimated";return `${Math.round(a/u.hi).toLocaleString("en-AU")} to ${Math.round(a/u.lo).toLocaleString("en-AU")} ${u.unit}s`};
+ const clicks=["linkedin","meta"].reduce((r,k)=>{const a=by(k);return a?[r[0]+a/U[k].hi,r[1]+a/U[k].lo]:r},[0,0]);
+ const views=by("youtube")?[by("youtube")/U.youtube.hi,by("youtube")/U.youtube.lo]:null;
+ const mm=spread(o.plan,P.months),mt=P.months.map(m=>PORDER.reduce((a,k)=>a+mm[m][k],0)),mx=Math.max(...mt);
+ const r=v=>Math.round(v).toLocaleString("en-AU");
+ let h=`<div class="hub"><section><div class="eyebrow">Paid plan</div><h2>Spending <strong>A$1,000</strong> from January to June</h2>
+ <p class="note">Three ways to spread the budget across the channels we already post on, timed to the course posts in this calendar, plus what fuller coverage would cost. Click an option to see it. Nothing here launches an ad: Chale approves and launches each one.</p>
+ <div class="kpis"><div class="kpi"><span>Budget</span><b>${AUD(P.budget)}</b><small>about US$${r(P.budget*P.rate)} at A$1 = US$${P.rate}</small></div>
+ <div class="kpi"><span>Per month, on average</span><b>${AUD(P.budget/6)}</b><small>six months, 1 Jan to 30 Jun 2027</small></div>
+ <div class="kpi"><span>Pays for itself with</span><b>1 seat</b><small>one one-day course seat from February is A$995</small></div></div></section>
+ <section><div class="eyebrow">Choose</div><h2>Three <strong>options</strong></h2><div class="opts">${P.options.map(x=>`<button type="button" class="opt" data-opt="${x.id}" aria-pressed="${x.id===sel}"><span class="ot${x.tag==="Recommended"?" rec":""}">${esc(x.tag)}</span><h3>${esc(x.name)}</h3>${split(x)}<p>${esc(x.summary)}</p><span class="pick">${x.id===sel?"Showing below":"Show this option"}</span></button>`).join("")}</div>
+ <div class="legend2">${PORDER.map(k=>`<span><i style="background:${PCOL[k]}"></i>${PNAME[k]}</span>`).join("")}</div></section>`;
+ h+=`<section><div class="eyebrow">${esc(o.tag)}</div><h2>${esc(o.name)}: <strong>where the money goes</strong></h2>
+ <div class="kpis"><div class="kpi"><span>Link clicks, estimated</span><b>${clicks[0]?r(clicks[0])+"–"+r(clicks[1]):"–"}</b><small>LinkedIn and Facebook + Instagram</small></div>
+ <div class="kpi"><span>YouTube views, estimated</span><b>${views?r(views[0])+"–"+r(views[1]):"–"}</b><small>a view is 30 seconds, or the whole short</small></div>
+ <div class="kpi"><span>Weeks with ads</span><b>${new Set(o.plan.flatMap(s=>{const n=Math.round((D(s.end)-D(s.start))/864e5)+1;return Array.from({length:n},(_,k)=>monday(add(s.start,k)))})).size}</b><small>of ${Math.round((D(monday(P.months[5]+"-30"))-D(monday(P.months[0]+"-01")))/6048e5)+1} calendar weeks</small></div></div>
+ <div class="two" style="margin-top:16px"><div><h3>By month</h3><p class="note">Bursts that run across a month end are split by day.</p><div class="mbars">${P.months.map((m,i)=>`<div class="mbar"><span>${fmt(m+"-01",{month:"short"})}</span><div class="mt">${PORDER.map(k=>mm[m][k]?`<i style="width:${100*mm[m][k]/mx}%;background:${PCOL[k]}" title="${PNAME[k]} ${AUD(mm[m][k])}"></i>`:"").join("")}</div><b>${mt[i]?AUD(mt[i]):"–"}</b></div>`).join("")}</div></div>
+ <div><h3>By channel</h3><p class="note">Estimates use the published ranges in the table below. Expect the low end at first.</p><div class="tw"><table class="tbl" style="margin-top:14px"><thead><tr><th>Channel</th><th class="n">Spend</th><th class="n">Estimate</th></tr></thead><tbody>${PORDER.map(k=>`<tr><td class="nw"><span class="plc">${pring(k)}${PNAME[k]}</span></td><td class="n">${by(k)?AUD(by(k)):"–"}</td><td class="n">${est(k)||"–"}</td></tr>`).join("")}<tr><td><b>Total</b></td><td class="n"><b>${AUD(o.plan.reduce((a,s)=>a+s.amount,0))}</b></td><td></td></tr></tbody></table></div></div></div>
+ <div class="two" style="margin-top:16px"><div><h3>Why choose it</h3><ul class="pros">${o.good.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div><div><h3>What to watch</h3><ul class="pros">${o.watch.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div></div></section>`;
+ h+=`<section><div class="eyebrow">Schedule</div><h2>Each burst <strong>and the post it backs</strong></h2><div class="tw"><table class="tbl"><thead><tr><th>Dates</th><th>Channel</th><th>What</th><th class="hm">Calendar posts</th><th class="n">Spend</th><th class="n hm">Per day</th></tr></thead><tbody>${[...o.plan].sort((a,b)=>a.start.localeCompare(b.start)||PORDER.indexOf(a.platform)-PORDER.indexOf(b.platform)).map(s=>{const n=Math.round((D(s.end)-D(s.start))/864e5)+1;const its=s.ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean);return `<tr><td class="nw"><b>${fmt(s.start,{day:"numeric",month:"short"})}</b> – ${fmt(s.end,{day:"numeric",month:"short"})}</td><td class="nw"><span class="plc">${pring(s.platform)}${PNAME[s.platform]}</span></td><td>${esc(s.what)}</td><td class="hm"><div class="chiplist">${its.map(i=>`<button class="linkbtn" data-id="${esc(i.id)}" title="${esc(i.title)}">${PL[i.platform][0]} ${fmt(i.date,{day:"numeric",month:"short"})}</button>`).join("")}</div></td><td class="n">${AUD(s.amount)}</td><td class="n hm">A$${(s.amount/n).toFixed(2)}</td></tr>`}).join("")}</tbody></table></div></section>`;
+ h+=`<section><div class="eyebrow">Break-even</div><h2>What one booking <strong>covers</strong></h2><div class="cards">${P.breakeven.map(b=>`<div class="card"><h3>${esc(b.what)}</h3><div class="kpi" style="padding:6px 0 0;background:none"><b>${AUD(b.price)}</b><span>${b.price>=P.budget?"covers the whole budget":"all but "+AUD(P.budget-b.price)+" of the budget"}</span></div></div>`).join("")}</div></section>`;
+ h+=`<section><div class="eyebrow">If you want more</div><h2>What fuller coverage <strong>would cost</strong></h2><p class="note">Six months is ${P.days} days. US dollar minimums converted at A$1 = US$${P.rate}.</p><div class="tw"><table class="tbl"><thead><tr><th>Running every day</th><th>Per day</th><th class="n">Six months</th></tr></thead><tbody>${P.fuller.map(f=>`<tr><td>${esc(f.item)}</td><td>${esc(f.daily)}</td><td class="n">${f.over?"over ":""}${AUD(f.total)}</td></tr>`).join("")}</tbody></table></div>
+ <div class="cards" style="margin-top:16px">${P.packs.map(p=>`<div class="card${p.over?"":" dark"}"><h3>${esc(p.name)}</h3><div class="kpi" style="padding:6px 0 0;background:none"><b style="${p.over?"":"color:#fff"}">${p.over?"over ":""}${AUD(p.total)}</b><span style="${p.over?"":"color:#C3D0DE"}">about ${AUD(p.monthly)} a month</span></div><p>${esc(p.note)}</p></div>`).join("")}</div></section>`;
+ h+=`<section><div class="eyebrow">Ground rules</div><h2>Minimums and costs <strong>by channel</strong></h2><div class="tw"><table class="tbl"><thead><tr><th>Channel</th><th>Minimums</th><th class="hm">Cost range used</th></tr></thead><tbody>${P.facts.map(f=>`<tr><td class="nw"><span class="plc">${pring(f.pl)}${PNAME[f.pl]}</span></td><td>${esc(f.text)}</td><td class="hm">${esc(U[f.pl].basis)}</td></tr>`).join("")}</tbody></table></div><p class="note" style="margin-top:8px">Training and education ads tend to get fewer clicks per view than most industries, so plan on the lower estimates until the first bursts report back.</p></section>`;
+ h+=`<section class="two"><div><h3>To go ahead</h3><ol class="steps">${P.before.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div><div><h3>Sources</h3><ul class="srcs">${P.sources.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join("")}</ul></div></section></div>`;
+ return h}
 function canStep(dir){
  if(state.view==="month"){const i=months.indexOf(state.focus.slice(0,7));return dir<0?i>0:i<months.length-1}
  const w=monday(state.focus);return dir<0?w>monday(FIRST):w<monday(LAST)}
@@ -330,12 +403,12 @@ function render(){
  stats();
  const cal=state.view==="month"||state.view==="week";
  document.getElementById("nav").style.visibility=cal?"visible":"hidden";
- document.getElementById("legend").style.display=state.view==="hub"||state.view==="analytics"?"none":"";
+ document.getElementById("legend").style.display=["hub","analytics","paid"].includes(state.view)?"none":"";
  document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.view===state.view));
  if(state.view==="month")document.getElementById("plabel").textContent=fmt(state.focus,{month:"long",year:"numeric"});
  if(state.view==="week"){const w=monday(state.focus),e=add(w,6);document.getElementById("plabel").textContent=fmt(w,{day:"numeric",month:"short"})+" – "+fmt(e,{day:"numeric",month:"short",year:"numeric"})}
  document.getElementById("prev").disabled=!canStep(-1);document.getElementById("next").disabled=!canStep(1);
- document.getElementById("view").innerHTML={month,week,list,hub,analytics}[state.view]();
+ document.getElementById("view").innerHTML={month,week,list,hub,analytics,paid}[state.view]();
  history.replaceState(null,"","#view="+state.view+(cal?"&d="+state.focus:""));
 }
 function linkify(t){return esc(t).replace(/https?:\/\/[^\s<]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`)}
@@ -355,6 +428,7 @@ function open(id){
  const cb=document.getElementById("cbtn");if(cb)cb.onclick=()=>{navigator.clipboard.writeText(i.text).then(()=>{cb.textContent="Copied";setTimeout(()=>cb.textContent="Copy text",1500)}).catch(()=>{cb.textContent="Select the text to copy"})};
  document.getElementById("dlg").showModal();
 }
+document.getElementById("view").addEventListener("click",e=>{const b=e.target.closest("[data-opt]");if(b){optSet(b.dataset.opt);render()}});
 document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{state.view=b.dataset.view;render()});
 document.querySelectorAll("[data-pl]").forEach(c=>c.onchange=()=>{c.checked?state.pl.add(c.dataset.pl):state.pl.delete(c.dataset.pl);render()});
 document.getElementById("stream").onchange=e=>{state.stream=e.target.value;render()};
