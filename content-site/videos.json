@@ -578,7 +578,7 @@
   "number": 25,
   "date": "2027-06-21",
   "title": "Six months of teaching AI to BAs",
-  "text": "Goes out: Mon 21 Jun · Pairs with: “Six months of teaching AI to BAs: what changed” (Thu 17 Jun) · about 60 seconds\n\nThis one is yours to fill in, from what you saw across the four Practical AI cohorts and the Copilot and Rovo days. Use this frame and talk it rather than read it:\n\n1. Hook: “I’ve spent six months teaching AI to business analysts. Here’s what changed.”\n\n2. What surprised you: one thing analysts found harder or easier than you expected.\n\n3. What stuck: the habit people were still using when you asked the two-week question.\n\n4. What you’d tell a BA starting now: one sentence.\n\n5. Close: “The next Practical AI dates are in the guide. Link below.”\n\nOnly use observations you’ve actually seen; no numbers you haven’t counted. Link: guide.business-analyst.services/courses/ai.html",
+  "text": "Goes out: Mon 21 Jun · Pairs with: “Six months of teaching AI to BAs: what changed” (Thu 17 Jun) · about 45 seconds\n\nSix months of teaching AI to business analysts comes down to three habits.\n\nOne: start with real work. Bring a piece of analysis you're doing this week, not a made-up exercise.\n\nTwo: review every output. AI drafts fast, but someone still checks it against the source before it goes anywhere.\n\nThree: ask the two-week question. Two weeks after the course, what are you still doing differently? If the answer is nothing, it was a demo, not training.\n\nThat's what Practical AI is built around. The next dates are in the guide. Link below.\n\nLink: guide.business-analyst.services/courses/ai.html",
   "stream": "course",
   "status": "To record"
  },
