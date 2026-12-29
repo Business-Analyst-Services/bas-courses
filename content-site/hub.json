@@ -32,9 +32,10 @@
   },
   {
    "name": "TikTok",
-   "account": "@chaledodge121 (to become the Business Analyst Services business account)",
+   "account": "@businessanalystservices",
    "state": "Active",
-   "note": "First post: BAS Theme Song, 29 Dec 5:30 pm. One TikTok a week from the recordings; links go in the bio. Switch to a Business Account in the TikTok app (Settings and privacy > Account)."
+   "note": "First post: BAS Theme Song, 29 Dec 5:30 pm. Linked to the BAS TikTok Business Center. Display name changes to Business Analyst Services after 5 Jan (TikTok's 7-day limit).",
+   "link": "https://www.tiktok.com/@businessanalystservices"
   }
  ],
  "automation": [
