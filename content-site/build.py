@@ -1,6 +1,7 @@
 # Builds the content calendar site into content-site/dist from the post plans.
 # Sources: linkedin2/january-posts.json, linkedin2/plan.json, linkedin-books/plan.json, content-site/videos.json
 # Status overrides: content-site/status.json  {"<platform>|<date>|<stream>": "Scheduled"}
+# Analytics: content-site/analytics/*.json (see its README), joined to calendar items by id
 # LinkedIn posts with text count as Scheduled (batch tasks commit copy after scheduling it)
 import json,os,sys,shutil,datetime
 from PIL import Image
@@ -84,7 +85,14 @@ for a in json.load(open(f"{R}/content-site/ads.json")):
 items.sort(key=lambda x:(x["date"],["linkedin","facebook","instagram","video","youtube","tiktok"].index(x["platform"]),x["stream"]))
 built=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=11))).strftime("%-d %b %Y, %-I:%M %p")
 hub=json.load(open(f"{R}/content-site/hub.json"))
-data=json.dumps(dict(built=built,items=items,hub=hub),ensure_ascii=False)
+# analytics: only calendar items that have gone out (platforms that post, status Scheduled, date up to today)
+A=f"{R}/content-site/analytics"
+met=json.load(open(f"{A}/metrics.json")); TODAY=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=11))).strftime("%Y-%m-%d")
+out_items={i["id"]:i for i in items if i["platform"] in ("linkedin","facebook","instagram","youtube","tiktok") and i["status"]=="Scheduled" and i["date"]<=TODAY}
+aposts=[dict(calendar_id=cid,date=out_items[cid]["date"],time=out_items[cid]["time"],platform=out_items[cid]["platform"],title=out_items[cid]["title"],uploads=met["posts"].get(cid,[])) for cid in sorted(out_items,key=lambda c:(out_items[c]["date"],out_items[c]["time"]),reverse=True)]
+acomments=[c for c in json.load(open(f"{A}/comments.json")) if c.get("calendar_id") in out_items]
+analytics=dict(read_at=met.get("read_at",""),posts=aposts,comments=acomments,channels=json.load(open(f"{A}/channels.json")),history=json.load(open(f"{A}/history.json")))
+data=json.dumps(dict(built=built,items=items,hub=hub,analytics=analytics),ensure_ascii=False).replace("</","<\\/")
 html=open(f"{R}/content-site/template.html").read().replace("/*DATA*/null",data)
 open(f"{OUT}/index.html","w").write(html)
 open(f"{OUT}/robots.txt","w").write("User-agent: *\nDisallow: /\n")

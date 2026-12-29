@@ -1,0 +1,42 @@
+[
+ {
+  "platform": "LinkedIn",
+  "account": "Chale Dodge (profile)",
+  "followers": 7624,
+  "status": "Collected",
+  "note": "Calendar posts and their comments checked.",
+  "collected": "2026-12-29T18:55:00+11:00"
+ },
+ {
+  "platform": "Facebook",
+  "account": "Business Analyst Services Page",
+  "followers": null,
+  "status": "Collected",
+  "note": "Calendar posts and their comments checked. Follower count is read from the next run.",
+  "collected": "2026-12-29T18:55:00+11:00"
+ },
+ {
+  "platform": "Instagram",
+  "account": "@businessanalystservices",
+  "followers": 0,
+  "status": "Collected",
+  "note": "Calendar reels and their comments checked on instagram.com.",
+  "collected": "2026-12-29T18:55:00+11:00"
+ },
+ {
+  "platform": "YouTube",
+  "account": "@BusinessAnalystServices",
+  "followers": 0,
+  "status": "Collected",
+  "note": "Calendar videos and unanswered comments checked. Followers are subscribers.",
+  "collected": "2026-12-29T18:55:00+11:00"
+ },
+ {
+  "platform": "TikTok",
+  "account": "@businessanalystservices",
+  "followers": 0,
+  "status": "Not collected",
+  "note": "Chrome is signed out of TikTok, so views and comments weren't read. Followers are from the public profile.",
+  "collected": "2026-12-29T18:55:00+11:00"
+ }
+]

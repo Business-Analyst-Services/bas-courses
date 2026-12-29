@@ -1,0 +1,75 @@
+{
+ "read_at": "2026-12-29T18:55:00+11:00",
+ "posts": {
+  "linkedin|2026-12-29|extra": [
+   {
+    "platform": "LinkedIn",
+    "format": "Video",
+    "views": 20,
+    "reactions": 1,
+    "comments": 0,
+    "shares": 0,
+    "link": "https://www.linkedin.com/in/sydneybaleadership/recent-activity/all/",
+    "label": null
+   }
+  ],
+  "facebook|2026-12-29|extra": [
+   {
+    "platform": "Facebook",
+    "format": "Reel",
+    "views": 1,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "link": null,
+    "label": null
+   }
+  ],
+  "instagram|2026-12-29|extra": [
+   {
+    "platform": "Instagram",
+    "format": "Reel",
+    "views": 0,
+    "reactions": null,
+    "comments": null,
+    "shares": null,
+    "link": "https://www.instagram.com/businessanalystservices/reels/",
+    "label": null
+   }
+  ],
+  "youtube|2026-12-29|extra": [
+   {
+    "platform": "YouTube",
+    "format": "Short",
+    "views": 0,
+    "reactions": null,
+    "comments": 0,
+    "shares": null,
+    "link": "https://youtube.com/shorts/YSfvaAz0AXc",
+    "label": "Short"
+   },
+   {
+    "platform": "YouTube",
+    "format": "Video",
+    "views": 0,
+    "reactions": null,
+    "comments": 0,
+    "shares": null,
+    "link": "https://youtu.be/ZRI2QBKDwpM",
+    "label": "full version"
+   }
+  ],
+  "tiktok|2026-12-29|extra": [
+   {
+    "platform": "TikTok",
+    "format": "Video",
+    "views": null,
+    "reactions": null,
+    "comments": null,
+    "shares": null,
+    "link": "https://www.tiktok.com/@businessanalystservices",
+    "label": null
+   }
+  ]
+ }
+}
