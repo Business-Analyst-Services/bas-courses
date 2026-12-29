@@ -58,6 +58,11 @@
    "when": "1 Apr, 10:17 am",
    "what": "LinkedIn: courses 27 May to 29 Jun, books 26 May to 30 Jun",
    "detail": "As above, including the Volume II update on 2 June. Only names July to December dates if they're on sale."
+  },
+  {
+   "when": "6 Jan 2027, 9:47 am (once)",
+   "what": "TikTok profile tidy-up",
+   "detail": "Changes the @businessanalystservices display name to \"Business Analyst Services\" (TikTok allows it after 5 Jan) and adds the bio if it's still empty. Runs in Chrome on Chale's computer; changes nothing else."
   }
  ],
  "links": [
