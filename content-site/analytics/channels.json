@@ -4,39 +4,39 @@
   "account": "Chale Dodge (profile)",
   "followers": 7624,
   "status": "Collected",
-  "note": "Calendar posts and their comments checked.",
-  "collected": "2026-12-29T18:55:00+11:00"
+  "note": "Theme song post read; today's 8:30 am post not yet out at read time.",
+  "collected": "2026-12-30T08:25:00+11:00"
  },
  {
   "platform": "Facebook",
   "account": "Business Analyst Services Page",
   "followers": null,
   "status": "Collected",
-  "note": "Calendar posts and their comments checked. Follower count is read from the next run.",
-  "collected": "2026-12-29T18:55:00+11:00"
+  "note": "Theme song reel read in Business Suite; today's 8:30 am post not yet out. Follower count not read.",
+  "collected": "2026-12-30T08:25:00+11:00"
  },
  {
   "platform": "Instagram",
   "account": "@businessanalystservices",
   "followers": 0,
   "status": "Collected",
-  "note": "Calendar reels and their comments checked on instagram.com.",
-  "collected": "2026-12-29T18:55:00+11:00"
+  "note": "Profile and reel checked; no comments.",
+  "collected": "2026-12-30T08:25:00+11:00"
  },
  {
   "platform": "YouTube",
   "account": "@BusinessAnalystServices",
   "followers": 0,
   "status": "Collected",
-  "note": "Calendar videos and unanswered comments checked. Followers are subscribers.",
-  "collected": "2026-12-29T18:55:00+11:00"
+  "note": "Short and full version read in Studio; no comments. Subscriber count carried from last run.",
+  "collected": "2026-12-30T08:25:00+11:00"
  },
  {
   "platform": "TikTok",
   "account": "@businessanalystservices",
   "followers": 0,
   "status": "Collected",
-  "note": "Calendar video and its comments checked in TikTok Studio.",
-  "collected": "2026-12-29T19:34:33+11:00"
+  "note": "Calendar video read in TikTok Studio; no comments. Follower count carried from last run.",
+  "collected": "2026-12-30T08:25:00+11:00"
  }
 ]
