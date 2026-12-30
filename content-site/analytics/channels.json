@@ -2,41 +2,41 @@
  {
   "platform": "LinkedIn",
   "account": "Chale Dodge (profile)",
-  "followers": 7624,
+  "followers": 7632,
   "status": "Collected",
-  "note": "Theme song post read; today's 8:30 am post not yet out at read time.",
-  "collected": "2026-12-30T08:25:00+11:00"
+  "collected": "2026-12-31T08:55:00+11:00",
+  "note": "Both calendar posts read; one unanswered comment on the course guide post."
  },
  {
   "platform": "Facebook",
   "account": "Business Analyst Services Page",
-  "followers": null,
+  "followers": 0,
   "status": "Collected",
-  "note": "Theme song reel read in Business Suite; today's 8:30 am post not yet out. Follower count not read.",
-  "collected": "2026-12-30T08:25:00+11:00"
+  "collected": "2026-12-31T08:55:00+11:00",
+  "note": "Both calendar posts read in Business Suite; no comments; Page shows 0 followers."
  },
  {
   "platform": "Instagram",
   "account": "@businessanalystservices",
   "followers": 0,
   "status": "Collected",
-  "note": "Profile and reel checked; no comments.",
-  "collected": "2026-12-30T08:25:00+11:00"
+  "collected": "2026-12-31T08:55:00+11:00",
+  "note": "Theme song reel read; no comments; like count not shown."
  },
  {
   "platform": "YouTube",
   "account": "@BusinessAnalystServices",
   "followers": 0,
-  "status": "Collected",
-  "note": "Short and full version read in Studio; no comments. Subscriber count carried from last run.",
-  "collected": "2026-12-30T08:25:00+11:00"
+  "status": "Not collected",
+  "collected": "2026-12-31T08:55:00+11:00",
+  "note": "YouTube Studio said the signed-in Google account has no permission for this channel; previous numbers kept."
  },
  {
   "platform": "TikTok",
   "account": "@businessanalystservices",
   "followers": 0,
   "status": "Collected",
-  "note": "Calendar video read in TikTok Studio; no comments. Follower count carried from last run.",
-  "collected": "2026-12-30T08:25:00+11:00"
+  "collected": "2026-12-31T08:55:00+11:00",
+  "note": "Calendar video read in TikTok Studio; no comments. Follower count carried from last run."
  }
 ]
