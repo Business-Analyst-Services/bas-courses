@@ -73,5 +73,30 @@
   "date": "2026-12-31",
   "platform": "TikTok",
   "followers": 0
+ },
+ {
+  "date": "2027-01-01",
+  "platform": "LinkedIn",
+  "followers": 7635
+ },
+ {
+  "date": "2027-01-01",
+  "platform": "Facebook",
+  "followers": 0
+ },
+ {
+  "date": "2027-01-01",
+  "platform": "Instagram",
+  "followers": 0
+ },
+ {
+  "date": "2027-01-01",
+  "platform": "YouTube",
+  "followers": 0
+ },
+ {
+  "date": "2027-01-01",
+  "platform": "TikTok",
+  "followers": 0
  }
 ]

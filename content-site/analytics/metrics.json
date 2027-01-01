@@ -1,11 +1,11 @@
 {
- "read_at": "2026-12-31T08:55:00+11:00",
+ "read_at": "2027-01-01T15:20:00+11:00",
  "posts": {
   "linkedin|2026-12-29|extra": [
    {
     "platform": "LinkedIn",
     "format": "Video",
-    "views": 57,
+    "views": 58,
     "reactions": 2,
     "comments": 0,
     "shares": 0,
@@ -76,10 +76,10 @@
     "platform": "LinkedIn",
     "label": null,
     "format": "Post",
-    "views": 576,
-    "reactions": 4,
+    "views": 699,
+    "reactions": 5,
     "comments": 1,
-    "shares": 1,
+    "shares": 2,
     "link": "https://www.linkedin.com/feed/update/urn:li:activity:7543790455172415488/"
    }
   ],
@@ -88,7 +88,7 @@
     "platform": "Facebook",
     "label": null,
     "format": "Photo",
-    "views": 2,
+    "views": 3,
     "reactions": 0,
     "comments": 0,
     "shares": 0,
