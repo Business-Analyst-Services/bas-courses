@@ -2,7 +2,7 @@
 
 Kept on its own branch, separate from the courses app (`main`) and the guide site (`course-guide`).
 
-- `linkedin2/plan.json`: all 43 posts from 2 Feb to 29 Jun 2027 (date, type, title, image name, text). Posts with `draft: true` are written but not approved yet (see the end of this file).
+- `linkedin2/plan.json`: all 43 posts from 2 Feb to 29 Jun 2027 (date, type, title, image name, text). All are written; posts from 30 Mar were approved on 1 Jan 2027 (see the end of this file).
 - `linkedin2/img.py`: renders 1200x1200 post images (course squares and branded text cards). It expects this repo's `gen/` folder at `/home/claude/gen` and Arial (Liberation Sans stands in on Linux: `fonts-liberation`). Needs `pip install cairosvg pillow --break-system-packages`.
 - `gen/build.py` and `gen/vis.py`: the course guide generator and its cover art. `DATES` in `build.py` is the source of truth for course dates.
 - Tracking links: campaign `courses-2027-h1`, `utm_source=linkedin&utm_medium=social`, `utm_content=<short post slug>`.
@@ -11,7 +11,7 @@ Kept on its own branch, separate from the courses app (`main`) and the guide sit
 
 ## linkedin-books/ (book posts 8:30 am: Tue 5, 12, 19 Jan, then every Wednesday to 30 Jun 2027)
 
-- `plan.py` writes `plan.json`: 26 posts. Posts after 24 Mar were written on 1 Jan 2027 and carry `draft: true` until approved.
+- `plan.py` writes `plan.json`: 26 posts. Posts after 24 Mar were written and approved on 1 Jan 2027. Don't re-run `plan.py`: it would overwrite them.
 - `img.py` renders the 1200x1200 images into `img/` (run from this folder; needs cairosvg and Arial or Liberation Sans). It uses `frame(name, kicker, head, body)` with `lines()`, `numbered()` or a custom SVG body; the footer says books.business-analyst.services.
 - Links go to https://books.business-analyst.services (/, /volume-1/, /volume-2/; anchors #book #tiers #playbooks #templates #prompts #contact) with utm_campaign=books-2027-h1.
 - Facts only from the books site. Volume II posts must not say "draft" or "coming soon" (scheduled posts can't be edited). Check the Volume II page before writing: if it's published, make the next free Wednesday a launch post.
@@ -44,12 +44,10 @@ Everything in the plans is a free (organic) post. Paid ads go in `content-site/a
 `{"name","platform": "facebook|instagram|linkedin","start","end","budget","objective","audience","status": "Ad planned|Ad live|Ad ended","img","text"}`.
 They show on the content site with a PAID tag and can be filtered with "Free posts / Paid ads". Ad links should use `utm_medium=paid_social` (free posts use `utm_medium=social`) so the two separate in analytics. Ads are approved and launched by Chale in Meta Ads Manager or LinkedIn Campaign Manager; the scheduled tasks never boost or run ads.
 
-## Drafts waiting for approval (`"draft": true`)
+## Posts written ahead (30 Mar to 30 Jun 2027)
 
-On 1 Jan 2027 Chale asked for all the remaining posts (30 Mar to 30 Jun 2027) to be written at once instead of in three batches.
-Those 41 posts are in the two plan files with `"draft": true`, and the calendar shows them as "Draft to review".
-- Never schedule a post that still has `"draft": true`, on any platform. Chale approves the copy first; then the flag is removed.
-- Don't rewrite a post that already has text. Once it's approved, a batch task only checks the facts (dates on sale, Volume II status) and schedules it.
-- After the flag is removed, set `"linkedin|<date>|<stream>": "Ready to schedule"` in `content-site/status.json` until the post is scheduled on LinkedIn, because LinkedIn posts with text count as Scheduled by default.
+On 1 Jan 2027 Chale asked for all the remaining posts to be written at once instead of in three batches, and approved them for the calendar the same day.
+- Don't rewrite them. The batch tasks only check the facts (dates on sale, Volume II status) and schedule them.
+- They're marked `"linkedin|<date>|<stream>": "Ready to schedule"` in `content-site/status.json`. Change that to `"Scheduled"` once a post is scheduled on LinkedIn, because LinkedIn posts with text count as Scheduled by default.
 - `img_head` ([light line, bold line]) and `img_points` in a plan entry override what `social/build_social.py` takes from the post text.
-- Review copy: tab "April to June drafts" in the launch kit doc. If Chale edits a post there, copy the edit into the plan file.
+- If new posts are written ahead, give them `"draft": true`: the calendar shows them as "Draft to review", and they must not be scheduled on any platform until Chale approves them and the flag is removed.

@@ -114,8 +114,7 @@
   "img": null,
   "text": "Same analyst, same skills, very different return. What changed?\n\nWhere they sit.\n\nChapter 1 of Volume I compares two versions of the BA role. In a delivery role, the analyst supports work that's already funded. In a high-leverage role, they help shape the investment before the money is committed.\n\nThe chapter sets out six ways the two roles differ. It also has a playbook, the Business Analyst Value Generator, which turns a position description into jobs, value and return.\n\nA good first step is to run it on your own role. Then look at your calendar for the last month. How much of it came before a funding decision?\n\nRead about Volume I:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-leverage#book\n\n#BusinessAnalysis #BAPractice #Leadership",
   "brief": "Chapter 1's six ways a high-leverage BA role differs from a delivery role. Volume I #book.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-04-07",
@@ -124,8 +123,7 @@
   "img": null,
   "text": "Not every organisation needs a BA centre of excellence.\n\nIt costs money, it takes time, and it needs people whose job is to look after it. Chapter 3 of Volume I covers what one costs and returns, and when you shouldn't build one.\n\nThat's why the first of its five playbooks isn't a design. It's the BACOE Readiness Diagnostic. It starts with \"should we?\", before anyone draws an org chart.\n\nIf the answer is \"not yet\", that's a useful result. You've saved yourself a build, and you can still agree shared standards with the team you have.\n\nSee the playbooks:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-not-coe#playbooks\n\n#BusinessAnalysis #BAPractice #CentreOfExcellence",
   "brief": "Chapter 3: not every organisation needs a BACOE; the BACOE Readiness Diagnostic. Volume I #playbooks.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-04-14",
@@ -134,8 +132,7 @@
   "img": null,
   "text": "A centre of excellence takes about 24 months to build, not one reorganisation.\n\nThat's the timeframe Chapter 3 of Volume I works to. Its five playbooks run in order, and the order is the useful part:\n1. Readiness Diagnostic\n2. Business Case Builder\n3. Boundary Negotiator\n4. Operating Model Designer\n5. Value Reporting Generator\n\nThe operating model comes fourth. You check you're ready, make the case and agree the boundaries with other teams before you design anything.\n\nAnd it ends with a quarterly value report, so the people who funded it can see what they got.\n\nSee the five playbooks:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-24-months#playbooks\n\n#BusinessAnalysis #BAPractice #CentreOfExcellence",
   "brief": "Chapter 3's 24-month build and the BACOE Business Case Builder / Operating Model Designer. Volume I #playbooks.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-04-21",
@@ -144,8 +141,7 @@
   "img": null,
   "text": "Why does AI give two analysts on the same project two different answers?\n\nOften because each of them told it something different about the project.\n\nChapter 5 of Volume II is about turning private AI habits into something the whole practice can stand behind. It rests on three things: governed prompts, local context and human checks.\n\nContext is the one teams tend to skip. The Context Pack Builder is the playbook for it, and in the book's operating rhythm you run it at the start of each new engagement.\n\nOn your next project, try writing the background down once and sharing it, before anyone opens a chat window.\n\nSee where it fits:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-context-pack#playbooks\n\n#BusinessAnalysis #BAPractice #AI",
   "brief": "Volume II playbook Context Pack (only its name is public: describe it only as far as the page does). Volume II #playbooks.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-04-28",
@@ -154,8 +150,7 @@
   "img": null,
   "text": "Volume I has 12 playbooks. You don't need to start with all of them.\n\nThey fall into three workflows, so start with the one that matches your problem.\n\n1. Check your BA roles: one playbook that turns a position description into jobs, value and return\n2. Deliver at the right depth: three playbooks to frame the work and pick a tier, then a delivery pack for Bronze, Silver or Gold\n3. Build a centre of excellence: five playbooks, from \"should we?\" to a quarterly value report\n\nEach one has defined inputs, steps and outputs. You can run them with an AI assistant, or as a practice lead with the team in the room.\n\nSee all 12:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-workflows#playbooks\n\n#BusinessAnalysis #BAPractice #Playbooks",
   "brief": "Check your BA roles / Deliver at the right depth / Build a centre of excellence. Volume I #playbooks.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-05-05",
@@ -164,8 +159,7 @@
   "img": null,
   "text": "What is your BA practice worth? Two playbooks in Volume I help you answer.\n\nThey work at different levels:\n- The Business Analyst Value Generator looks at one role. It turns a position description into jobs, value and return.\n- The BACOE Value Reporting Generator looks at the whole centre of excellence. It's the last of the five Chapter 3 playbooks, and it gets you to a quarterly value report.\n\nStart with the first. If you can't explain the value of one role, a report on the whole practice will be hard to believe.\n\nYour own role is a good test case.\n\nSee the playbooks:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-worth#playbooks\n\n#BusinessAnalysis #BAPractice #Leadership",
   "brief": "Business Analyst Value Generator and BACOE Value Reporting Generator playbooks. Volume I #playbooks.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-05-12",
@@ -174,8 +168,7 @@
   "img": null,
   "text": "Would you put your name to what the AI just gave you?\n\nThat's the question I'd ask before any AI draft goes into a document.\n\nThe BA Prompt Forge Playbook in Volume II comes with a ten-point scorecard for judging prompts. The output needs its own check, so here are three I'd use:\n1. Shape: did it produce what you asked for, in the format you asked for?\n2. Consistency: run it twice. Do you get the same structure?\n3. Hand-off: can someone who wasn't in the room use it without asking you what it means?\n\nIf it fails the third one, it's still a draft.\n\nSee the prompts and the scorecard:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-scorecard#prompts\n\n#BusinessAnalysis #BAPractice #AI #PromptEngineering",
   "brief": "Judging AI output before it goes in a document. Volume II #prompts.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-05-19",
@@ -184,8 +177,7 @@
   "img": null,
   "text": "The analysis is sound, but teams route around it.\n\nThat's the problem Chapter 3 of Volume II starts with. The same BA role works differently in a product team, a project, a platform team or a vendor-led one. If you don't plan for that, good work gets ignored.\n\nTwo playbooks are worth running in an analyst's first week:\n- Team Type Profiler: what kind of team is this?\n- Role Boundary Negotiator: where does my job end and someone else's begin?\n\nThe second conversation can feel awkward on day three. It's a lot harder in month three, once people have made up their own answers.\n\nSee the Chapter 3 playbooks:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-team-types#playbooks\n\n#BusinessAnalysis #BAPractice #TeamWork",
   "brief": "Team Type Profiler and Role Boundary Negotiator, run in week one. Volume II #playbooks.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-05-26",
@@ -194,8 +186,7 @@
   "img": null,
   "text": "Ten to twenty times return. Treat that number carefully, especially when it's mine.\n\nVolume I models an analyst's return at roughly 10 to 20 times the cost of the role before funding, and 1 to 3 times after. The conservative base case is about 7.5 times.\n\nThose figures are there to be tested, not quoted. The book also sets out the conditions under which the higher return won't appear.\n\nHere's a simple way to test it on your own portfolio:\n1. Pick three initiatives from last year\n2. Note when an analyst first got involved, before or after funding\n3. Ask what changed because of it\n\nThree won't prove anything. They will show you which direction to look.\n\nRead about Chapter 1:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-honest#book\n\n#BusinessAnalysis #BAPractice #PortfolioManagement",
   "brief": "10-20x before funding, 1-3x after, 7.5x base case: a model to test, how to test it on your own portfolio. Volume I #book.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-06-02",
@@ -204,8 +195,7 @@
   "img": null,
   "text": "What do you do when programmes start building their own BA teams?\n\nThe instinct is to pull them back to the centre. Chapter 6 of Volume II takes a different view. When one central team can't reach everyone, keep the craft common and move decisions about effort to where the work is.\n\nSo the standards stay shared: how you write a requirement, what a good process map looks like. What moves is the call on how much analysis a piece of work needs, because the people closest to it can judge that best.\n\nThe first playbook in the chapter checks whether you're ready for that model at all.\n\nTo ask about Volume II, or to talk about how your own practice runs:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-federated#contact\n\n#BusinessAnalysis #BAPractice #Leadership",
   "brief": "If Volume II is published (check the Volume II page and Amazon): launch post with where to buy. If not: one idea from Volume II plus 'Get release news' (#contact).",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-06-09",
@@ -214,8 +204,7 @@
   "img": null,
   "text": "Gold isn't better than Bronze.\n\nIn the delivery model in Volume I, the tier is about fit, not quality. Small work done at Gold depth isn't thorough. It's slow, it's expensive, and it buries the decisions that matter.\n\nFive factors decide the tier:\n1. Cost\n2. Risk\n3. Reach\n4. Reversibility\n5. Strategic visibility\n\nMostly small scores mean Bronze, which needs six documents. Gold uses all 26, because the work is large enough to need them.\n\nOver-analysis is a cost too. It just doesn't show up on anyone's report.\n\nTry the test on something you're working on now:\nhttps://books.business-analyst.services/volume-1/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v1-fit#tiers\n\n#BusinessAnalysis #BAPractice #DeliveryManagement",
   "brief": "The tier is about fit, not quality; over-analysis is a cost too. Volume I #tiers.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-06-16",
@@ -224,8 +213,7 @@
   "img": null,
   "text": "Your BA team can't close a capacity gap on its own.\n\nIt can move work between analysts. That helps whoever is overloaded, but the gap stays the same size.\n\nClosing it means deferring work or reducing its scope, and both of those need the people who own the work. So the decision belongs in the portfolio forum.\n\nBring two things:\n- The gap as one number, in BA days\n- The options for closing it, with how many days each one frees\n\nIn the worked example in Volume II, the gap is 29 days. Deferring one piece of shaping work frees 18, and checking change requests before committing effort aims to save another 10.\n\nThat's a decision a forum can make. \"The team is stretched\" isn't.\n\nSee the worked example:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-forum\n\n#BusinessAnalysis #BAPractice #CapacityPlanning",
   "brief": "Where capacity decisions get made: defer and descale need the work's owners. Volume II page.",
-  "note": "",
-  "draft": true
+  "note": ""
  },
  {
   "date": "2027-06-23",
@@ -235,7 +223,6 @@
   "text": "Twenty playbooks sounds like a lot to run. Most weeks, it's three.\n\nVolume II fits all twenty into one operating rhythm for a practice lead:\n- Once, then yearly: the capability map and the tool choices\n- Each quarter: demand, capacity, allocation and senior placement\n- Each week: scope changes, the models and the repository\n- Each new engagement: team type, role boundaries and context\n- After each workshop: move the results into the backlog\n\nTwo more are there for when scale calls for it.\n\nEach playbook is one page, with inputs, steps and outputs. If you only add one thing this quarter, start with the capacity count. Everything else is easier to plan once you have that number.\n\nSee the rhythm:\nhttps://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=v2-rhythm#playbooks\n\n#BusinessAnalysis #BAPractice #Leadership",
   "brief": "Twenty one-page playbooks (inputs, steps, outputs) that fit one operating rhythm for a practice lead. Volume II #playbooks.",
   "note": "",
-  "draft": true,
   "img_points": [
    "Once, then yearly",
    "Each quarter",
@@ -250,7 +237,6 @@
   "img": null,
   "text": "Two books, one simple split. Volume I sets up a BA practice. Volume II runs it.\n\nVolume I is about where analysts sit, how much analysis each piece of work needs, and when a centre of excellence makes sense.\n\nVolume II is about what comes next: capacity, allocation, team types, tools, AI and working at scale.\n\nYou don't need to read either one from cover to cover. Start with the question that's bothering you most:\n- Are our analysts involved early enough?\n- Why does a small change get forty pages?\n- Do we have enough analysts for next quarter?\n- How do we use AI in a way we can stand behind?\n\nIt's the last day of the financial year, so it's a good day to pick one for the next.\n\nFind your question:\nhttps://books.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=books-2027-h1&utm_content=two-volumes\n\n#BusinessAnalysis #BAPractice #Leadership",
   "brief": "Half-year wrap: Volume I to set up a practice, Volume II to run it; start with the question you have. Home page.",
-  "note": "",
-  "draft": true
+  "note": ""
  }
 ]
