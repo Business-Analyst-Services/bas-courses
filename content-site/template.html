@@ -57,13 +57,13 @@ select{border:1px solid var(--line-strong);border-radius:2px;padding:7px 10px;ba
 main .wrap{padding-top:24px;padding-bottom:64px}
 .legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--slate);margin:0 0 14px;align-items:center}
 .legend i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px}
-.k-Scheduled{background:var(--teal)}.k-Ready{background:var(--navy-mid)}.k-To{background:#fff;border:1.5px dashed var(--line-strong)}.k-Rec{background:var(--teal-tint);border:1.5px dashed var(--teal)}
+.k-Scheduled{background:var(--teal)}.k-Ready{background:var(--navy-mid)}.k-Draft{background:#fff;border:2px solid var(--navy-mid)}.k-To{background:#fff;border:1.5px dashed var(--line-strong)}.k-Rec{background:var(--teal-tint);border:1.5px dashed var(--teal)}
 
 /* status on chips and badges */
 .chip,.wcard{border-left:4px solid var(--line-strong)}
-.s-Scheduled{border-left-color:var(--teal)}.s-Ready{border-left-color:var(--navy-mid)}.s-To{border-left-style:dashed}.s-Rec{border-left-color:var(--teal);border-left-style:dashed}
+.s-Scheduled{border-left-color:var(--teal)}.s-Ready{border-left-color:var(--navy-mid)}.s-Draft{border-left-color:var(--navy-mid);border-left-style:double}.s-To{border-left-style:dashed}.s-Rec{border-left-color:var(--teal);border-left-style:dashed}
 .badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 8px;white-space:nowrap;border:1px solid transparent}
-.b-Scheduled{background:var(--teal-tint);color:var(--navy)}.b-Ready{background:var(--surface);color:var(--navy-mid);border-color:var(--navy-mid)}.b-To{background:var(--surface);color:var(--slate);border:1px dashed var(--line-strong)}.b-Rec{background:var(--teal-tint);color:var(--navy);border:1px dashed var(--teal)}
+.b-Scheduled{background:var(--teal-tint);color:var(--navy)}.b-Ready{background:var(--surface);color:var(--navy-mid);border-color:var(--navy-mid)}.b-Draft{background:var(--surface);color:var(--navy);border:1px solid var(--navy-mid)}.b-To{background:var(--surface);color:var(--slate);border:1px dashed var(--line-strong)}.b-Rec{background:var(--teal-tint);color:var(--navy);border:1px dashed var(--teal)}
 
 /* month view */
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--line);background:var(--line);gap:1px}
@@ -246,13 +246,13 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
   <label class="chk"><input type="checkbox" data-pl="video" checked><span class="pl" aria-hidden="true"><svg><use href="#logo-video"/></svg></span> Recording</label>
  </fieldset>
  <select id="stream" aria-label="Content"><option value="">Courses and books</option><option value="course">Courses</option><option value="book">Books</option></select>
- <select id="status" aria-label="Status"><option value="">Any status</option><option>Scheduled</option><option>Ready to schedule</option><option>To be written</option><option>To record</option><option>Awaiting video</option><option>Ad planned</option><option>Ad live</option><option>Ad ended</option></select>
+ <select id="status" aria-label="Status"><option value="">Any status</option><option>Scheduled</option><option>Ready to schedule</option><option>Draft to review</option><option>To be written</option><option>To record</option><option>Awaiting video</option><option>Ad planned</option><option>Ad live</option><option>Ad ended</option></select>
  <select id="kind" aria-label="Free or paid"><option value="">Free and paid</option><option value="free">Free posts</option><option value="paid">Paid ads</option></select>
  <div class="nav" id="nav"><button type="button" id="prev" aria-label="Previous">‹</button><strong id="plabel" aria-live="polite"></strong><button type="button" id="next" aria-label="Next">›</button><button type="button" id="tday">Today</button></div>
 </div></div>
 
 <main><div class="wrap">
- <div class="legend" id="legend"><span><i class="k-Scheduled"></i>Scheduled</span><span><i class="k-Ready"></i>Ready to schedule</span><span><i class="k-To"></i>To be written</span><span><i class="k-Rec"></i>Video to record</span><span><span class="paid">Paid</span> Paid ad (everything else is a free post)</span><span>All times Sydney.</span></div>
+ <div class="legend" id="legend"><span><i class="k-Scheduled"></i>Scheduled</span><span><i class="k-Ready"></i>Ready to schedule</span><span><i class="k-Draft"></i>Draft to review</span><span><i class="k-To"></i>To be written</span><span><i class="k-Rec"></i>Video to record</span><span><span class="paid">Paid</span> Paid ad (everything else is a free post)</span><span>All times Sydney.</span></div>
  <div id="view"></div>
 </div></main>
 
@@ -287,7 +287,7 @@ const PAID=i=>i.kind==="paid"?`<span class="paid">Paid${i.budget?" · A$"+esc(i.
 function byDate(){const by={};filtered().forEach(i=>(by[i.date]=by[i.date]||[]).push(i));return by}
 function stats(){
  const it=filtered(),c=s=>it.filter(i=>i.status===s).length,up=it.filter(i=>i.date>=TODAY).sort((a,b)=>a.date.localeCompare(b.date))[0];
- document.getElementById("stats").innerHTML=[[c("Scheduled"),"Scheduled"],[c("Ready to schedule"),"Ready"],[c("To be written"),"To write"],[c("To record"),"To record"],[up?fmt(up.date,{day:"numeric",month:"short"}):"–","Next post"]]
+ document.getElementById("stats").innerHTML=[[c("Scheduled"),"Scheduled"],[c("Ready to schedule"),"Ready"],[c("Draft to review"),"To review"],[c("To be written"),"To write"],[c("To record"),"To record"],[up?fmt(up.date,{day:"numeric",month:"short"}):"–","Next post"]]
   .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 }
 const ring=p=>`<span class="pl" role="img" aria-label="${PL[p]}" title="${PL[p]}"><svg aria-hidden="true"><use href="#logo-${p}"/></svg></span>`;

@@ -40,9 +40,9 @@ def points(t):
 posts=[]
 for p in json.load(open(f"{R}/linkedin2/january-posts.json")): posts.append(dict(date=p["date"],stream="course",title="",pillar="January launch",text=p["text"]))
 for p in json.load(open(f"{R}/linkedin2/plan.json")):
-    if p.get("text"): posts.append(dict(date=p["date"],stream="course",title=p["title"],pillar=p.get("pillar",""),text=p["text"]))
+    if p.get("text"): posts.append(dict(date=p["date"],stream="course",title=p["title"],pillar=p.get("pillar",""),text=p["text"],points=p.get("img_points"),head=p.get("img_head")))
 for p in json.load(open(f"{R}/linkedin-books/plan.json")):
-    if p.get("text"): posts.append(dict(date=p["date"],stream="book",title=p["title"],pillar=p.get("pillar",""),text=p["text"]))
+    if p.get("text"): posts.append(dict(date=p["date"],stream="book",title=p["title"],pillar=p.get("pillar",""),text=p["text"],points=p.get("img_points"),head=p.get("img_head")))
 posts.sort(key=lambda x:x["date"])
 POOL={
  "classroom":["workshop","seminar","glassboard","stickies","meeting","office"],
@@ -58,7 +58,7 @@ for n,p in enumerate(posts):
     h=hook
     if h.endswith(":") and p["title"]: h=p["title"].split(",")[0] if c and "," in p["title"] else p["title"]
     elif len(h)>110: h=first_sentence(h)
-    setup,payoff=split(h);pts=points(t)
+    setup,payoff=p.get("head") or split(h);pts=p.get("points") or points(t)  # plan.json can set img_head [light, bold] and img_points
     if p["stream"]=="book":
         kicker=p["pillar"] or "Practice Leadership books"
         ch=re.match(r".*?Chapter (\d) of Volume (I{1,2})",t.replace("\n"," ")[:300])
@@ -68,7 +68,7 @@ for n,p in enumerate(posts):
         label,url="BAS · Courses","guide.business-analyst.services"
         if p["title"] and "," in p["title"] and c: kicker=COURSE.get(c,"")+" · "+p["title"].split(",",1)[1].strip()
         elif p["pillar"] in("Practice insight","AI in practice"): kicker=p["pillar"]
-        elif p["pillar"]=="Book": kicker="Volume I · Paperback"
+        elif p["pillar"]=="Book": kicker="Volume II · Prompt Forge" if "Volume 2" in p["title"] else "Volume I · Paperback"
         elif c: kicker=COURSE[c]
         else: kicker="BAS courses 2027"
         if p["pillar"]=="Book": label,url="BAS · Books","books.business-analyst.services"

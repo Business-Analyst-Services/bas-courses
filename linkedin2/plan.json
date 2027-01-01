@@ -132,215 +132,264 @@
   "pillar": "Course",
   "title": "Practical AI cohort 3, last call (8 Apr)",
   "img": "ai-apr",
-  "text": null,
-  "note": ""
+  "text": "The best time to learn AI is on work you already have to do.\n\nThat's how Practical AI runs. You bring your own work, and each week takes one stage of it:\nWeek 1: foundations and guardrails\nWeek 2: discovery and elicitation\nWeek 3: analysis and modelling\nWeek 4: requirements and stories\nWeek 5: testing and validation\nWeek 6: communicating, and your toolkit\n\nBetween sessions you try it on a real task. The following week you fix what didn't work.\n\nThis is the last call for cohort 3. It starts Thursday 8 April and runs every Thursday to 13 May, live online. A$2,495.\n\nIf you're thinking about it, pick the piece of work you'd bring first. That usually settles it.\n\nDates and booking: https://guide.business-analyst.services/courses/ai.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=ai-apr-last\n\n#AIforBA #BusinessAnalysis #GenerativeAI",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-01",
   "pillar": "Practice insight",
   "title": "Requirements you can trace",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "A requirement you can't trace back to a need is a guess.\n\nOne you can't trace forward to a test is a hope.\n\nTraceability gets treated as paperwork. It's really how you answer two questions quickly:\n→ Why are we building this?\n→ How will we know it works?\n\nIt earns its keep when scope changes. If each requirement is linked to the need behind it and the test in front of it, you can see what else moves before you agree to anything.\n\nYou don't need a big tool to start. A need, a requirement and a test on the same row will do.\n\nPick one requirement from your current project. Can you trace it both ways?\n\n#BusinessAnalysis #Requirements #BAPractice",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-06",
   "pillar": "Course",
   "title": "BA Leadership (13 to 14 Apr) and Agile BA (15 to 16 Apr)",
   "img": "leadership",
-  "text": null,
-  "note": ""
+  "text": "Leading analysts and working in an agile team are two different problems.\n\nSo they're two different courses, and both run next week.\n\n→ BA Leadership, 13 to 14 April\nFor practice leads, BA managers and senior BAs stepping up. Where analysts sit, how much analysis the work needs, capacity for next quarter, and what the practice is worth. You leave with a practice plan for your own team.\nhttps://guide.business-analyst.services/courses/leadership.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=leadership-apr\n\n→ Agile BA, 15 to 16 April\nFor BAs in, or moving into, agile teams, and for product owners. From a need to a healthy backlog, with stories and acceptance criteria that hold up in delivery. You leave with a way of working for your next sprint.\nhttps://guide.business-analyst.services/courses/agile.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=agile-apr\n\nBoth are live online, two days, A$1,995.\n\n#BusinessAnalysis #BAPractice #AgileBA",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-08",
   "pillar": "Course",
   "title": "BA Playbooks, 20 Apr",
   "img": "playbooks",
-  "text": null,
-  "note": ""
+  "text": "You can read a playbook in ten minutes. Learning to use one takes a real problem.\n\nBA Playbooks is one day of using them. You work through a realistic scenario with an AI assistant, from the first process map to the business case:\n→ Map the process as it is, and as it should be\n→ Pin down the stakeholders and the requirements\n→ Compare the options, with costs, benefits and the change each one needs\n→ Build your own playbook agent\n\nSix playbooks and 12 templates become 24 worked examples you can take back to your team.\n\nA colleague checks every AI output before it counts. That's the habit I most want people to take home.\n\nLive online, 20 April. A$995.\n\nDates and booking: https://guide.business-analyst.services/courses/playbooks.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=playbooks-apr\n\n#BusinessAnalysis #Playbooks #AIforBA",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-13",
   "pillar": "Course",
   "title": "Agile Horizons, 21 to 23 Apr",
   "img": "horizons",
-  "text": null,
-  "note": ""
+  "text": "Which level of your organisation loses the most value?\n\nIt's rarely one level. It's the gap between two of them.\n\nAgile Horizons is three one-day sessions, and each one closes a gap:\n→ Strategy, 21 April: connect business goals to a portfolio of change, so the right work gets funded\n→ Initiative, 22 April: frame initiatives with clear outcomes and scope, so teams know what success looks like\n→ Delivery, 23 April: keep delivery aligned and measured, with evidence the outcome is being reached\n\nNot sure where to start? Strategy and portfolio BAs start with Strategy. Project BAs start with Initiative. Delivery team BAs start with Delivery.\n\nTake one, or all three for the full line of sight.\n\nLive online. A$995 a day.\n\nDates and booking: https://guide.business-analyst.services/courses/horizons.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=horizons-apr\n\n#AgileBA #BusinessAnalysis #Strategy #Portfolio",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-15",
   "pillar": "Course",
   "title": "Copilot (27 Apr) and Rovo (28 Apr)",
   "img": "copilot",
-  "text": null,
-  "note": ""
+  "text": "Copilot or Rovo? Start with what you want to improve.\n\nIf it's your own work, take Copilot. It's about one BA working better across documents, data, meetings and email.\n\nIf it's your team's system, take Rovo. It's about agents working across Jira and Confluence, with people where judgement matters.\n\n→ Business Analysts with Copilot, Tuesday 27 April\nYou leave with your own prompt collection and a working agent.\nhttps://guide.business-analyst.services/courses/copilot.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=copilot-apr\n\n→ Business Analysts with Rovo, Wednesday 28 April\nYou leave with a working agent and a blueprint for a multi-agent workflow.\nhttps://guide.business-analyst.services/courses/rovo.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=rovo-apr\n\nLive online. A$995 each. If your organisation runs both tools, the two days work as a pair.\n\n#Copilot #Rovo #AIforBA #BusinessAnalysis",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-20",
   "pillar": "AI in practice",
   "title": "What makes a good prompt: the Prompt Forge scores",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "How do you tell a good prompt from a bad one before you run it?\n\nYou usually can't by reading it. So in BA Prompt Forge, our free prompt library, every prompt is scored against ten criteria. It needs at least 17 out of 20 to be published.\n\nSome of those criteria a machine can check. These four need a person, and you can use them on your own prompts:\n1. Context: cover the role and the audience with your thumb. Does the prompt still say who is writing and who is reading?\n2. Action: count the deliverables. More than one is a menu, not a task\n3. Format: could a reviewer hold the output against the prompt and tick off each requirement?\n4. Right-sized: delete each sentence in turn. Would the output change?\n\nA high score still isn't proof. One person saying a prompt worked on real work is worth more.\n\nTry the four tests on the prompt you use most. Which one does it fail?\n\nSee the prompts: https://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=v2-prompt-scores#prompts\n\n#AIforBA #BusinessAnalysis #PromptEngineering",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-22",
-  "pillar": "Proof",
-  "title": "Attendee testimonial",
+  "pillar": "Practice insight",
+  "title": "Acceptance criteria that hold up",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "If a tester can't write a test from it, it isn't finished.\n\nThat's my check for acceptance criteria, because they're where a story either holds up or falls apart.\n\nGood ones do three things:\n→ They can be checked by someone else, without asking you what you meant\n→ They cover the business rules, not just the path where everything goes right\n→ They're agreed before the sprint starts, not argued about in the review\n\nThe quickest way to find the gaps is to hand the story to a tester and say nothing. Every question they ask is a criterion you haven't written yet.\n\nWhat's the question your testers ask most?\n\n#AgileBA #BusinessAnalysis #UserStories",
+  "note": "Planned as an attendee testimonial. Swap one in if someone has approved a quote.",
+  "draft": true,
+  "img_head": [
+   "If a tester can't write a test,",
+   "the story isn't finished."
+  ]
  },
  {
   "date": "2027-04-27",
   "pillar": "Practice insight",
   "title": "Process maps people actually read",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "If your process map needs a walkthrough to make sense, it isn't finished.\n\nThe maps people go back to have a few things in common:\n→ One page, not a wall\n→ A clear start and end, named in the business's own words\n→ A lane for each group that hands work to another\n→ The pain points marked on the map, not in a separate list\n\nThe lanes matter most. Work tends to go wrong at the handoffs, and a map without lanes hides them.\n\nBefore you share your next one, give it to someone who wasn't in the workshop and ask them to explain it back to you.\n\nWhat's your rule for a map people actually read?\n\n#BusinessAnalysis #ProcessMapping #BAPractice",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-04-29",
   "pillar": "Course",
   "title": "Practical AI cohort 4 opens (20 May)",
   "img": "ai",
-  "text": null,
-  "note": ""
+  "text": "Trying AI is easy. Having a way of working with it is harder.\n\nThe difference is what happens after the first go. Practical AI gives you six weeks of it: try a technique on your own work, see what didn't hold up, fix it, and move to the next stage.\n\nYou finish with three things:\n→ Your own AI-assisted BA toolkit, tested on real work\n→ Prompts and workflows you can trust and repeat\n→ Clear rules for what you check and what stays human\n\nCohort 4 is open. It starts Thursday 20 May and runs every Thursday to 24 June, live online. A$2,495.\n\nDates and booking: https://guide.business-analyst.services/courses/ai.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=ai-may-open\n\n#AIforBA #BusinessAnalysis #GenerativeAI",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-05-04",
   "pillar": "AI in practice",
   "title": "What stays human",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "AI can draft most of a BA's documents. That doesn't mean it should decide anything.\n\nHere's how I split it.\n\nAI drafts:\n→ Interview summaries\n→ First-cut stories\n→ Test cases\n→ Options to compare\n\nPeople decide:\n→ What the problem actually is\n→ Which option goes forward\n→ What gets signed off\n→ Anything a stakeholder will hold someone accountable for\n\nAnd every draft gets a human reviewer who checks it against the source, not just for sense.\n\nThe line will sit in a slightly different place for every team. What matters is that you've drawn it, and that everyone knows where it is.\n\nWhere does your team draw it?\n\n#AIforBA #BusinessAnalysis #AIGovernance",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-05-06",
   "pillar": "Book",
   "title": "Volume 2 and BA Prompt Forge",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "Everyone on the team uses AI, but privately.\n\nThat's the problem Chapter 5 of Volume II of the Business Analyst Practice Leadership Model starts with. The prompts sit in personal folders, and nobody knows which ones work.\n\nThe BA Prompt Forge is the practical answer. Every prompt asks you questions first, flags what it couldn't verify, and hands back a draft for you to edit.\n\nYou can use the library today. It's free, there's no account, and it covers the documents you already write: requirements, acceptance criteria, process maps, business cases and test scripts.\n\nAgents draft. Only a business analyst approves.\n\nRead how the book and the prompts fit together: https://books.business-analyst.services/volume-2/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=v2-forge#prompts\n\n#BusinessAnalysis #AIforBA #BAPractice",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-05-11",
   "pillar": "Course",
   "title": "Practical AI cohort 4, 20 May",
   "img": "ai",
-  "text": null,
-  "note": ""
+  "text": "What would you bring to a six-week AI course?\n\nHere are three pieces of work that suit Practical AI well:\n→ A round of stakeholder interviews you're about to run\n→ A process you've been asked to map or redesign\n→ A set of requirements that needs checking before it goes to delivery\n\nYou apply each week's technique to work like this, so the practice isn't extra. It's the job, done with help and checked properly.\n\nCohort 4 starts next Thursday, 20 May, and runs every Thursday to 24 June. Live online. A$2,495.\n\nDates and booking: https://guide.business-analyst.services/courses/ai.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=ai-may\n\n#AIforBA #BusinessAnalysis #GenerativeAI",
+  "note": "",
+  "draft": true,
+  "img_points": [
+   "Stakeholder interviews you're about to run",
+   "A process to map or redesign",
+   "Requirements to check before delivery"
+  ]
  },
  {
   "date": "2027-05-13",
   "pillar": "Practice insight",
   "title": "Stakeholder registers that earn their keep",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "Most stakeholder registers are filled in once and never opened again.\n\nA register earns its keep when it changes what you do this week. So keep it to what drives action:\n→ Who's affected\n→ What they care about\n→ How much influence they have\n→ What you're doing about it\n\nThen open it every time something changes. A new risk, a new decision, a date that slips. Ask one question: who needs to hear this first?\n\nIf the answer is a name that isn't in the register, you've just found your most useful gap of the week.\n\nWhen did you last open yours?\n\n#BusinessAnalysis #StakeholderManagement #BAPractice",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-05-18",
   "pillar": "Course",
   "title": "June dates are open",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "June dates are open for BAS courses, all live online:\n\n→ BA Leadership, 8 to 9 June\n→ Agile BA, 10 to 11 June\n→ BA Playbooks, 15 June\n→ Agile Horizons, 16 to 18 June\n→ Business Analysts with Copilot, 22 June\n→ Business Analysts with Rovo, 23 June\n\nThe two-day courses are A$1,995 and the one-day courses are A$995. Agile Horizons is A$995 a day, and you can take one day or all three.\n\nNot sure which one fits? The course finder in the guide asks four quick questions and suggests one.\n\nAll dates and prices: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=june\n\n#BusinessAnalysis #AIforBA #AgileBA",
+  "note": "",
+  "draft": true,
+  "img_points": [
+   "BA Leadership, 8 to 9 June",
+   "Agile BA, 10 to 11 June",
+   "BA Playbooks, 15 June",
+   "Agile Horizons, 16 to 18 June",
+   "Copilot, 22 June, and Rovo, 23 June"
+  ]
  },
  {
   "date": "2027-05-20",
   "pillar": "EOFY",
   "title": "Use this year's training budget before 30 June",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "Training budget left before 30 June? Choose the problem first, then the course.\n\nStart with the question your team keeps running into:\n→ Our analysts all work differently: BA Leadership, 8 to 9 June\n→ Our agile team keeps building the wrong thing: Agile BA, 10 to 11 June\n→ Our templates don't get used: BA Playbooks, 15 June\n→ Strategy never reaches our backlog: Agile Horizons, 16 to 18 June\n→ We have Copilot. Now what? Copilot, 22 June\n→ Could agents help in Jira and Confluence? Rovo, 23 June\n\nAll of them run before the end of the financial year. If you need approval first, allow time for it now rather than in the last week of June.\n\nAll dates and prices: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=eofy-budget\n\n#BusinessAnalysis #ProfessionalDevelopment #EOFY",
+  "note": "",
+  "draft": true,
+  "img_points": [
+   "Analysts all work differently",
+   "Building the wrong thing",
+   "Templates don't get used",
+   "Strategy never reaches the backlog"
+  ]
  },
  {
   "date": "2027-05-25",
   "pillar": "Practice insight",
   "title": "Showing what the practice is worth",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "\"What is the BA practice worth?\" is a question to answer before someone else does.\n\nMost practices report activity: workshops run, documents finished, stories written. None of that tells a sponsor what changed.\n\nTry reporting three things instead:\n→ The decision the analysis informed\n→ What changed because of it, such as scope cut, an option dropped or a risk found early\n→ When the analyst got involved, before or after the money was committed\n\nThe last one is the one I'd watch. Over a few quarters it shows whether your analysts are shaping work or writing it up.\n\nOne page a quarter is plenty to start with.\n\nHow does your practice show its value now?\n\n#BAPractice #BusinessAnalysis #Leadership",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-05-27",
-  "pillar": "Proof",
-  "title": "Attendee testimonial",
+  "pillar": "Practice insight",
+  "title": "Every open question needs an owner",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "An open question without an owner never closes.\n\nYou know the moment. The workshop is nearly over, something comes up, and someone says \"we'll need to check that\". Everyone nods. Nobody writes down who.\n\nA small habit fixes it:\n→ Write the question down in the words people used\n→ Put one name next to it, not a team\n→ Agree a date\n→ Start the next session with that list\n\nThe last step is what makes it work. Once people know the list will be read out, the answers tend to turn up.\n\nIt's often the difference between a project that keeps moving and one that keeps meeting.\n\nHow many open questions on your project have a name next to them?\n\n#BusinessAnalysis #Facilitation #BAPractice",
+  "note": "Planned as an attendee testimonial. Swap one in if someone has approved a quote.",
+  "draft": true
  },
  {
   "date": "2027-06-01",
   "pillar": "Course",
   "title": "BA Leadership (8 to 9 Jun) and Agile BA (10 to 11 Jun)",
   "img": "leadership",
-  "text": null,
-  "note": ""
+  "text": "Good analysts can still get poor results if the work is set up badly.\n\nSometimes it's the practice. Sometimes it's the sprint. Next week there's a course for each.\n\n→ BA Leadership, 8 to 9 June\nFour sessions on four questions: where analysts sit, how much analysis the work needs, capacity for next quarter, and what the practice is worth.\nhttps://guide.business-analyst.services/courses/leadership.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=leadership-jun\n\n→ Agile BA, 10 to 11 June\nWhat a BA does in an agile team, getting from a need to a backlog, stories that hold up, and quality at pace.\nhttps://guide.business-analyst.services/courses/agile.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=agile-jun\n\nBoth are live online, two days, A$1,995. They're the last public dates for these two courses this financial year.\n\n#BusinessAnalysis #BAPractice #AgileBA",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-03",
   "pillar": "Course",
   "title": "BA Playbooks, 15 Jun",
   "img": "playbooks",
-  "text": null,
-  "note": ""
+  "text": "What's the one template your team fills in just to tick a box?\n\nEvery team has one. The template usually isn't the problem. It's that nobody has worked through it on a real problem together.\n\nBA Playbooks is one day of doing exactly that. You'll learn to:\n→ Choose the right playbook for the situation\n→ Use the templates without turning them into box-ticking\n→ Adapt them to how your organisation works\n→ Run them safely with an AI assistant, with a colleague checking the output\n\nYou leave with worked examples, not just notes.\n\nLive online, 15 June. A$995.\n\nDates and booking: https://guide.business-analyst.services/courses/playbooks.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=playbooks-jun\n\n#BusinessAnalysis #Playbooks #AIforBA",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-08",
   "pillar": "Course",
   "title": "Agile Horizons, 16 to 18 Jun",
   "img": "horizons",
-  "text": null,
-  "note": ""
+  "text": "Three questions show you where the line of sight breaks.\n\n1. Strategy: can you name the goal this initiative supports?\n2. Initiative: can the team say what success looks like, as an outcome?\n3. Delivery: do you have evidence the outcome is being reached?\n\nThe first \"no\" is the level to work on.\n\nAgile Horizons has a one-day session for each:\n→ Strategy, 16 June\n→ Initiative, 17 June\n→ Delivery, 18 June\n\nTake the day that matches your first \"no\", or all three to connect strategy to the sprint.\n\nLive online. A$995 a day.\n\nDates and booking: https://guide.business-analyst.services/courses/horizons.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=horizons-jun\n\n#AgileBA #BusinessAnalysis #Strategy #Portfolio",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-10",
   "pillar": "Course",
   "title": "Copilot (22 Jun) and Rovo (23 Jun)",
   "img": "copilot",
-  "text": null,
-  "note": ""
+  "text": "Before you build an AI agent, write its job in one sentence.\n\nIf you can't, it isn't ready to be an agent. It might still be a good prompt, and that's a fine place to stop.\n\nBoth of our one-day platform courses end with a working agent of your own:\n\n→ Business Analysts with Copilot, Tuesday 22 June\nBuild your prompt collection through one case study, then turn a repeatable task into an agent.\nhttps://guide.business-analyst.services/courses/copilot.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=copilot-jun\n\n→ Business Analysts with Rovo, Wednesday 23 June\nBuild one agent in the morning, then several that hand work to each other across Jira and Confluence, with a person checking at each handoff that matters.\nhttps://guide.business-analyst.services/courses/rovo.html?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=rovo-jun\n\nLive online. A$995 each.\n\n#Copilot #Rovo #AIforBA #BusinessAnalysis",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-15",
   "pillar": "EOFY",
   "title": "Team training before 30 June",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "Send one analyst on a course and they come back with new habits and nobody to share them with.\n\nTrain the team together and the habits have a chance. People use the same words, check each other's work, and notice when someone slips back.\n\nThere are two ways to do it with BAS:\n→ A group booking on a public date\n→ In-house delivery, on your own scenarios and tools\n\nIf you have three or more analysts, send a team enquiry through the guide. Tell me what the team is working on and what isn't working, and I'll reply within one business day with options.\n\nIf it needs to come out of this year's budget, get in touch this week. 30 June is close.\n\nTeam enquiries: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=teams-jun#enquire\n\n#BAPractice #BusinessAnalysis #LearningAndDevelopment",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-17",
   "pillar": "AI in practice",
   "title": "Six months of teaching AI to BAs: what changed",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "Teaching AI to business analysts comes down to three habits.\n\n1. Start with real work. Bring the analysis you're doing this week, not a made-up exercise.\n2. Review every output. AI drafts quickly, but someone still checks it against the source before it goes anywhere.\n3. Ask the two-week question. Two weeks later, what are you still doing differently?\n\nThe third one is the honest test. If the answer is nothing, it was a demo, not training.\n\nNone of the three is about a particular tool, and that's deliberate. The tools keep changing. The habits carry over.\n\nWhich of the three is hardest to keep up where you work?\n\n#AIforBA #BusinessAnalysis #ProfessionalDevelopment",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-22",
   "pillar": "EOFY",
   "title": "Last week of the financial year",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "The financial year ends next Wednesday. Here's what I'd do with an hour this week.\n\nLook back at the analysis your team did this year and ask:\n→ Which piece changed a decision?\n→ Which piece took far more effort than it needed?\n→ Where did we get involved too late?\n→ What did we use again, and what did we never open?\n\nWrite down one thing to keep and one thing to change. That's the start of next year's practice plan, and it's easier to do now than in August.\n\nIf training is part of the plan, tell me what your team needs and I'll reply within one business day.\n\nGet in touch: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=eofy-last#enquire\n\n#BAPractice #BusinessAnalysis #EOFY",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-24",
   "pillar": "Recap",
   "title": "Half-year recap",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "Half a year of posts about business analysis, in five lines.\n\n1. Put analysts in the room before the money is spent.\n2. Match the effort to the work, and decide it before you start.\n3. A playbook only counts if you reach for it on a busy Tuesday.\n4. AI drafts. People decide, and someone always checks.\n5. If nothing changed two weeks later, it wasn't training.\n\nIf you only take one into the next half, I'd take the first. The others are easier once you're in the room early.\n\nWhich one would you argue with?\n\n#BusinessAnalysis #BAPractice #AIforBA",
+  "note": "",
+  "draft": true
  },
  {
   "date": "2027-06-29",
   "pillar": "Course",
-  "title": "July to December dates",
+  "title": "Thank you for the first half",
   "img": "card",
-  "text": null,
-  "note": ""
+  "text": "Thank you to everyone who read, commented, booked or argued with me in the first half of 2027.\n\nIf you're planning the second half for yourself or your team, here are two good places to start:\n→ The guide, which covers all seven courses, who each one is for and what you leave with. The course finder takes four quick questions.\n→ The enquiry form, if you'd like to hear about the next dates, ask about team pricing or talk about in-house delivery.\n\nAnd if you're not ready for a course, tell me what your team is stuck on. I'll reply within one business day.\n\nStart here: https://guide.business-analyst.services/?utm_source=linkedin&utm_medium=social&utm_campaign=courses-2027-h1&utm_content=half-year\n\n#BusinessAnalysis #BAPractice #ProfessionalDevelopment",
+  "note": "Planned as July to December dates. Swap those in once they're on sale in Humanitix.",
+  "draft": true
  }
 ]
