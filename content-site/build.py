@@ -26,11 +26,11 @@ for i,p in enumerate(json.load(open(f"{R}/linkedin2/january-posts.json"))):
 for p in json.load(open(f"{R}/linkedin2/plan.json")):
     im=f"linkedin2/img/{p['img']}.png" if p.get("img") and os.path.exists(f"{R}/linkedin2/img/{p['img']}.png") else ""
     posts.append(dict(date=p["date"],stream="course",title=p["title"],text=p["text"],img=im,igimg=im,theme=p.get("pillar",""),
-        writer=run_for(p["date"],COURSE_RUNS),brief=p.get("note","")))
+        writer=run_for(p["date"],COURSE_RUNS),draft=p.get("draft"),brief=p.get("note","")))
 for p in json.load(open(f"{R}/linkedin-books/plan.json")):
     im=f"linkedin-books/img/{p['img']}.png" if p.get("img") and os.path.exists(f"{R}/linkedin-books/img/{p['img']}.png") else ""
     posts.append(dict(date=p["date"],stream="book",title=p["title"],text=p["text"],img=im,igimg=im,theme=p.get("pillar",""),
-        writer=run_for(p["date"],BOOK_RUNS),brief=p.get("brief","")))
+        writer=run_for(p["date"],BOOK_RUNS),draft=p.get("draft"),brief=p.get("brief","")))
 TIMES={"linkedin":"8:30 am","facebook":"8:30 am","instagram":"8:30 am"}
 items=[];imgs={}
 # Portrait images with Chale (social/img, kept out of git: staged from his private "BAS social posts" folder).
@@ -52,7 +52,8 @@ for p in posts:
         if t: t={"linkedin":t,"facebook":meta.facebook(t),"instagram":meta.instagram(t,p["stream"])}[pl]
         key=f"{pl}|{p['date']}|{p['stream']}"
         # LinkedIn copy is only committed to the plans once it has been scheduled, so written LinkedIn posts count as Scheduled
-        st=status.get(key) or ("Scheduled" if pl=="linkedin" and t else ("Ready to schedule" if t else "To be written"))
+        # posts written ahead carry "draft": true in the plan until Chale approves them
+        st=status.get(key) or ("Draft to review" if p.get("draft") and t else "Scheduled" if pl=="linkedin" and t else ("Ready to schedule" if t else "To be written"))
         items.append(dict(id=key,platform=pl,date=p["date"],time=TIMES[pl],stream=p["stream"],theme=p["theme"],title=p["title"],
             text=t or "",status=st,img=thumb(pick(p,pl,st)),
             writer=p.get("writer",""),brief=p.get("brief",""),kind="free"))
