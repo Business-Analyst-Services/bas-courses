@@ -57,6 +57,7 @@ for p in posts:
             text=t or "",status=st,img=thumb(pick(p,pl,st)),
             writer=p.get("writer",""),brief=p.get("brief",""),kind="free"))
 # weekly videos (scripts from the "BAS video scripts, January to June 2027" doc), one item each
+vcaps=json.load(open(f"{R}/content-site/video-captions.json"))  # YouTube and TikTok captions, by "<date>|<stream>"
 for v in json.load(open(f"{R}/content-site/videos.json")):
     key=f"video|{v['date']}|{v['stream']}"
     items.append(dict(id=key,platform="video",date=v["date"],time="8:30 am",stream=v["stream"],theme=f"Video script {v['number']}",
@@ -66,7 +67,7 @@ for v in json.load(open(f"{R}/content-site/videos.json")):
     for pl,acct in [("youtube","YouTube Short on @BusinessAnalystServices"),("tiktok","TikTok on the Business Analyst Services account")]:
         k2=f"{pl}|{v['date']}|{v['stream']}"
         items.append(dict(id=k2,platform=pl,date=v["date"],time="5:30 pm",stream=v["stream"],theme=f"Video script {v['number']}",
-            title=v["title"],text="",status=status.get(k2) or ("Awaiting video" if (status.get(key) or "To record")=="To record" else "Ready to schedule"),img="",writer="",
+            title=v["title"],text=vcaps.get(f"{v['date']}|{v['stream']}",{}).get(pl,""),status=status.get(k2) or ("Awaiting video" if (status.get(key) or "To record")=="To record" else "Ready to schedule"),img="",writer="",
             brief=f"{acct}. Uses the recording of video script {v['number']}; upload it once recorded, with the course link in the description.",kind="free"))
 # paid ads (boosts and ad campaigns), one item per ad on its start date; Chale approves and launches these in Ads Manager or Campaign Manager
 # one-off posts outside the plans (e.g. the BAS Theme Song on 29 Dec); these replace any generated item with the same platform and date
