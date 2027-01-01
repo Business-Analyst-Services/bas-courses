@@ -4,15 +4,15 @@
   "account": "Chale Dodge (profile)",
   "followers": 7635,
   "status": "Collected",
-  "collected": "2027-01-01T15:20:00+11:00",
-  "note": "Both calendar posts read; the course guide comment from Marcus Udokang is still unanswered."
+  "collected": "2027-01-02T10:20:00+11:00",
+  "note": "Both calendar posts read; Marcus Udokang's comment on the course guide post is still unanswered."
  },
  {
   "platform": "Facebook",
   "account": "Business Analyst Services Page",
   "followers": 0,
   "status": "Collected",
-  "collected": "2027-01-01T15:20:00+11:00",
+  "collected": "2027-01-02T10:20:00+11:00",
   "note": "Both calendar posts read in Business Suite; no comments; follower count carried from last run."
  },
  {
@@ -20,23 +20,23 @@
   "account": "@businessanalystservices",
   "followers": 0,
   "status": "Collected",
-  "collected": "2027-01-01T15:20:00+11:00",
-  "note": "Theme song reel checked; no comments; view and like counts not shown so previous numbers kept."
+  "collected": "2027-01-02T10:20:00+11:00",
+  "note": "Theme song reel read via Business Suite: no views or comments; follower count carried from last run."
  },
  {
   "platform": "YouTube",
   "account": "@BusinessAnalystServices",
   "followers": 0,
-  "status": "Not collected",
-  "collected": "2027-01-01T15:20:00+11:00",
-  "note": "YouTube Studio redirected to Google sign-in with every account signed out; previous numbers kept."
+  "status": "Collected",
+  "collected": "2027-01-02T10:20:00+11:00",
+  "note": "Studio read: Short 8 views, full version 0 views, no comments, 0 subscribers."
  },
  {
   "platform": "TikTok",
   "account": "@businessanalystservices",
   "followers": 0,
   "status": "Collected",
-  "collected": "2027-01-01T15:20:00+11:00",
+  "collected": "2027-01-02T10:20:00+11:00",
   "note": "Calendar video read in TikTok Studio: 0 views, likes and comments; follower count carried from last run."
  }
 ]
