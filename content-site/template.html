@@ -48,9 +48,11 @@ select{border:1px solid var(--line-strong);border-radius:2px;padding:7px 10px;ba
 .nav button:disabled{opacity:.35;cursor:default}
 .nav strong{min-width:190px;text-align:center;font-size:15px}
 
-/* platform rings with initials (no icon set, per the brand) */
-.pl{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:9999px;border:1.5px solid var(--navy);font-size:8.5px;font-weight:700;letter-spacing:.02em;color:var(--navy);background:#fff}
-.pl.big{width:28px;height:28px;font-size:10px}
+/* platform logos */
+.pl{flex:none;display:inline-grid;place-items:center;width:18px;height:18px}
+.pl svg{display:block;width:100%;height:100%}
+.pls{display:inline-flex;flex-wrap:wrap;gap:10px 18px;align-items:center;border:0;padding:0;margin:0;min-width:0}
+.chk.all{font-weight:700;padding-right:18px;border-right:1px solid var(--line-strong)}
 
 main .wrap{padding-top:24px;padding-bottom:64px}
 .legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--slate);margin:0 0 14px;align-items:center}
@@ -166,7 +168,7 @@ code{font-family:"Courier New",Courier,monospace;background:var(--navy-deep);col
 .pros{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--slate)}
 .pros li{margin:2px 0}
 .chiplist{display:flex;flex-wrap:wrap;gap:6px}
-.chiplist .linkbtn{font-size:12px}
+.chiplist .linkbtn{font-size:12px;display:inline-flex;align-items:center;gap:4px}.chiplist .pl{width:14px;height:14px}
 .steps{margin:0;padding-left:20px;font-size:14px;line-height:1.6}
 .tw{overflow-x:auto}
 .srcs{margin:0;padding-left:18px;font-size:13px;line-height:1.7}.srcs a{color:var(--navy)}
@@ -177,7 +179,7 @@ dialog::backdrop{background:rgba(20,40,74,.55)}
 .dh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:20px 24px;background:var(--navy);color:#fff;position:sticky;top:0;z-index:1}
 .dh h2{font-size:22px;line-height:28px;margin:8px 0 0}
 .dh .meta{font-size:12px;color:#C3D0DE;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.dh .pl{background:transparent;border-color:#fff;color:#fff}
+.dh .pl{width:26px;height:26px;padding:4px;background:#fff}
 .x{border:1px solid #6E86A6;background:transparent;color:#fff;border-radius:2px;width:36px;height:36px;cursor:pointer;font-size:18px;flex:none}
 .db{padding:20px 24px 24px;display:grid;gap:16px}
 .db img{width:100%;max-width:420px;border:1px solid var(--line)}
@@ -206,6 +208,16 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
 </style>
 </head>
 <body>
+<!-- platform logos (Simple Icons, CC0) and a plain camera for recordings; drawn with <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".3" stop-color="#FA7E1E"/><stop offset=".55" stop-color="#D62976"/><stop offset=".8" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient>
+ <symbol id="logo-linkedin" viewBox="0 0 24 24"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+ <symbol id="logo-facebook" viewBox="0 0 24 24"><path fill="#0866FF" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+ <symbol id="logo-instagram" viewBox="0 0 24 24"><path fill="url(#ig-grad)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+ <symbol id="logo-youtube" viewBox="0 0 24 24"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+ <symbol id="logo-tiktok" viewBox="0 0 24 24"><path fill="#000" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+ <symbol id="logo-video" viewBox="0 0 24 24"><path fill="#1F3A5F" d="M1 5h15v14H1zM17.5 10.5 23 6.5v11l-5.5-4z"/></symbol>
+</svg>
 <header><div class="wrap">
  <div class="brandrow"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="2.5"/><text x="32" y="38.5" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="#fff">BAS</text></svg><div><b>Business Analyst Services</b><br><span>Practice leadership · Training · Advisory</span></div></div>
  <div class="eyebrow">Content calendar</div>
@@ -224,12 +236,15 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
   <button type="button" data-view="analytics" aria-pressed="false">Analytics</button>
   <button type="button" data-view="paid" aria-pressed="false">Paid plan</button>
  </div>
- <label class="chk"><input type="checkbox" data-pl="linkedin" checked><span class="pl">LI</span> LinkedIn</label>
- <label class="chk"><input type="checkbox" data-pl="facebook" checked><span class="pl">FB</span> Facebook</label>
- <label class="chk"><input type="checkbox" data-pl="instagram" checked><span class="pl">IG</span> Instagram</label>
- <label class="chk"><input type="checkbox" data-pl="video" checked><span class="pl">VI</span> Recording</label>
- <label class="chk"><input type="checkbox" data-pl="youtube" checked><span class="pl">YT</span> YouTube</label>
- <label class="chk"><input type="checkbox" data-pl="tiktok" checked><span class="pl">TT</span> TikTok</label>
+ <fieldset class="pls" aria-label="Platforms">
+  <label class="chk all"><input type="checkbox" id="plall" checked> All platforms</label>
+  <label class="chk"><input type="checkbox" data-pl="linkedin" checked><span class="pl" aria-hidden="true"><svg><use href="#logo-linkedin"/></svg></span> LinkedIn</label>
+  <label class="chk"><input type="checkbox" data-pl="facebook" checked><span class="pl" aria-hidden="true"><svg><use href="#logo-facebook"/></svg></span> Facebook</label>
+  <label class="chk"><input type="checkbox" data-pl="instagram" checked><span class="pl" aria-hidden="true"><svg><use href="#logo-instagram"/></svg></span> Instagram</label>
+  <label class="chk"><input type="checkbox" data-pl="youtube" checked><span class="pl" aria-hidden="true"><svg><use href="#logo-youtube"/></svg></span> YouTube</label>
+  <label class="chk"><input type="checkbox" data-pl="tiktok" checked><span class="pl" aria-hidden="true"><svg><use href="#logo-tiktok"/></svg></span> TikTok</label>
+  <label class="chk"><input type="checkbox" data-pl="video" checked><span class="pl" aria-hidden="true"><svg><use href="#logo-video"/></svg></span> Recording</label>
+ </fieldset>
  <select id="stream" aria-label="Content"><option value="">Courses and books</option><option value="course">Courses</option><option value="book">Books</option></select>
  <select id="status" aria-label="Status"><option value="">Any status</option><option>Scheduled</option><option>Ready to schedule</option><option>To be written</option><option>To record</option><option>Awaiting video</option><option>Ad planned</option><option>Ad live</option><option>Ad ended</option></select>
  <select id="kind" aria-label="Free or paid"><option value="">Free and paid</option><option value="free">Free posts</option><option value="paid">Paid ads</option></select>
@@ -250,7 +265,7 @@ footer .fb{display:flex;align-items:center;gap:12px;font-weight:700}
 
 <script>
 const DATA=/*DATA*/null;
-const PL={linkedin:["LI","LinkedIn"],facebook:["FB","Facebook"],instagram:["IG","Instagram"],video:["VI","Recording"],youtube:["YT","YouTube"],tiktok:["TT","TikTok"]};
+const PL={linkedin:"LinkedIn",facebook:"Facebook",instagram:"Instagram",video:"Recording",youtube:"YouTube",tiktok:"TikTok"};
 const ST=s=>s==="To record"||s==="Awaiting video"?"Rec":s==="Recorded"?"Ready":s.startsWith("Ad ")?"Ad":s.split(" ")[0];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const today=new Date(new Date().toLocaleString("en-US",{timeZone:"Australia/Sydney"}));
@@ -275,8 +290,8 @@ function stats(){
  document.getElementById("stats").innerHTML=[[c("Scheduled"),"Scheduled"],[c("Ready to schedule"),"Ready"],[c("To be written"),"To write"],[c("To record"),"To record"],[up?fmt(up.date,{day:"numeric",month:"short"}):"–","Next post"]]
   .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 }
-const ring=(p,big)=>`<span class="pl${big?" big":""}" title="${PL[p][1]}">${PL[p][0]}</span>`;
-function chip(i){return `<button class="chip s-${ST(i.status)}" data-id="${esc(i.id)}" title="${esc(PL[i.platform][1]+(i.kind==="paid"?" · Paid ad":"")+" · "+i.status+" · "+i.title)}">${ring(i.platform)}${i.kind==="paid"?'<span class="paid">Paid</span>':""}<span class="t">${esc(i.title)}</span></button>`}
+const ring=p=>`<span class="pl" role="img" aria-label="${PL[p]}" title="${PL[p]}"><svg aria-hidden="true"><use href="#logo-${p}"/></svg></span>`;
+function chip(i){return `<button class="chip s-${ST(i.status)}" data-id="${esc(i.id)}" title="${esc(PL[i.platform]+(i.kind==="paid"?" · Paid ad":"")+" · "+i.status+" · "+i.title)}">${ring(i.platform)}${i.kind==="paid"?'<span class="paid">Paid</span>':""}<span class="t">${esc(i.title)}</span></button>`}
 function month(){
  const ym=state.focus.slice(0,7),[y,m]=ym.split("-").map(Number),start=monday(ym+"-01"),by=byDate();
  let h=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d=>`<div class="dow">${d}</div>`).join("");
@@ -297,14 +312,14 @@ function list(){
  let h=`<table class="tbl"><thead><tr><th>Date</th><th>Channel</th><th class="hm">Content</th><th>Post</th><th class="hm">Time</th><th>Status</th></tr></thead><tbody>`,wk="";
  it.forEach(i=>{const w=monday(i.date);
   if(w!==wk){wk=w;h+=`<tr class="wkrow"><td colspan="6">Week of ${fmt(w,{day:"numeric",month:"long",year:"numeric"})}</td></tr>`}
-  h+=`<tr data-id="${esc(i.id)}"><td class="nw">${fmt(i.date)}</td><td class="nw"><span class="plc">${ring(i.platform)}${PL[i.platform][1]}</span></td><td class="hm">${i.stream==="book"?"Books":"Courses"}</td><td>${esc(i.title)} ${PAID(i)}</td><td class="hm nw">${i.time}</td><td><span class="badge b-${ST(i.status)}">${i.status}</span></td></tr>`});
+  h+=`<tr data-id="${esc(i.id)}"><td class="nw">${fmt(i.date)}</td><td class="nw"><span class="plc">${ring(i.platform)}${PL[i.platform]}</span></td><td class="hm">${i.stream==="book"?"Books":"Courses"}</td><td>${esc(i.title)} ${PAID(i)}</td><td class="hm nw">${i.time}</td><td><span class="badge b-${ST(i.status)}">${i.status}</span></td></tr>`});
  return h+"</tbody></table>";
 }
 function hub(){
  const H=DATA.hub,E=add(TODAY,7);
  const wk=DATA.items.filter(i=>i.date>=TODAY&&i.date<=E&&state.pl.has(i.platform)).sort((a,b)=>(a.date+a.platform).localeCompare(b.date+b.platform));
  let h='<div class="hub"><section><div class="eyebrow">This week</div><h2>Next <strong>7 days</strong></h2>';
- h+=wk.length?'<table class="tbl"><tr><th>Date</th><th>Channel</th><th>Post</th><th>Status</th></tr>'+wk.map(i=>`<tr data-id="${esc(i.id)}"><td class="nw"><b>${fmt(i.date)}</b>, ${i.time}</td><td class="nw"><span class="plc">${ring(i.platform)}${PL[i.platform][1]}</span></td><td>${esc(i.title)}</td><td><span class="badge b-${ST(i.status)}">${i.status}</span></td></tr>`).join("")+'</table>':'<p class="note">Nothing in the next 7 days for the selected channels.</p>';
+ h+=wk.length?'<table class="tbl"><tr><th>Date</th><th>Channel</th><th>Post</th><th>Status</th></tr>'+wk.map(i=>`<tr data-id="${esc(i.id)}"><td class="nw"><b>${fmt(i.date)}</b>, ${i.time}</td><td class="nw"><span class="plc">${ring(i.platform)}${PL[i.platform]}</span></td><td>${esc(i.title)}</td><td><span class="badge b-${ST(i.status)}">${i.status}</span></td></tr>`).join("")+'</table>':'<p class="note">Nothing in the next 7 days for the selected channels.</p>';
  h+='</section><section><div class="eyebrow">Where we post</div><h2>Our <strong>channels</strong></h2><div class="cards">'+H.channels.map(c=>`<div class="card${c.state==="Active"?" dark":""}"><h3>${esc(c.name)} <span class="st st-${c.state}">${c.state}</span></h3><div class="acct">${esc(c.account)}</div><p>${esc(c.note)}</p></div>`).join("")+'</div></section>';
  h+='<section><div class="eyebrow">What runs by itself</div><h2>Scheduled <strong>tasks</strong></h2><table class="tbl"><tr><th>When</th><th>Task</th><th>What it does</th></tr>'+H.automation.map(a=>`<tr><td class="nw"><b>${esc(a.when)}</b></td><td>${esc(a.what)}</td><td>${esc(a.detail)}</td></tr>`).join("")+'</table></section>';
  h+='<section><div class="eyebrow">Where posts point</div><h2>Tracked <strong>links</strong></h2><div class="cards">'+H.links.map(l=>`<div class="card"><h3>${esc(l.label)}</h3><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url.replace(/^https:\/\//,"").replace(/\/$/,""))}</a><p>${esc(l.note)}</p></div>`).join("")+'</div>';
@@ -337,11 +352,11 @@ function analytics(){
  <div class="kpis"><div class="kpi${open?" alert":""}"><span>Comments waiting</span><b>${open}</b></div>
  <div class="kpi"><span>Calendar posts out</span><b>${posts.length}</b></div>
  <div class="kpi"><span>Views so far</span><b>${N(total)}</b><small>on ${byCh.filter(r=>NUM(r.v)).length} of ${byCh.length} channels read</small></div>
- <div class="kpi"><span>Best so far</span><b>${best?N(pv(best)):"–"}</b><small>${best?esc(best.title)+" on "+PL[best.platform][1]:"No views read yet"}</small></div></div></section>`;
- h+=`<section><div class="eyebrow">Comments</div><h2>Comments <strong>to answer</strong></h2>`+(comments.length?`<table class="tbl"><thead><tr><th>Replied</th><th>Channel</th><th class="hm">Post</th><th>From</th><th>Comment</th><th class="hm">Received</th></tr></thead><tbody>`+comments.map(c=>{const it=DATA.items.find(i=>i.id===c.calendar_id),u=safe(c.link);return `<tr class="${rep.has(c.id)?"replied":""}"><td><input type="checkbox" data-reply="${esc(c.id)}" aria-label="Replied to ${esc(c.from)}"${rep.has(c.id)?" checked":""}></td><td class="nw"><span class="plc">${ring(c.platform)}${u?`<a href="${u}" target="_blank" rel="noopener">${PL[c.platform][1]}</a>`:PL[c.platform][1]}</span></td><td class="hm"><button class="linkbtn" data-id="${esc(c.calendar_id)}">${esc(it?it.title:c.calendar_id)}</button></td><td>${esc(c.from)}</td><td>${esc(c.preview)}</td><td class="hm nw">${esc(when(c.received))}</td></tr>`}).join("")+`</tbody></table><p class="note" style="margin-top:8px">Ticks are kept in this browser. A comment also drops off once the daily check sees your reply.</p>`:`<div class="empty">No comments on calendar posts are waiting for a reply.</div>`)+`</section>`;
- h+=`<section class="two"><div><h3>Views by channel</h3><p class="note">All calendar posts so far. YouTube adds the Short and the full version.</p>${byCh.length?bars(byCh.map(r=>({label:PL[r.k][1],v:r.v,ring:ring(r.k)})).sort((a,b)=>(NUM(b.v)?b.v:-1)-(NUM(a.v)?a.v:-1))):'<div class="empty">No calendar posts have gone out yet.</div>'}</div>
+ <div class="kpi"><span>Best so far</span><b>${best?N(pv(best)):"–"}</b><small>${best?esc(best.title)+" on "+PL[best.platform]:"No views read yet"}</small></div></div></section>`;
+ h+=`<section><div class="eyebrow">Comments</div><h2>Comments <strong>to answer</strong></h2>`+(comments.length?`<table class="tbl"><thead><tr><th>Replied</th><th>Channel</th><th class="hm">Post</th><th>From</th><th>Comment</th><th class="hm">Received</th></tr></thead><tbody>`+comments.map(c=>{const it=DATA.items.find(i=>i.id===c.calendar_id),u=safe(c.link);return `<tr class="${rep.has(c.id)?"replied":""}"><td><input type="checkbox" data-reply="${esc(c.id)}" aria-label="Replied to ${esc(c.from)}"${rep.has(c.id)?" checked":""}></td><td class="nw"><span class="plc">${ring(c.platform)}${u?`<a href="${u}" target="_blank" rel="noopener">${PL[c.platform]}</a>`:PL[c.platform]}</span></td><td class="hm"><button class="linkbtn" data-id="${esc(c.calendar_id)}">${esc(it?it.title:c.calendar_id)}</button></td><td>${esc(c.from)}</td><td>${esc(c.preview)}</td><td class="hm nw">${esc(when(c.received))}</td></tr>`}).join("")+`</tbody></table><p class="note" style="margin-top:8px">Ticks are kept in this browser. A comment also drops off once the daily check sees your reply.</p>`:`<div class="empty">No comments on calendar posts are waiting for a reply.</div>`)+`</section>`;
+ h+=`<section class="two"><div><h3>Views by channel</h3><p class="note">All calendar posts so far. YouTube adds the Short and the full version.</p>${byCh.length?bars(byCh.map(r=>({label:PL[r.k],v:r.v,ring:ring(r.k)})).sort((a,b)=>(NUM(b.v)?b.v:-1)-(NUM(a.v)?a.v:-1))):'<div class="empty">No calendar posts have gone out yet.</div>'}</div>
  <div><h3>Views by post</h3><p class="note">The 12 newest calendar posts.</p>${posts.length?bars(posts.slice(0,12).map(p=>({label:`${fmt(p.date,{day:"numeric",month:"short"})} · ${p.title}`,v:pv(p),ring:ring(p.platform)}))):'<div class="empty">No calendar posts have gone out yet.</div>'}</div></section>`;
- h+=`<section><div class="eyebrow">Posts</div><h2>Calendar posts <strong>and their numbers</strong></h2>`+(posts.length?`<table class="tbl"><thead><tr><th>Date</th><th>Channel</th><th>Post</th><th class="n">Views</th><th class="n hm">Reactions</th><th class="n hm">Comments</th><th class="n hm">Shares</th></tr></thead><tbody>`+posts.map(p=>{const U=p.uploads,lab=U.length>1?" ("+U.map(u=>u.label||u.format).join(" + ")+")":"";return `<tr data-id="${esc(p.calendar_id)}"><td class="nw"><b>${fmt(p.date)}</b>, ${esc(p.time)}</td><td class="nw"><span class="plc">${ring(p.platform)}${PL[p.platform][1]}</span></td><td>${esc(p.title+lab)}${U.length?"":' <span class="note">· not read yet</span>'}</td><td class="n">${N(pv(p))}</td><td class="n hm">${N(sum(U.map(u=>u.reactions)))}</td><td class="n hm">${N(sum(U.map(u=>u.comments)))}</td><td class="n hm">${N(sum(U.map(u=>u.shares)))}</td></tr>`}).join("")+`</tbody></table>`:`<div class="empty">No calendar posts have gone out yet.</div>`)+`</section>`;
+ h+=`<section><div class="eyebrow">Posts</div><h2>Calendar posts <strong>and their numbers</strong></h2>`+(posts.length?`<table class="tbl"><thead><tr><th>Date</th><th>Channel</th><th>Post</th><th class="n">Views</th><th class="n hm">Reactions</th><th class="n hm">Comments</th><th class="n hm">Shares</th></tr></thead><tbody>`+posts.map(p=>{const U=p.uploads,lab=U.length>1?" ("+U.map(u=>u.label||u.format).join(" + ")+")":"";return `<tr data-id="${esc(p.calendar_id)}"><td class="nw"><b>${fmt(p.date)}</b>, ${esc(p.time)}</td><td class="nw"><span class="plc">${ring(p.platform)}${PL[p.platform]}</span></td><td>${esc(p.title+lab)}${U.length?"":' <span class="note">· not read yet</span>'}</td><td class="n">${N(pv(p))}</td><td class="n hm">${N(sum(U.map(u=>u.reactions)))}</td><td class="n hm">${N(sum(U.map(u=>u.comments)))}</td><td class="n hm">${N(sum(U.map(u=>u.shares)))}</td></tr>`}).join("")+`</tbody></table>`:`<div class="empty">No calendar posts have gone out yet.</div>`)+`</section>`;
  const ch=A.channels.filter(c=>pl(c.platform.toLowerCase()));
  h+=`<section><div class="eyebrow">Audience</div><h2>Followers <strong>by channel</strong></h2><div class="cards">`+ch.map(c=>{const k=c.platform.toLowerCase();return `<div class="card"><h3>${ring(k)}${esc(c.platform)}</h3><div class="kpi" style="padding:6px 0 0;background:none"><b>${N(c.followers)}</b><span>${k==="youtube"?"Subscribers":"Followers"}</span></div><div class="acct">${esc(c.account)}</div></div>`}).join("")+`</div></section>`;
  h+=`<section><div class="eyebrow">Coverage</div><h2>What was read, <strong>and when</strong></h2><table class="tbl"><thead><tr><th>Channel</th><th>Status</th><th class="hm">Read at</th><th>Note</th></tr></thead><tbody>`+ch.map(c=>`<tr><td class="nw"><span class="plc">${ring(c.platform.toLowerCase())}${esc(c.platform)}</span></td><td class="nw"><span class="st st-${c.status==="Collected"?"Collected":"Not"}">${esc(c.status)}</span></td><td class="hm nw">${esc(when(c.collected))}</td><td>${esc(c.note)}</td></tr>`).join("")+`</tbody></table></section></div>`;
@@ -384,7 +399,7 @@ function paid(){
  <div class="two" style="margin-top:16px"><div><h3>By month</h3><p class="note">Bursts that run across a month end are split by day.</p><div class="mbars">${P.months.map((m,i)=>`<div class="mbar"><span>${fmt(m+"-01",{month:"short"})}</span><div class="mt">${PORDER.map(k=>mm[m][k]?`<i style="width:${100*mm[m][k]/mx}%;background:${PCOL[k]}" title="${PNAME[k]} ${AUD(mm[m][k])}"></i>`:"").join("")}</div><b>${mt[i]?AUD(mt[i]):"–"}</b></div>`).join("")}</div></div>
  <div><h3>By channel</h3><p class="note">Estimates use the published ranges in the table below. Expect the low end at first.</p><div class="tw"><table class="tbl" style="margin-top:14px"><thead><tr><th>Channel</th><th class="n">Spend</th><th class="n">Estimate</th></tr></thead><tbody>${PORDER.map(k=>`<tr><td class="nw"><span class="plc">${pring(k)}${PNAME[k]}</span></td><td class="n">${by(k)?AUD(by(k)):"–"}</td><td class="n">${est(k)||"–"}</td></tr>`).join("")}<tr><td><b>Total</b></td><td class="n"><b>${AUD(o.plan.reduce((a,s)=>a+s.amount,0))}</b></td><td></td></tr></tbody></table></div></div></div>
  <div class="two" style="margin-top:16px"><div><h3>Why choose it</h3><ul class="pros">${o.good.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div><div><h3>What to watch</h3><ul class="pros">${o.watch.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div></div></section>`;
- h+=`<section><div class="eyebrow">Schedule</div><h2>Each burst <strong>and the post it backs</strong></h2><div class="tw"><table class="tbl"><thead><tr><th>Dates</th><th>Channel</th><th>What</th><th class="hm">Calendar posts</th><th class="n">Spend</th><th class="n hm">Per day</th></tr></thead><tbody>${[...o.plan].sort((a,b)=>a.start.localeCompare(b.start)||PORDER.indexOf(a.platform)-PORDER.indexOf(b.platform)).map(s=>{const n=Math.round((D(s.end)-D(s.start))/864e5)+1;const its=s.ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean);return `<tr><td class="nw"><b>${fmt(s.start,{day:"numeric",month:"short"})}</b> – ${fmt(s.end,{day:"numeric",month:"short"})}</td><td class="nw"><span class="plc">${pring(s.platform)}${PNAME[s.platform]}</span></td><td>${esc(s.what)}</td><td class="hm"><div class="chiplist">${its.map(i=>`<button class="linkbtn" data-id="${esc(i.id)}" title="${esc(i.title)}">${PL[i.platform][0]} ${fmt(i.date,{day:"numeric",month:"short"})}</button>`).join("")}</div></td><td class="n">${AUD(s.amount)}</td><td class="n hm">A$${(s.amount/n).toFixed(2)}</td></tr>`}).join("")}</tbody></table></div></section>`;
+ h+=`<section><div class="eyebrow">Schedule</div><h2>Each burst <strong>and the post it backs</strong></h2><div class="tw"><table class="tbl"><thead><tr><th>Dates</th><th>Channel</th><th>What</th><th class="hm">Calendar posts</th><th class="n">Spend</th><th class="n hm">Per day</th></tr></thead><tbody>${[...o.plan].sort((a,b)=>a.start.localeCompare(b.start)||PORDER.indexOf(a.platform)-PORDER.indexOf(b.platform)).map(s=>{const n=Math.round((D(s.end)-D(s.start))/864e5)+1;const its=s.ids.map(id=>DATA.items.find(i=>i.id===id)).filter(Boolean);return `<tr><td class="nw"><b>${fmt(s.start,{day:"numeric",month:"short"})}</b> – ${fmt(s.end,{day:"numeric",month:"short"})}</td><td class="nw"><span class="plc">${pring(s.platform)}${PNAME[s.platform]}</span></td><td>${esc(s.what)}</td><td class="hm"><div class="chiplist">${its.map(i=>`<button class="linkbtn" data-id="${esc(i.id)}" title="${esc(i.title)}">${ring(i.platform)} ${fmt(i.date,{day:"numeric",month:"short"})}</button>`).join("")}</div></td><td class="n">${AUD(s.amount)}</td><td class="n hm">A$${(s.amount/n).toFixed(2)}</td></tr>`}).join("")}</tbody></table></div></section>`;
  h+=`<section><div class="eyebrow">Break-even</div><h2>What one booking <strong>covers</strong></h2><div class="cards">${P.breakeven.map(b=>`<div class="card"><h3>${esc(b.what)}</h3><div class="kpi" style="padding:6px 0 0;background:none"><b>${AUD(b.price)}</b><span>${b.price>=P.budget?"covers the whole budget":"all but "+AUD(P.budget-b.price)+" of the budget"}</span></div></div>`).join("")}</div></section>`;
  h+=`<section><div class="eyebrow">If you want more</div><h2>What fuller coverage <strong>would cost</strong></h2><p class="note">Six months is ${P.days} days. US dollar minimums converted at A$1 = US$${P.rate}.</p><div class="tw"><table class="tbl"><thead><tr><th>Running every day</th><th>Per day</th><th class="n">Six months</th></tr></thead><tbody>${P.fuller.map(f=>`<tr><td>${esc(f.item)}</td><td>${esc(f.daily)}</td><td class="n">${f.over?"over ":""}${AUD(f.total)}</td></tr>`).join("")}</tbody></table></div>
  <div class="cards" style="margin-top:16px">${P.packs.map(p=>`<div class="card${p.over?"":" dark"}"><h3>${esc(p.name)}</h3><div class="kpi" style="padding:6px 0 0;background:none"><b style="${p.over?"":"color:#fff"}">${p.over?"over ":""}${AUD(p.total)}</b><span style="${p.over?"":"color:#C3D0DE"}">about ${AUD(p.monthly)} a month</span></div><p>${esc(p.note)}</p></div>`).join("")}</div></section>`;
@@ -414,7 +429,7 @@ function render(){
 function linkify(t){return esc(t).replace(/https?:\/\/[^\s<]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`)}
 function open(id){
  const i=DATA.items.find(x=>x.id===id);if(!i)return;
- document.getElementById("dmeta").innerHTML=`${ring(i.platform)} ${PL[i.platform][1]} · ${fmt(i.date,{weekday:"long",day:"numeric",month:"long",year:"numeric"})}, ${i.time} · ${i.stream==="book"?"Books":"Courses"}${i.theme?" · "+esc(i.theme):""} <span class="badge b-${ST(i.status)}">${i.status}</span> ${PAID(i)}`;
+ document.getElementById("dmeta").innerHTML=`${ring(i.platform)} ${PL[i.platform]} · ${fmt(i.date,{weekday:"long",day:"numeric",month:"long",year:"numeric"})}, ${i.time} · ${i.stream==="book"?"Books":"Courses"}${i.theme?" · "+esc(i.theme):""} <span class="badge b-${ST(i.status)}">${i.status}</span> ${PAID(i)}`;
  document.getElementById("dtitle").textContent=i.title;
  let b="";
  if(i.img)b+=`<img src="${i.img}" alt="Image for this post">`;
@@ -430,7 +445,11 @@ function open(id){
 }
 document.getElementById("view").addEventListener("click",e=>{const b=e.target.closest("[data-opt]");if(b){optSet(b.dataset.opt);render()}});
 document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{state.view=b.dataset.view;render()});
-document.querySelectorAll("[data-pl]").forEach(c=>c.onchange=()=>{c.checked?state.pl.add(c.dataset.pl):state.pl.delete(c.dataset.pl);render()});
+// "All platforms" ticks or clears every box; it shows a dash when only some are on
+const plBoxes=[...document.querySelectorAll("[data-pl]")],plAll=document.getElementById("plall");
+function plSync(){state.pl=new Set(plBoxes.filter(c=>c.checked).map(c=>c.dataset.pl));plAll.checked=state.pl.size===plBoxes.length;plAll.indeterminate=state.pl.size>0&&!plAll.checked;render()}
+plBoxes.forEach(c=>c.onchange=plSync);
+plAll.onchange=()=>{const on=plAll.checked;plBoxes.forEach(c=>c.checked=on);plSync()};
 document.getElementById("stream").onchange=e=>{state.stream=e.target.value;render()};
 document.getElementById("status").onchange=e=>{state.status=e.target.value;render()};
 document.getElementById("kind").onchange=e=>{state.kind=e.target.value;render()};
@@ -443,7 +462,7 @@ document.getElementById("view").addEventListener("change",e=>{const c=e.target.c
 document.getElementById("dclose").onclick=()=>document.getElementById("dlg").close();
 document.getElementById("dlg").onclick=e=>{if(e.target.id==="dlg")e.target.close()};
 document.getElementById("foot").textContent="Updated "+DATA.built+" · Sydney time";
-render();
+plSync();
 </script>
 </body>
 </html>
