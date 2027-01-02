@@ -7,6 +7,8 @@ const RELEASE={
 };
 // Ids of games that are really out. Until a game is listed here it shows as planned.
 const OUT=[];
+// The PC collection: one Steam product holding these games.
+const STEAM={date:'2027-10-26',games:['silo-breakers','one-more-sprint','grime-and-reason','stamp-of-approval','both-sides-of-the-wall','rollback-monday']};
 // Games in release order.
 const GAMES=[
 {"id":"release-tower","name":"Release Tower","tag":"Every plane is a release. You have one runway.","about":"Every plane is a release. One runway, twelve weeks. Bring the right ones down.","kind":"Air traffic control","skills":["del"],"time":"3 to 6 min","players":""},
