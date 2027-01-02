@@ -182,5 +182,15 @@
  "linkedin|2027-06-09|book": "Ready to schedule",
  "linkedin|2027-06-16|book": "Ready to schedule",
  "linkedin|2027-06-23|book": "Ready to schedule",
- "linkedin|2027-06-30|book": "Ready to schedule"
+ "linkedin|2027-06-30|book": "Ready to schedule",
+ "youtube|2027-02-01|course": "Scheduled",
+ "youtube|2027-02-03|course": "Scheduled",
+ "youtube|2027-02-05|course": "Scheduled",
+ "youtube|2027-02-08|book": "Scheduled",
+ "youtube|2027-02-10|course": "Scheduled",
+ "youtube|2027-02-12|course": "Scheduled",
+ "youtube|2027-02-15|book": "Scheduled",
+ "youtube|2027-02-17|course": "Scheduled",
+ "youtube|2027-02-19|course": "Scheduled",
+ "youtube|2027-02-22|course": "Scheduled"
 }
